@@ -133,8 +133,29 @@ export const Card = styled.a`
   }
 `
 
+export const Price = styled.p`
+  margin: -10px 0 6px 0;
+  color: ${variables.text10Color};
+  font-weight: bold;
+`
+
+export const Quote = styled.blockquote`
+  margin: 0 0 16px 0;
+  padding: 0 0 0 14px;
+  border-left: 2px solid ${variables.glow20Color};
+
+  p {
+    margin: 0;
+  }
+
+  footer {
+    margin-top: 4px;
+    color: ${variables.text20Color};
+  }
+`
+
 export const Reviews = styled.p`
-  margin: -10px 0 20px 0;
+  margin: 0 0 20px 0;
   color: ${variables.text20Color};
 
   a {

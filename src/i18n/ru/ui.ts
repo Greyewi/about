@@ -27,7 +27,9 @@ export const ui: UiText = {
     more: 'Подробнее',
     back: 'Все услуги',
     subpagesTitle: 'Подробнее по направлениям',
-    reviews: 'Отзывы и рейтинг учеников можно посмотреть на',
+    price: 'Стоимость: 3 500 ₽ за занятие 60 минут.',
+    rating: (value, count) => `Рейтинг ${value.toFixed(1).replace('.', ',')} — ${count} отзывов учеников на`,
+    reviewsTitle: 'Отзывы учеников',
     articlesTitle: 'Материалы по теме',
   },
   article: {

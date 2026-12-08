@@ -3,11 +3,12 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Card, Reviews } from './styles'
+import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Card, Reviews, Price, Quote } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { Locale, ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
-import { SITE_URL, PROFI_URL, jsonLd, localePath } from '../../seo'
+import { SITE_URL, PROFI_URL, PRICE, jsonLd, localePath } from '../../seo'
+import { PROFI_RATING, REVIEWS_BY_SERVICE, reviewMonth } from '../../reviews'
 import { SERVICE_PATHS, SERVICE_PARENT, childrenOf } from '../../serviceTree'
 import { articlePath, articlesFor } from '../../articles'
 import { TextLinks } from '../Article/styles'
@@ -23,6 +24,9 @@ function Service({ id }: Props) {
     const parent = SERVICE_PARENT[id]
     const subpages = childrenOf(id)
     const related = articlesFor(id, (locale ?? 'en') as Locale)
+    const price = locale === 'ru' ? PRICE.ru : PRICE.en
+    // Quotes are in Russian, so they are shown on RU pages only.
+    const quotes = locale === 'ru' ? REVIEWS_BY_SERVICE[id] ?? [] : []
 
     const absoluteUrl = (path: string) => SITE_URL ? `${SITE_URL}${localePath(path, locale ?? 'en', defaultLocale ?? 'en')}` : undefined
     const pageUrl = absoluteUrl(SERVICE_PATHS[id])
@@ -42,6 +46,15 @@ function Service({ id }: Props) {
             availableLanguage: locale === 'ru' ? ['ru', 'en'] : ['en'],
             ...(pageUrl && { url: pageUrl }),
             provider: { '@type': 'Person', name: ui.personName },
+            offers: {
+                '@type': 'Offer',
+                priceSpecification: {
+                    '@type': 'UnitPriceSpecification',
+                    price: price.amount,
+                    priceCurrency: price.currency,
+                    unitCode: 'HUR',
+                },
+            },
         },
         {
             '@context': 'https://schema.org',
@@ -76,7 +89,8 @@ function Service({ id }: Props) {
                     : <BackLink as={Link} href="/services">← {ui.service.back}</BackLink>}
                 <Title>{page.h1}</Title>
                 <Lead>{page.lead}</Lead>
-                <Reviews>{ui.service.reviews} <a href={PROFI_URL} target="_blank" rel="noopener noreferrer">Profi.ru</a>.</Reviews>
+                <Price>{ui.service.price}</Price>
+                <Reviews>{ui.service.rating(PROFI_RATING.value, PROFI_RATING.count)} <a href={PROFI_URL} target="_blank" rel="noopener noreferrer">Profi.ru</a>.</Reviews>
                 {page.sections.map(section => (
                     <section key={section.title}>
                         <SectionTitle>{section.title}</SectionTitle>
@@ -85,6 +99,17 @@ function Service({ id }: Props) {
                         </List>
                     </section>
                 ))}
+                {quotes.length > 0 && (
+                    <section>
+                        <SectionTitle>{ui.service.reviewsTitle}</SectionTitle>
+                        {quotes.map(review => (
+                            <Quote key={review.author + review.date}>
+                                <p>{review.text}</p>
+                                <footer>{`— ${review.author}, ${review.topic}, ${reviewMonth(review.date)}`}</footer>
+                            </Quote>
+                        ))}
+                    </section>
+                )}
                 {subpages.length > 0 && (
                     <section>
                         <SectionTitle>{ui.service.subpagesTitle}</SectionTitle>

@@ -4,7 +4,7 @@ export const ui: UiText = {
   nav: { main: 'Main', story: 'Story', cv: 'CV', services: 'Services' },
   menu: { open: 'Open menu', close: 'Close menu' },
   historyHeading: "The developer's way",
-  personName: 'Suntsev Sergey',
+  personName: 'Sergey Suntsev',
   jobTitle: 'Web Engineer',
   cookies: {
     label: 'Cookie consent',
@@ -27,7 +27,9 @@ export const ui: UiText = {
     more: 'Learn more',
     back: 'All services',
     subpagesTitle: 'Go deeper',
-    reviews: 'Student reviews and rating (in Russian) are on',
+    price: 'Price: $40 per 60-minute session.',
+    rating: (value, count) => `Rated ${value.toFixed(1)} from ${count} student reviews (in Russian) on`,
+    reviewsTitle: 'Student reviews',
     articlesTitle: 'Related guides',
   },
   article: {

@@ -6,6 +6,7 @@ import EmailIcon from '@mui/icons-material/Email'
 import { OpenButton, Overlay, Dialog, Title, CloseButton, Messenger, Note } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import { cvStructure } from '../../i18n/structure'
+import { trackEvent } from '../Analytics'
 
 interface Props {
     // Pinned to the bottom-right corner instead of sitting in the page flow.
@@ -26,7 +27,7 @@ function Contact({ floating }: Props) {
 
     return (
         <>
-            <OpenButton type="button" $floating={floating} onClick={() => setOpen(true)}>
+            <OpenButton type="button" $floating={floating} onClick={() => { setOpen(true); trackEvent('contact_open') }}>
                 {ui.contact.cta}
             </OpenButton>
             {open && (
@@ -36,13 +37,13 @@ function Contact({ floating }: Props) {
                             <CloseIcon />
                         </CloseButton>
                         <Title id="contact-title">{ui.contact.title}</Title>
-                        <Messenger href={'https://wa.me/' + person.phone.replace(/\D/g, '')} target="_blank" rel="noopener noreferrer">
+                        <Messenger href={'https://wa.me/' + person.phone.replace(/\D/g, '')} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('contact_click', { method: 'whatsapp' })}>
                             <WhatsAppIcon /> WhatsApp
                         </Messenger>
-                        <Messenger href={`https://t.me/${person.tg}`} target="_blank" rel="noopener noreferrer">
+                        <Messenger href={`https://t.me/${person.tg}`} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('contact_click', { method: 'telegram' })}>
                             <TelegramIcon /> Telegram
                         </Messenger>
-                        <Messenger href={`mailto:${person.email}`}>
+                        <Messenger href={`mailto:${person.email}`} onClick={() => trackEvent('contact_click', { method: 'email' })}>
                             <EmailIcon /> {person.email}
                         </Messenger>
                         <Note>{ui.contact.note}</Note>

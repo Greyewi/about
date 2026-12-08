@@ -8,7 +8,7 @@ export const main: MainText = {
     `Follow the white rabbit.`,
     `Knock, knock, Neo.`,
   ],
-  greeting: `Hi there! I'm Suntsev Sergey.
+  greeting: `Hi there! I'm Sergey Suntsev.
                 I'm glad to see you on my site. Make yourself at home!`,
   description: (
     <>

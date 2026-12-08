@@ -59,3 +59,14 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - `NEXT_PUBLIC_GA_ID` — Google Analytics 4 measurement ID (`G-XXXXXXXXXX`), set in
   `.env.production`. The GA4 tag (`src/Components/Analytics`) loads only in production builds
   and only when this is a valid ID; empty means no counter. Also inlined at build time.
+
+## Search engines and AI assistants
+
+- `/llms.txt` (`pages/llms.txt.tsx`) — plain-text summary of services, prices, articles and
+  profiles for AI assistants, built from the i18n dictionaries.
+- IndexNow — after each deploy run `node scripts/indexnow.mjs https://greyewi.dev`. It sends
+  every URL from the live `/sitemap.xml` to IndexNow (Bing, Yandex). The key is the single
+  `public/<32 hex>.txt` file; keep exactly one.
+- Bing Webmaster Tools — add the site by importing it from Google Search Console.
+- Price (`PRICE` in `src/seo.ts`) and Profi.ru rating (`PROFI_RATING` in `src/reviews.ts`)
+  are set by hand; update them when they change.

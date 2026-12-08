@@ -58,7 +58,12 @@ export interface UiText {
     more: string
     back: string
     subpagesTitle: string
-    reviews: string
+    // Price line under the lead of a service page.
+    price: string
+    // Rating line; followed by a link to Profi.ru.
+    rating: (value: number, count: number) => string
+    // Heading of the student quotes block (RU pages only).
+    reviewsTitle: string
     // Heading of the plain list of related articles on a service page.
     articlesTitle: string
   }
