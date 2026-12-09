@@ -27,6 +27,9 @@ export const PROFI_URL = 'https://profi.ru/profile/SuntsevSM'
 
 export const SAME_AS = [
   PROFI_URL,
+  'https://getmentor.dev/mentor/sergey-suncev-1175',
+  'https://solvery.io/ru/mentor/1527',
+  'https://career.habr.com/greyewi',
   'https://www.linkedin.com/in/sergey-suntsev-219817113',
   'https://github.com/Greyewi',
   'https://www.instagram.com/greyewi',
