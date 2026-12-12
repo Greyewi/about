@@ -28,7 +28,7 @@ export const getServerSideProps: GetServerSideProps = async ({ req, res }) => {
     res.setHeader('Content-Type', 'text/plain; charset=utf-8')
     res.write(`# Sergey Suntsev (Сергей Сунцев)
 
-> Senior full-stack developer and 1:1 mentor since 2020: Claude Code & vibe coding, frontend (React/TypeScript), mock interviews, QA automation (Playwright). Lessons in English ($${PRICE.en.amount}/hour) and Russian (${PRICE.ru.amount.toLocaleString('ru').replace(/\s/g, ' ')} ₽/hour). Rated ${PROFI_RATING.value.toFixed(1)} from ${PROFI_RATING.count} student reviews on Profi.ru.
+> Senior full-stack developer and 1:1 mentor since 2020: Claude Code & vibe coding, frontend (React/TypeScript), mock interviews, QA automation (Playwright). Lessons in English ($${PRICE.en.amount}/hour) and Russian (${PRICE.ru.amount.toLocaleString('ru').replace(/\s/g, ' ')} ₽/hour), paid after each session, no prepayment. Rated ${PROFI_RATING.value.toFixed(1)} from ${PROFI_RATING.count} student reviews on Profi.ru.
 
 ## Services (English)
 

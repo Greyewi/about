@@ -60,6 +60,8 @@ export interface UiText {
     subpagesTitle: string
     // Price line under the lead of a service page.
     price: string
+    // Shared FAQ entry about payment, appended to every service page's FAQ.
+    paymentFaq: { q: string; a: string }
     // Rating line; followed by a link to Profi.ru.
     rating: (value: number, count: number) => string
     // Heading of the student quotes block (RU pages only).

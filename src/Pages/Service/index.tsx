@@ -25,6 +25,7 @@ function Service({ id }: Props) {
     const subpages = childrenOf(id)
     const related = articlesFor(id, (locale ?? 'en') as Locale)
     const price = locale === 'ru' ? PRICE.ru : PRICE.en
+    const faq = [...page.faq, ui.service.paymentFaq]
     // Quotes are in Russian, so they are shown on RU pages only.
     const quotes = locale === 'ru' ? REVIEWS_BY_SERVICE[id] ?? [] : []
 
@@ -59,7 +60,7 @@ function Service({ id }: Props) {
         {
             '@context': 'https://schema.org',
             '@type': 'FAQPage',
-            mainEntity: page.faq.map(({ q, a }) => ({
+            mainEntity: faq.map(({ q, a }) => ({
                 '@type': 'Question',
                 name: q,
                 acceptedAnswer: { '@type': 'Answer', text: a },
@@ -126,7 +127,7 @@ function Service({ id }: Props) {
                 )}
                 <section>
                     <SectionTitle>{ui.service.faqTitle}</SectionTitle>
-                    {page.faq.map(({ q, a }) => (
+                    {faq.map(({ q, a }) => (
                         <div key={q}>
                             <Question>{q}</Question>
                             <Answer>{a}</Answer>
