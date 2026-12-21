@@ -25,7 +25,8 @@ function Service({ id }: Props) {
     const subpages = childrenOf(id)
     const related = articlesFor(id, (locale ?? 'en') as Locale)
     const price = locale === 'ru' ? PRICE.ru : PRICE.en
-    const faq = [...page.faq, ui.service.paymentFaq]
+    const isBusiness = id === 'business' || parent === 'business'
+    const faq = [...page.faq, isBusiness ? ui.service.businessPaymentFaq : ui.service.paymentFaq]
     // Quotes are in Russian, so they are shown on RU pages only.
     const quotes = locale === 'ru' ? REVIEWS_BY_SERVICE[id] ?? [] : []
 
@@ -90,7 +91,7 @@ function Service({ id }: Props) {
                     : <BackLink as={Link} href="/services">← {ui.service.back}</BackLink>}
                 <Title>{page.h1}</Title>
                 <Lead>{page.lead}</Lead>
-                <Price>{ui.service.price}</Price>
+                <Price>{isBusiness ? ui.service.businessPrice : ui.service.price}</Price>
                 <Reviews>{ui.service.rating(PROFI_RATING.value, PROFI_RATING.count)} <a href={PROFI_URL} target="_blank" rel="noopener noreferrer">Profi.ru</a>.</Reviews>
                 {page.sections.map(section => (
                     <section key={section.title}>

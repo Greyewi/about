@@ -20,7 +20,7 @@ export interface PageSeo {
 // Hourly rate, one for all services. Shown on service pages and in Service JSON-LD.
 export const PRICE = {
   ru: { amount: 3500, currency: 'RUB' },
-  en: { amount: 40, currency: 'USD' },
+  en: { amount: 50, currency: 'USD' },
 }
 
 export const PROFI_URL = 'https://profi.ru/profile/SuntsevSM'

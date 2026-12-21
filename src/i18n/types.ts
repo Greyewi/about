@@ -62,6 +62,9 @@ export interface UiText {
     price: string
     // Shared FAQ entry about payment, appended to every service page's FAQ.
     paymentFaq: { q: string; a: string }
+    // Business pages: hourly work, paid on the client's own schedule.
+    businessPrice: string
+    businessPaymentFaq: { q: string; a: string }
     // Rating line; followed by a link to Profi.ru.
     rating: (value: number, count: number) => string
     // Heading of the student quotes block (RU pages only).

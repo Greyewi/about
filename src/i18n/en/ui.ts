@@ -27,10 +27,15 @@ export const ui: UiText = {
     more: 'Learn more',
     back: 'All services',
     subpagesTitle: 'Go deeper',
-    price: 'Price: $40 per 60-minute session. You pay after the session, no prepayment.',
+    price: 'Price: $50 per 60-minute session. You pay after the session, no prepayment.',
     paymentFaq: {
       q: 'Do I need to pay in advance?',
       a: 'No. You pay after the session, once you have seen what you got. I never take prepayment, so there is no risk of paying for a lesson that does not happen.',
+    },
+    businessPrice: 'Price: $50 per hour of work. You pay on your own schedule, whenever suits you.',
+    businessPaymentFaq: {
+      q: 'How does payment work?',
+      a: 'However suits you. I follow your plan: after each milestone, monthly, or when the whole job is done. No mandatory prepayment.',
     },
     rating: (value, count) => `Rated ${value.toFixed(1)} from ${count} student reviews (in Russian) on`,
     reviewsTitle: 'Student reviews',
