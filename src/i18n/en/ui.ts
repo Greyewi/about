@@ -84,6 +84,8 @@ export const ui: UiText = {
     seoDescription: 'Site audit, consulting and implementation: technical SEO, structured data, llms.txt and GEO for ChatGPT, Perplexity and Google AI answers, Search Console, Bing, IndexNow and lead analytics.',
     localLlmTitle: 'Local LLM Setup with Ollama: Run AI on Your Own Computer — Sergey Suntsev',
     localLlmDescription: 'I help you install and configure a local LLM with Ollama: a model that fits your hardware, offline chat, and connecting it to Claude Code, Codex, your editor and your own programs. One-on-one, online.',
+    geoTitle: 'GEO: Get Your Business into ChatGPT, Perplexity and Google AI Answers — Sergey Suntsev',
+    geoDescription: 'Generative engine optimization for businesses: checking what ChatGPT, Perplexity and Google AI say about you, quotable pages, structured data, llms.txt, third-party mentions and analytics for AI referrals.',
     web3Title: 'Web3 & Solidity Mentor: Building dApps on Ethereum — Sergey Suntsev',
     web3Description: 'One-on-one Web3 mentoring on Ethereum and EVM chains: Solidity smart contracts, MetaMask and WalletConnect, React dApps with wagmi and viem, ERC-20 tokens and NFTs, Web3 interview prep.',
     solanaTitle: 'Solana Developer Mentor: dApps, Wallets & Bots with @solana/web3.js — Sergey Suntsev',

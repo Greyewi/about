@@ -497,61 +497,130 @@ export const services: Record<ServiceId, ServicePageText> = {
     ctaText: 'Message me: we will go over your task and make a plan.',
   },
   seo: {
-    name: 'AI-powered SEO & GEO',
-    summary: 'Site audit, consulting and implementation, so people find you in Google and in ChatGPT and Perplexity answers.',
-    h1: 'AI-Powered SEO & GEO: Get Found in Search and AI Answers',
-    lead: 'I audit your site, give you a plan and implement the fixes: technical SEO, structured data and GEO, which means preparing a site so that ChatGPT, Perplexity and Google AI answers name it. I did everything below on my own site, and my analytics already show visitors coming from ChatGPT.',
+    name: "AI-powered SEO & GEO",
+    summary: "Site audit, a plan and implementation, so people find you in Google and AI answers name you.",
+    h1: "AI-Powered SEO & GEO: Get Found in Search and in AI Answers",
+    lead: "I audit your site, make a plan and implement the fixes: technical SEO, structured data, pages for real customer queries and lead analytics. Separately, I work on GEO — preparing a site so that ChatGPT, Perplexity and Google AI answers name it. I did all of this on my own site, and my analytics already show visitors coming from ChatGPT.",
     sections: [
       {
-        title: 'What I do',
+        title: "SEO: get found in Google",
         items: [
-          'Technical audit: indexing, speed, mobile, sitemap, robots.txt, duplicates and canonical tags.',
-          'Content audit: which customer queries you have pages for and which you do not.',
-          'Structured data: organization, services, prices, FAQ, reviews, breadcrumbs.',
-          'GEO: llms.txt, pages and wording that AI models can quote, and checking what ChatGPT, Perplexity and Google AI say about you.',
-          'Search engine setup: Google Search Console, Bing Webmaster Tools, IndexNow.',
-          'Analytics: GA4 and lead events, so you can see where customers come from.',
-          'A page plan for real queries and AI-assisted copy, reviewed by a human.',
-          'Implementing fixes in React and Next.js code, or writing tasks for your developer.',
+          "Technical audit: indexing, speed, mobile, sitemap, robots.txt, duplicates and canonical tags.",
+          "Content audit: which customer queries you have pages for and which you do not.",
+          "Structured data: organization, services, prices, FAQ, reviews, breadcrumbs.",
+          "Google Search Console and Bing Webmaster Tools setup, faster indexing with IndexNow.",
         ],
       },
       {
-        title: 'How we work',
+        title: "GEO: get named by AI",
         items: [
-          'Audit and report: what keeps your site from being found and what to fix first.',
-          'Implementation: by me or together with your team.',
-          'A follow-up check after 4–6 weeks: impressions, clicks, leads and AI answers.',
+          "Checking what ChatGPT, Perplexity and Google AI answers say about you today.",
+          "Pages that AI models can easily quote, and llms.txt, a short description of your site for them.",
+          "More on the separate GEO page linked below.",
         ],
       },
       {
-        title: 'Who it is for',
+        title: "Analytics and content",
         items: [
-          'Small and mid-sized businesses with a site but few leads from search.',
-          'Experts and service companies whose clients search through ChatGPT.',
-          'Teams who want an outside view before a redesign or a launch.',
+          "GA4 with lead events, so you can see where customers come from, including AI referrals.",
+          "A page plan for real queries and AI-assisted copy, reviewed by a human.",
+          "Implementing fixes in React and Next.js code, or writing tasks for your developer.",
+        ],
+      },
+      {
+        title: "What you get",
+        items: [
+          "An audit report: what keeps your site from being found and what to fix first.",
+          "Implemented fixes, or ready tasks for your team.",
+          "Search Console and lead analytics set up.",
+          "A plan for pages and copy for the coming months.",
+          "A follow-up check after 4–6 weeks: impressions, clicks, leads and AI answers.",
+        ],
+      },
+      {
+        title: "Who it is for",
+        items: [
+          "Small and mid-sized businesses with a site but few leads from search.",
+          "Experts and service companies whose clients search through Google and AI assistants.",
+          "Teams who want an outside view before a redesign or a launch.",
         ],
       },
     ],
     faq: [
       {
-        q: 'How is GEO different from SEO?',
-        a: 'SEO is about rankings in search results. GEO is about AI models such as ChatGPT and Perplexity knowing about you and naming you in answers. They overlap a lot: clear structure, markup and useful pages help both.',
+        q: "How is GEO different from SEO?",
+        a: "SEO is about rankings in search results. GEO is about AI models such as ChatGPT and Perplexity knowing about you and naming you in answers. They overlap a lot: clear structure, markup and useful pages help both.",
       },
       {
-        q: 'When will I see results?',
-        a: 'The first changes in impressions usually show a few weeks after the fixes go live. Nobody can honestly guarantee rankings or a specific traffic increase, so I show before and after measurements.',
+        q: "When will I see results?",
+        a: "The first changes in impressions usually show a few weeks after the fixes go live. Nobody can honestly guarantee rankings or a specific traffic increase, so I show before and after measurements.",
       },
       {
-        q: 'What platform does my site need to be on?',
-        a: 'Any. The audit and the plan do not depend on the platform. I implement code fixes myself in React and Next.js; for other platforms I write tasks for your developer.',
+        q: "What platform does my site need to be on?",
+        a: "Any. The audit and the plan do not depend on the platform. I implement code fixes myself in React and Next.js; for other platforms I write tasks for your developer.",
       },
       {
-        q: 'Can I order just the audit?',
-        a: 'Yes. You get a report with problems and a prioritized plan, and you can implement it yourself.',
+        q: "Can I order just the audit?",
+        a: "Yes. You get a report with problems and a prioritized plan, and you can implement it yourself.",
       },
     ],
-    ctaTitle: 'Tell me about your site',
-    ctaText: 'Send me a link: I will look at what keeps people from finding you and suggest a plan.',
+    ctaTitle: "Tell me about your site",
+    ctaText: "Send me a link: I will look at what keeps people from finding you and suggest a plan.",
+  },
+  geo: {
+    name: "GEO: AI answers",
+    summary: "So that ChatGPT, Perplexity and Google AI know your business, describe it correctly and link to your site.",
+    h1: "GEO: Get Your Business into ChatGPT, Perplexity and Google AI Answers",
+    lead: "AI increasingly answers instead of search: Google shows AI answers right above the search results, and ChatGPT and Perplexity answer without a search at all. I help make sure AI models know your business, describe it correctly and link to your site. GEO is built on top of SEO, so we start by checking how your site does in regular search.",
+    sections: [
+      {
+        title: "What I do",
+        items: [
+          "Check what ChatGPT, Perplexity and Google AI answers say about you today, and who they name instead of you.",
+          "Rewrite key pages so they are easy to quote: a direct answer first, facts, prices, terms.",
+          "Add structured data: organization, services, prices, FAQ, reviews.",
+          "Create llms.txt, a short description of your site and services for AI models.",
+          "Help you appear on third-party sites AI models draw from: directories, profiles, reviews.",
+          "Set up analytics for referrals from ChatGPT, Perplexity and other assistants.",
+        ],
+      },
+      {
+        title: "Why GEO starts with SEO",
+        items: [
+          "Google AI answers rely on pages that already rank well in search.",
+          "AI models retell what is easy to find and quote: clear structure and markup help both search and AI.",
+          "Mentions on third-party sites affect AI answers more than any trick on your own site.",
+        ],
+      },
+      {
+        title: "How we work",
+        items: [
+          "I collect the questions your customers ask and check the AI answers before we start.",
+          "I make the changes on your site and help with third-party sites.",
+          "After 4–6 weeks I check the answers to the same questions and show what changed.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can you guarantee an AI model will name me?",
+        a: "No. AI answers change, and nobody controls them directly. What we can do is make sure there is something to find and quote about you, and measure the result before and after.",
+      },
+      {
+        q: "How much traffic do AI assistants send?",
+        a: "Still much less than regular search. But an AI answer often replaces the search entirely: if you are not in it, a customer may never hear of you.",
+      },
+      {
+        q: "Do I need to do something separately for each AI model?",
+        a: "Mostly no: ChatGPT, Perplexity and Google AI rely on similar signals. What differs is their sources, so we check each one.",
+      },
+      {
+        q: "What is llms.txt?",
+        a: "A text file at the root of your site with a short description and links to the main pages. It helps AI models quickly understand what you do.",
+      },
+    ],
+    ctaTitle: "Let's check what AI says about you",
+    ctaText: "Send me your site and a couple of questions your customers ask: I will check the answers and suggest a plan.",
   },
   localLlm: {
     name: "Local LLM setup",

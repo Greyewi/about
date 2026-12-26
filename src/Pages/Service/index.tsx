@@ -26,7 +26,8 @@ function Service({ id }: Props) {
     const subpages = childrenOf(id)
     const related = articlesFor(id, (locale ?? 'en') as Locale)
     const price = locale === 'ru' ? PRICE.ru : PRICE.en
-    const isBusiness = id === 'business' || parent === 'business'
+    // Business-facing sections are billed hourly on the client's schedule.
+    const isBusiness = [id, parent].some(s => s === 'business' || s === 'seo')
     const faq = [...page.faq, isBusiness ? ui.service.businessPaymentFaq : ui.service.paymentFaq]
     // Quotes are in Russian, so they are shown on RU pages only.
     const quotes = locale === 'ru' ? REVIEWS_BY_SERVICE[id] ?? [] : []

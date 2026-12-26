@@ -4,10 +4,11 @@ const nextConfig = {
     styledComponents: true,
   },
   reactStrictMode: true,
-  // The Claude Code / Cursor / Codex comparison became Claude Code vs Codex; Cursor got its own article.
+  // Moved pages: the three-way comparison became Claude Code vs Codex; SEO left the business section.
   async redirects() {
     return [
       { source: '/articles/claude-code-vs-cursor-vs-codex', destination: '/articles/claude-code-vs-codex', permanent: true },
+      { source: '/services/business/seo', destination: '/services/seo', permanent: true },
     ]
   },
   i18n: {

@@ -11,7 +11,8 @@ export const SERVICE_PATHS: Record<ServiceId, string> = {
   frontendMentoring: '/services/mentoring/frontend',
   web3: '/services/web3',
   solana: '/services/web3/solana',
-  seo: '/services/business/seo',
+  seo: '/services/seo',
+  geo: '/services/seo/geo',
   localLlm: '/services/ai/local-llm',
 }
 
@@ -21,7 +22,7 @@ export const SERVICE_PARENT: Partial<Record<ServiceId, ServiceId>> = {
   mockInterview: 'mentoring',
   frontendMentoring: 'mentoring',
   solana: 'web3',
-  seo: 'business',
+  geo: 'seo',
   localLlm: 'ai',
 }
 
@@ -35,6 +36,7 @@ const ACCENTS: Partial<Record<ServiceId, string>> = {
   ai: '#FFD36E',
   business: '#FF9F7F',
   web3: '#C3A6FF',
+  seo: '#FF8FCF',
 }
 
 export const serviceAccent = (id: ServiceId): string =>

@@ -34,6 +34,8 @@ export interface SeoText {
   seoDescription: string
   localLlmTitle: string
   localLlmDescription: string
+  geoTitle: string
+  geoDescription: string
 }
 
 export interface UiText {
@@ -139,7 +141,7 @@ export interface CvText {
   }>
 }
 
-export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana' | 'seo' | 'localLlm'
+export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana' | 'seo' | 'localLlm' | 'geo'
 
 export interface ServiceSection {
   title: string
