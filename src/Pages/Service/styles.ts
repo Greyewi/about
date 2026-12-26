@@ -3,12 +3,12 @@ import { variables } from '../../styles'
 
 export const Article = styled.article`
   color: ${variables.text10Color};
-  margin: 60px 0 120px 13%;
+  margin: 64px 0 128px 13%;
   max-width: 820px;
   line-height: 24px;
 
   @media (max-width: 768px) {
-    margin: 30px ${variables.mobileGutter} 80px;
+    margin: 32px ${variables.mobileGutter} 80px;
   }
 `
 
@@ -20,7 +20,7 @@ export const Title = styled.h1`
   /* px, not %: RU uses a smaller font, and an equal line box keeps the page
      from shifting when switching languages. */
   line-height: 42px;
-  margin: 0 0 20px 0;
+  margin: 0 0 16px 0;
 
   .locale-ru & {
     font-size: 24px;
@@ -38,20 +38,22 @@ export const Title = styled.h1`
 
 export const Lead = styled.p`
   color: ${variables.text20Color};
-  margin: 0 0 30px 0;
+  margin: 0 0 24px 0;
+  max-width: 70ch;
 `
 
 export const SectionTitle = styled.h2`
   color: ${variables.glow20Color};
   font-size: 20px;
   font-weight: normal;
-  margin: 35px 0 12px 0;
+  margin: 48px 0 12px 0;
 `
 
 export const List = styled.ul`
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: 0 0 24px 0;
+  max-width: 70ch;
 
   > li {
     position: relative;
@@ -71,17 +73,18 @@ export const Question = styled.h3`
   color: ${variables.text10Color};
   font-size: 17px;
   font-weight: normal;
-  margin: 18px 0 4px 0;
+  margin: 24px 0 8px 0;
 `
 
 export const Answer = styled.p`
   color: ${variables.text20Color};
   margin: 0;
+  max-width: 70ch;
 `
 
 export const Cta = styled.section`
-  margin-top: 45px;
-  padding: 20px;
+  margin-top: 48px;
+  padding: 24px;
   border: 1px solid ${variables.blue40Color};
   border-radius: 5px;
   background: ${variables.blue30Color};
@@ -93,7 +96,7 @@ export const Cta = styled.section`
 
 export const BackLink = styled.a`
   display: inline-block;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   color: ${variables.text20Color};
 
   &:hover {
@@ -104,8 +107,8 @@ export const BackLink = styled.a`
 export const Cards = styled.div`
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 20px;
-  margin: 10px 0 10px 0;
+  gap: 24px;
+  margin: 0 0 24px 0;
 `
 
 export const Card = styled.a`
@@ -129,7 +132,7 @@ export const CardBar = styled.div`
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 10px;
+  padding: 8px 12px;
   background: ${variables.blue30Color};
   border-bottom: 1px solid ${variables.blue40Color};
 
@@ -165,10 +168,10 @@ export const CardBody = styled.div`
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 16px 18px;
+  padding: 16px;
 
   > h3 {
-    margin: 0 0 10px 0;
+    margin: 0 0 8px 0;
     color: ${variables.text10Color};
     font-size: 18px;
     font-weight: normal;
@@ -182,7 +185,7 @@ export const CardBody = styled.div`
 
   > p {
     flex: 1;
-    margin: 0 0 15px 0;
+    margin: 0 0 16px 0;
   }
 
   > span {
@@ -211,14 +214,14 @@ export const CardBody = styled.div`
 `
 
 export const Price = styled.p`
-  margin: -10px 0 6px 0;
+  margin: 0 0 8px 0;
   color: ${variables.text10Color};
   font-weight: bold;
 `
 
 export const Quote = styled.blockquote`
-  margin: 0 0 16px 0;
-  padding: 0 0 0 14px;
+  margin: 0 0 24px 0;
+  padding: 0 0 0 16px;
   border-left: 2px solid ${variables.glow20Color};
 
   p {
@@ -232,7 +235,7 @@ export const Quote = styled.blockquote`
 `
 
 export const Reviews = styled.p`
-  margin: 0 0 20px 0;
+  margin: 0 0 24px 0;
   color: ${variables.text20Color};
 
   a {

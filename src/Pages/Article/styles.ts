@@ -2,7 +2,7 @@ import styled from 'styled-components'
 import { variables } from '../../styles'
 
 export const Byline = styled.p`
-  margin: -10px 0 25px 0;
+  margin: 0 0 24px 0;
   font-size: 14px;
   color: ${variables.blue50Color};
 
@@ -14,11 +14,13 @@ export const Byline = styled.p`
 
 export const Paragraph = styled.p`
   color: ${variables.text20Color};
-  margin: 0 0 14px 0;
+  margin: 0 0 24px 0;
+  max-width: 70ch;
 `
 
 export const Steps = styled.ol`
-  margin: 0 0 14px 0;
+  margin: 0 0 24px 0;
+  max-width: 70ch;
   padding-left: 28px;
   color: ${variables.text20Color};
 
@@ -53,20 +55,20 @@ export const TextLink = styled.a`
 `
 
 export const CodeBlock = styled.pre`
-  margin: 0 0 14px 0;
+  margin: 0 0 24px 0;
   padding: 12px 16px;
   border: 1px solid ${variables.blue30Color};
   border-radius: 5px;
   background: ${variables.blue20Color};
   color: ${variables.glow10Color};
   font-size: 14px;
-  line-height: 22px;
+  line-height: 24px;
   overflow-x: auto;
 `
 
 // Wide comparison tables scroll inside this box instead of stretching the page on phones.
 export const TableScroll = styled.div`
-  margin: 0 0 14px 0;
+  margin: 0 0 24px 0;
   overflow-x: auto;
 `
 
@@ -97,7 +99,7 @@ export const TextLinks = styled.ul`
   margin: 0;
 
   > li {
-    margin: 6px 0;
+    margin: 8px 0;
   }
 
   a {
