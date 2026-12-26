@@ -20,7 +20,7 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
     service: 'claudeCode',
     alsoOn: ['ai'],
     published: '2026-11-21',
-    updated: '2026-11-22',
+    updated: '2026-12-27',
   },
   mockInterviewGuide: {
     slug: 'mock-interview',
@@ -29,12 +29,19 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
     published: '2026-11-21',
     updated: '2026-11-22',
   },
-  claudeCodeVsCursorVsCodex: {
-    slug: 'claude-code-vs-cursor-vs-codex',
+  claudeCodeVsCodex: {
+    slug: 'claude-code-vs-codex',
     service: 'claudeCode',
     alsoOn: ['ai'],
     published: '2026-11-21',
-    updated: '2026-11-22',
+    updated: '2026-12-27',
+  },
+  cursorGrokBuild: {
+    slug: 'cursor-grok-build',
+    service: 'ai',
+    alsoOn: ['claudeCode'],
+    published: '2026-12-27',
+    updated: '2026-12-27',
   },
 }
 

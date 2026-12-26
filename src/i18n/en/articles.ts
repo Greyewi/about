@@ -11,14 +11,14 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
         title: 'What Claude Code is and what you need to install it',
         blocks: [
           { p: 'Claude Code is an AI agent from Anthropic that works inside your project folder: it reads files, writes and edits code, and runs commands. Unlike a chat, the result lands on your disk as files, so there is nothing to copy out of a conversation window. This way of working, where you describe the task in words and the agent writes the code, is often called vibe coding.' },
-          { p: 'I write production code with it every day and teach others to do the same. If you are still choosing a tool, see my [comparison of Claude Code, Cursor and Codex](/articles/claude-code-vs-cursor-vs-codex). An ordinary computer is enough to start:' },
+          { p: 'I write production code with it every day and teach others to do the same. If you are still choosing a tool, see my [comparison of Claude Code and Codex](/articles/claude-code-vs-codex). An ordinary computer is enough to start:' },
           { list: [
             'macOS 13 or later, Windows 10 (version 1809 or later) or Windows 11, or Linux.',
             '4 GB of RAM or more and an internet connection.',
-            'A paid Claude account: Pro, Max or a team plan. The free claude.ai plan does not include Claude Code.',
+            'A paid Claude account: Pro, Max, Ultra or a team plan. The free claude.ai plan does not include Claude Code.',
             'Git is optional, but I recommend it because it makes undoing changes easier. On Windows, Git for Windows also gives you Git Bash, which Claude Code can use.',
           ] },
-          { p: 'As of November 21, 2026, Pro costs $20 a month when billed monthly. Prices change, so check the [Claude pricing page](https://claude.com/pricing). Anthropic does not serve every country: check the [list of supported countries](https://www.anthropic.com/supported-countries) before you pay.' },
+          { p: 'As of December 27, 2026, Pro costs $20 a month when billed monthly. Prices change, so check the [Claude pricing page](https://claude.com/pricing). Anthropic does not serve every country: check the [list of supported countries](https://www.anthropic.com/supported-countries) before you pay.' },
         ],
       },
       {
@@ -112,7 +112,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
       {
         title: 'Sources',
         blocks: [
-          { p: 'Commands and system requirements were checked against the official documentation on November 21, 2026:' },
+          { p: 'Commands and system requirements were checked against the official documentation on December 27, 2026:' },
           { list: [
             '[Set up Claude Code](https://code.claude.com/docs/en/setup), Anthropic documentation.',
             '[Troubleshoot installation](https://code.claude.com/docs/en/troubleshoot-install), Anthropic documentation.',
@@ -150,145 +150,335 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
     ctaTitle: 'Want to get there faster?',
     ctaText: "Message me: we'll install Claude Code together and start your project in the first session.",
   },
-  claudeCodeVsCursorVsCodex: {
-    title: 'Claude Code vs Cursor vs Codex: Which to Choose in 2026',
-    description: 'Claude Code, Cursor and Codex compared as of November 2026: differences, models, prices, and which one a beginner or a developer should pick.',
-    h1: 'Claude Code vs Cursor vs Codex: Which to Choose in 2026',
-    lead: 'All three tools do the same job: an AI agent reads your project, writes code and runs commands. They differ in form and in models. Claude Code is Anthropic\'s agent on Claude models, and it started in the terminal. Cursor is a code editor with a built-in agent and a choice of models. Codex is OpenAI\'s agent inside ChatGPT, with a terminal version and cloud tasks. The facts in this article were checked in November 2026.',
+  claudeCodeVsCodex: {
+    title: "Claude Code vs Codex: Which to Choose in 2027",
+    description: "Claude Code and Codex compared at the end of 2026: differences, models, prices, which one a beginner or a developer should pick, and how to run them on local models with Ollama.",
+    h1: "Claude Code vs Codex: Which to Choose in 2027",
+    lead: "Claude Code and Codex are the most popular AI coding agents: they read your project, write code and run commands. Claude Code is Anthropic's agent on Claude models, and it started in the terminal. Codex is OpenAI's agent inside ChatGPT, with a terminal version and cloud tasks. Below: how they differ and how to run them on your own models with Ollama. The facts were checked on December 27, 2026.",
     sections: [
       {
-        title: 'The short answer: which to choose',
+        title: "The short answer: which to choose",
         blocks: [
-          { list: [
-            'You already pay for ChatGPT: start with Codex, it is included in your plan.',
-            'You are used to VS Code and want to see every edit in the editor: pick Cursor.',
-            'You want the agent to carry a task from plan to verification, and you are fine with a terminal or a separate app: pick Claude Code.',
-            'You have never coded and want to build your own app: start with Codex in ChatGPT, which you can try for free, or with Claude Code in the desktop app.',
-            'You are learning to code and want to understand the code: pick Cursor, where every edit is visible in the file.',
-          ] },
-          { p: 'If you have a teacher or a clear course for one of the three tools, pick that tool: the gap between the tools is smaller than the gap between understanding one and not understanding any.' },
-          { p: 'Claude Code is my main working tool, and I also teach people to work in Cursor. Keep that in mind when you read my opinions. The facts were checked in November 2026, links to the official pricing pages are at the end of the article, and the conclusions are mine. GitHub Copilot, Gemini CLI and other similar tools are not part of this comparison.' },
-        ],
-      },
-      {
-        title: 'Claude Code, Cursor and Codex comparison table',
-        blocks: [
-          { table: {
-            head: ['Criterion', 'Claude Code', 'Cursor', 'Codex'],
-            rows: [
-              ['Made by', 'Anthropic', 'Cursor, owned by SpaceX since August 2026', 'OpenAI'],
-              ['Main form', 'An agent in the terminal. Also a desktop app, a browser version, and VS Code and JetBrains extensions', 'A code editor based on VS Code. Also a terminal version and cloud agents', 'Part of ChatGPT: app, web, terminal version, editor extension, cloud tasks'],
-              ['Models', 'Claude', 'Its own Grok and Composer. Claude, GPT and Gemini are available but billed separately on the new plans', 'OpenAI GPT-6 family models'],
-              ['Free plan', 'No', 'Yes, with Grok and Composer models only. Cursor does not publish the exact limit', 'Yes, for simple tasks. OpenAI does not publish the exact limit'],
-              ['Paid plan for regular work', 'Pro, $20 a month', 'Plus at $8 with Grok models only, Premium at $30', 'ChatGPT Plus, $20 a month'],
-              ['Project instructions file', '`CLAUDE.md`', 'Rules in `.cursor/rules`, also reads `AGENTS.md`', '`AGENTS.md`'],
-              ['Windows, macOS, Linux', 'Yes, no WSL needed on Windows', 'Yes', 'Yes, no WSL needed on Windows'],
+          {
+            list: [
+              "You already pay for ChatGPT: start with Codex, it is included in your plan.",
+              "You want the agent to carry a task from plan to verification and are fine paying from $20 a month: pick Claude Code.",
+              "You have never coded and want to build your own app: try Codex for free in the ChatGPT desktop app, or use Claude Code in its desktop app.",
+              "You work in VS Code and want to see every edit: both have VS Code extensions.",
+              "You do not want your code to leave your machine, or you do not want a subscription: run Claude Code or Codex on a local model with Ollama, if your computer is powerful enough.",
             ],
-          } },
-          { p: 'Claude Code, Cursor and Codex prices are as of November 21, 2026, for individuals on monthly billing. They change often: Cursor replaced its whole plan lineup during 2026. Check the official pages before you buy; the links are at the end of the article.' },
+          },
+          {
+            p: "Why Cursor is not here: by the end of 2026 it is used much less. A [count of public pull requests carrying agent signals](https://amplifying.ai/research/coding-agents-2026) for 2026 gives about 1.9M for Claude Code, about 290K for Codex and about 110K for Cursor. On top of that, Cursor was renamed Grok Build on November 30. I cover what happened to it in a [separate article on Cursor and Grok Build](/articles/cursor-grok-build).",
+          },
+          {
+            p: "Claude Code is my main working tool, so keep that in mind when you read my opinions. The facts were checked on December 27, 2026, links to the official pricing pages are at the end, and the conclusions are mine.",
+          },
         ],
       },
       {
-        title: 'Claude Code: an agent you hand a whole task to',
+        title: "Claude Code vs Codex comparison table",
         blocks: [
-          { p: 'Claude Code is built as an agent you hand a whole task to. You describe what you need, it writes a plan, changes files, runs tests and shows you the result. The main interface is the terminal, but the same agent is available in a desktop app and in the browser, so the black window is optional.' },
-          { list: [
-            'Claude Code\'s strength: long multi-step tasks and work in a large project. Plan mode, rewinding changes, subtasks handed to separate agents.',
-            'It adapts closely to a project: `CLAUDE.md`, skills, hooks, and external services connected through MCP.',
-            'Limitation: Claude models only, and no free plan. You need a subscription to try it.',
-            'Reading the changes takes discipline here: the agent does a lot in one pass, and a beginner can easily approve without looking.',
-          ] },
-          { p: 'I describe how to set it up and what to do in the first hour in a separate guide: [how to install Claude Code on Windows and Mac](/articles/claude-code-for-beginners).' },
+          {
+            table: {
+              head: ["Criterion", "Claude Code", "Codex"],
+              rows: [
+                ["Made by", "Anthropic", "OpenAI"],
+                [
+                  "Main form",
+                  "An agent in the terminal. Also a desktop app, a browser version, and VS Code and JetBrains extensions",
+                  "Part of ChatGPT: desktop app, web, terminal version, editor extension, cloud tasks",
+                ],
+                ["Models", "Claude", "OpenAI GPT-6 family models"],
+                ["Free plan", "No", "Yes, in the desktop app only. OpenAI does not publish the exact limit"],
+                [
+                  "Paid plans",
+                  "Pro $20 a month, Max $100 (5x the usage), Ultra $200 (10x)",
+                  "Go $8, desktop app only. Plus $20: web, terminal, editor, cloud tasks. Pro from $100",
+                ],
+                ["Project instructions file", "`CLAUDE.md`", "`AGENTS.md`"],
+                ["Windows, macOS, Linux", "Yes, no WSL needed on Windows", "Yes, no WSL needed on Windows"],
+                ["Open source", "No", "The Codex CLI terminal version"],
+              ],
+            },
+          },
+          {
+            p: "Prices are as of December 27, 2026, for individuals on monthly billing. They change several times a year, so check the official pages before you buy; the links are at the end of the article.",
+          },
         ],
       },
       {
-        title: 'Cursor: a code editor with a built-in agent',
+        title: "Claude Code: an agent you hand a whole task to",
         blocks: [
-          { p: 'Cursor is a code editor with an agent built in. If you have used VS Code, the interface is familiar from the first minute: files on the left, code in the middle, chat on the side. Each edit the agent makes is highlighted in the file, and you can accept or reject it piece by piece.' },
-          { list: [
-            'Cursor\'s strength: visibility. You see what changes and where, and it is easy to edit code by hand next to the agent.',
-            'You can pick models from different companies in one tool.',
-            'It has cloud agents that run a task without your computer, and Bugbot for reviewing pull requests.',
-            'The big change of 2026: after SpaceX bought the company, Cursor\'s plans were replaced with a shared subscription that also covers Grok and X. On the new plans, Claude and GPT models are billed separately at their API prices. The old plans remain only for people who signed up earlier.',
-          ] },
-        ],
-      },
-      {
-        title: 'Codex: OpenAI\'s agent inside ChatGPT',
-        blocks: [
-          { p: 'Codex is OpenAI\'s agent. It is now part of ChatGPT: you can give it tasks in the app, in the browser, from the terminal and from your editor. Its distinctive feature is cloud tasks: the agent works in an isolated environment on OpenAI\'s servers, you can run several tasks in parallel and get the result as a pull request on GitHub.' },
-          { list: [
-            'Codex\'s strength: it comes with a ChatGPT plan many people already have, and you can try it on the free plan.',
-            'The terminal version, Codex CLI, is open source.',
-            'Its instructions file, `AGENTS.md`, is also read by other tools, including Cursor.',
-            'Limitation: it runs on OpenAI models. Limits are published as estimated message ranges, so it is hard to predict your usage in advance.',
-          ] },
-        ],
-      },
-      {
-        title: 'What to choose in your situation',
-        blocks: [
-          { table: {
-            head: ['Situation', 'Where to start'],
-            rows: [
-              ['You have never coded and want to build your own app', 'Codex in ChatGPT, or Claude Code in the desktop app. Both let you start without a code editor.'],
-              ['You are learning to code and want to understand the code', 'Cursor: changes are visible in the file, so it is easier to study what the agent wrote.'],
-              ['You work as a developer in VS Code', 'Cursor, or the Claude Code extension for VS Code, depending on which models you prefer.'],
-              ['You have many tasks that can run in parallel', 'Codex cloud tasks or Cursor cloud agents.'],
-              ['You need to automate project routine: checks, releases, reviews', 'Claude Code: hooks, skills and running without an interface.'],
+          {
+            p: "Claude Code is built as an agent you hand a whole task to. You describe what you need, it writes a plan, changes files, runs tests and shows you the result. The main interface is the terminal, but the same agent is available in a desktop app and in the browser, so the black window is optional.",
+          },
+          {
+            list: [
+              "Claude Code's strength: long multi-step tasks and work in a large project. Plan mode, rewinding changes, subtasks handed to separate agents.",
+              "It adapts closely to a project: `CLAUDE.md`, skills, hooks, and external services connected through MCP.",
+              "Limitation: with Anthropic models there is no free plan; you need Pro or higher. You can run it for free on a local model with Ollama, see below.",
+              "Reading the changes takes discipline here: the agent does a lot in one pass, and a beginner can easily approve without looking.",
             ],
-          } },
+          },
+          {
+            p: "I describe how to set it up and what to do in the first hour in a separate guide: [how to install Claude Code on Windows and Mac](/articles/claude-code-for-beginners).",
+          },
         ],
       },
       {
-        title: 'What matters more than the tool',
+        title: "Codex: OpenAI's agent inside ChatGPT",
         blocks: [
-          { p: 'The skills carry over between Claude Code, Cursor and Codex. Once you have learned one, you pick up the next in a couple of days. These are worth learning in any of them:' },
-          { list: [
-            'Stating a task: what the result should be, what the constraints are, how to check it.',
-            'Reading changes before you accept them.',
-            'Keeping a project instructions file and updating it when the agent repeats the same mistake.',
-            'Using git so any bad edit can be undone.',
-            'Splitting a big task into steps and starting a new conversation for a new task.',
-          ] },
-          { p: 'You can combine tools. A common setup is the Cursor editor for reading and manual edits, with Claude Code or Codex running in a terminal next to it. For a beginner, though, I suggest staying in one tool for the first month: you learn faster what an agent can and cannot do. I teach these skills in my [AI coding mentoring](/services/ai).' },
+          {
+            p: "Codex is OpenAI's agent. It is now part of ChatGPT: you can give it tasks in the app, in the browser, from the terminal and from your editor. Its distinctive feature is cloud tasks: the agent works in an isolated environment on OpenAI's servers, you can run several tasks in parallel and get the result as a pull request on GitHub.",
+          },
+          {
+            list: [
+              "Codex's strength: it comes with a ChatGPT plan many people already have, and you can try it on the free plan in the desktop app.",
+              "On Free and Go, Codex works in the desktop app only. The terminal, web, editor and cloud tasks start with Plus.",
+              "The terminal version, Codex CLI, is open source. Its instructions file, `AGENTS.md`, is read by many other agents too.",
+              "Limitation: it runs on OpenAI models. Limits are published as estimated message ranges, so it is hard to predict your usage in advance.",
+            ],
+          },
         ],
       },
       {
-        title: 'Where to check current prices',
+        title: "Claude Code and Codex on local models with Ollama",
         blocks: [
-          { p: 'Plans for all three tools change several times a year. The official pages:' },
-          { list: [
-            '[Claude pricing](https://claude.com/pricing): Claude Code is included in the Pro and Max plans.',
-            '[Cursor pricing](https://cursor.com/pricing).',
-            '[ChatGPT pricing](https://chatgpt.com/pricing): Codex is included in ChatGPT plans.',
-          ] },
+          {
+            p: "Ollama runs open models on your own computer. Claude Code and Codex can use them instead of Anthropic's and OpenAI's cloud models: your code stays on your machine, and you do not need a Claude or ChatGPT subscription.",
+          },
+          {
+            steps: [
+              "Install Ollama: on Mac and Linux with `curl -fsSL https://ollama.com/install.sh | sh`, on Windows in PowerShell with `irm https://ollama.com/install.ps1 | iex`.",
+              "Install the agent itself: Claude Code with the [beginner guide](/articles/claude-code-for-beginners), Codex with `npm install -g @openai/codex`.",
+              "Start the agent through Ollama: `ollama launch claude` or `ollama launch codex`. Ollama asks you to pick a model and sets up the connection.",
+            ],
+          },
+          {
+            p: "To set up Claude Code by hand, three environment variables and a model name are enough:",
+          },
+          {
+            code: "export ANTHROPIC_AUTH_TOKEN=ollama\nexport ANTHROPIC_API_KEY=\"\"\nexport ANTHROPIC_BASE_URL=http://localhost:11434\nclaude --model qwen3.5",
+          },
+          {
+            p: "Codex has a built-in mode for this: `codex --oss -m gpt-oss:120b`. What to know before you start:",
+          },
+          {
+            list: [
+              "Agents need a long context: Ollama recommends at least 64k tokens. With less than 24 GB of VRAM the default is only 4k; raise it, for example, with `OLLAMA_CONTEXT_LENGTH=64000 ollama serve`.",
+              "So you need a powerful machine: a GPU with plenty of memory or a Mac with 32 GB or more. On an ordinary laptop the agent will be slow, and local models are noticeably weaker than Claude and GPT in the cloud.",
+              "Ollama also has cloud models with a `:cloud` suffix: they run without powerful hardware, but need an Ollama account and a paid plan or credits.",
+            ],
+          },
+          {
+            p: "Docs: [Claude Code with Ollama](https://docs.ollama.com/integrations/claude-code) and [Codex with Ollama](https://docs.ollama.com/integrations/codex).",
+          },
+        ],
+      },
+      {
+        title: "What to choose in your situation",
+        blocks: [
+          {
+            table: {
+              head: ["Situation", "Where to start"],
+              rows: [
+                [
+                  "You have never coded and want to build your own app",
+                  "Codex in the ChatGPT desktop app, or Claude Code in its desktop app. Both let you start without a code editor.",
+                ],
+                [
+                  "You are learning to code and want to understand the code",
+                  "The Claude Code or Codex extension for VS Code: edits are visible right in the file.",
+                ],
+                ["You have many tasks that can run in parallel", "Codex cloud tasks."],
+                [
+                  "You need to automate project routine: checks, releases, reviews",
+                  "Claude Code: hooks, skills and running without an interface.",
+                ],
+                ["Your code must not leave your machine", "Claude Code or Codex on a local model with Ollama."],
+              ],
+            },
+          },
+        ],
+      },
+      {
+        title: "What matters more than the tool",
+        blocks: [
+          {
+            p: "The skills carry over between Claude Code, Codex and similar agents. Once you have learned one, you pick up the next in a couple of days. These are worth learning in any of them:",
+          },
+          {
+            list: [
+              "Stating a task: what the result should be, what the constraints are, how to check it.",
+              "Reading changes before you accept them.",
+              "Keeping a project instructions file and updating it when the agent repeats the same mistake.",
+              "Using git so any bad edit can be undone.",
+              "Splitting a big task into steps and starting a new conversation for a new task.",
+            ],
+          },
+          {
+            p: "You can combine them: for example, Claude Code for big tasks in a project and Codex cloud tasks for small parallel ones. For a beginner, though, I suggest staying in one tool for the first month: you learn faster what an agent can and cannot do. I teach these skills in my [AI coding mentoring](/services/ai).",
+          },
+        ],
+      },
+      {
+        title: "Where to check current prices",
+        blocks: [
+          {
+            p: "Plans change several times a year. The official pages:",
+          },
+          {
+            list: [
+              "[Claude pricing](https://claude.com/pricing): Claude Code is included in Pro, Max and Ultra.",
+              "[ChatGPT pricing](https://chatgpt.com/pricing): Codex is included in ChatGPT plans.",
+              "[Ollama pricing](https://ollama.com/pricing): only needed for cloud models; local models are free.",
+            ],
+          },
         ],
       },
     ],
     faq: [
       {
-        q: 'Which is best for a beginner: Claude Code, Cursor or Codex?',
-        a: 'If you have never coded and want to build your own app, start with Codex in ChatGPT, which you can try for free, or with Claude Code in the desktop app. If you are learning to code and want to understand the code, pick Cursor: its edits are visible right in the file. The skills carry over between all three.',
+        q: "Which is best for a beginner: Claude Code or Codex?",
+        a: "If you already have ChatGPT, start with Codex: you can try it for free in the desktop app. If you are fine paying from $20 a month and want an agent that carries a whole task, pick Claude Code. The skills carry over between them in a couple of days.",
       },
       {
-        q: 'Which is cheapest: Claude Code, Cursor or Codex?',
-        a: 'As of November 2026, Codex and Cursor are the cheapest to start with: both have a free plan. Neither Cursor nor OpenAI publishes exact limits; you see what is left in your account. The cheapest paid plan is Cursor Plus at $8 a month, but it covers Grok models only. For regular work, Claude Code and Codex start at $20 a month, and Cursor Premium is $30.',
+        q: "Which is cheaper: Claude Code or Codex?",
+        a: "Codex: it has a free plan and Go at $8 a month, but on both it works in the desktop app only. Full Codex on ChatGPT Plus and Claude Code on Pro are $20 a month each. Both can run for free on a local model with Ollama if your computer is powerful enough.",
       },
       {
-        q: 'Can I use Claude models in Cursor?',
-        a: 'Yes, but on the new Cursor plans Claude, GPT and Gemini models are billed separately at API prices and are not covered by the subscription.',
+        q: "Can I use Claude Code for free?",
+        a: "Not with Anthropic models: you need Pro or higher. But you can connect Claude Code to a local model through Ollama with the command ollama launch claude. That needs a powerful computer, and local models are weaker than Claude in the cloud.",
       },
       {
-        q: 'What is the difference between CLAUDE.md and AGENTS.md?',
-        a: 'They serve the same purpose: a file with instructions for the agent about the project. CLAUDE.md is read by Claude Code; AGENTS.md is read by Codex and Cursor.',
+        q: "What is the difference between CLAUDE.md and AGENTS.md?",
+        a: "They serve the same purpose: a file with instructions for the agent about the project. CLAUDE.md is read by Claude Code; AGENTS.md is read by Codex and most other agents.",
       },
       {
-        q: 'Do I need to know how to code to use Claude Code, Cursor or Codex?',
-        a: 'Not to build a first prototype. To get a project into a working state and maintain it, you need to understand what the agent wrote, at least well enough to read the code.',
+        q: "What happened to Cursor?",
+        a: "On November 30, 2026, SpaceX renamed Cursor to Grok Build. I cover what changed and whether to switch in a separate article on Cursor and Grok Build.",
+      },
+      {
+        q: "Do I need to know how to code to use Claude Code or Codex?",
+        a: "Not to build a first prototype. To get a project into a working state and maintain it, you need to understand what the agent wrote, at least well enough to read the code.",
       },
     ],
     ctaTitle: "Can't decide?",
     ctaText: "Tell me what you want to build. I'll suggest which tool to start with and help you get comfortable in it.",
+  },
+  cursorGrokBuild: {
+    title: "What Happened to Cursor: Grok Build, Pricing and Where to Switch in 2027",
+    description: "Cursor is now called Grok Build: what changed after the SpaceX acquisition, the new plans, what happened to Claude and GPT models, and what to use instead of Cursor — Claude Code or Codex.",
+    h1: "What Happened to Cursor: It Is Now Grok Build",
+    lead: "On November 30, 2026, SpaceX renamed Cursor to Grok Build. The editor works as before, but the plans were replaced with a Grok subscription, and other companies' models are now billed separately. Below: what changed, what it costs, and when it makes sense to switch to Claude Code or Codex. The facts were checked on December 27, 2026.",
+    sections: [
+      {
+        title: "What happened to Cursor",
+        blocks: [
+          {
+            list: [
+              "In the summer of 2026, SpaceX bought the company behind Cursor and merged it with the team that builds Grok.",
+              "Cursor's plans were replaced with a shared Grok subscription that covers Grok chat, Grok Build and API access.",
+              "On November 30, 2026, Cursor was renamed Grok Build. cursor.com now says \"Cursor is now Grok Build\", and the pricing page redirects to grok.com.",
+              "The terminal version runs with the `grok` command. In Slack and GitHub you now mention the agent as @Build instead of @Cursor.",
+            ],
+          },
+          {
+            p: "More on the rename in [Engadget's report](https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/).",
+          },
+        ],
+      },
+      {
+        title: "Grok Build plans at the end of 2026",
+        blocks: [
+          {
+            table: {
+              head: ["Plan", "Price per month", "What you get"],
+              rows: [
+                ["Free", "$0", "A limited number of chat and agent requests"],
+                ["Plus", "$8", "Grok chat, Grok Build, API access. No cloud agents"],
+                ["Premium", "$30", "4x the usage of Plus, cloud agents, code review"],
+                ["Super", "$100", "15x the usage of Plus"],
+                ["Ultra", "$200", "50x the usage of Plus"],
+              ],
+            },
+          },
+          {
+            p: "Prices exclude taxes, as of December 27, 2026. The old Cursor plans remain for people who signed up earlier. Current prices are on the [Grok pricing page](https://grok.com/pricing).",
+          },
+        ],
+      },
+      {
+        title: "What happened to Claude and GPT models",
+        blocks: [
+          {
+            p: "Grok Build's main models are Grok's own. Other companies' models are available, but they are billed separately and not covered by the subscription.",
+          },
+          {
+            p: "OpenAI models are uncertain: according to [Engadget](https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/), OpenAI planned to cut off Cursor's access on November 12 but temporarily extended it without saying until when. If you used Cursor for GPT, plan for that.",
+          },
+        ],
+      },
+      {
+        title: "What stayed the same",
+        blocks: [
+          {
+            list: [
+              "The editor itself, based on VS Code: files, code, chat and every agent edit highlighted.",
+              "Project rules in `.cursor/rules` (`.mdc` files) and `AGENTS.md` still work. The terminal version also reads `.grok/rules`.",
+              "Cloud agents and pull request review, but only on Premium and above.",
+            ],
+          },
+        ],
+      },
+      {
+        title: "Should you stay on Grok Build",
+        blocks: [
+          {
+            list: [
+              "Stay if you like working in the editor and Grok models suit you.",
+              "Switch if you used Cursor for Claude or GPT models: they are now billed separately, and Claude Code or Codex itself is better value.",
+              "Switch if you want predictability: in 2026 Cursor changed its owner, its plans and its name.",
+            ],
+          },
+          {
+            p: "The most popular replacements are Claude Code and Codex. Both have VS Code extensions, so you can keep a familiar editor. I compare them in [Claude Code vs Codex](/articles/claude-code-vs-codex), including how to run them on local models with Ollama.",
+          },
+        ],
+      },
+      {
+        title: "How to move your settings from Cursor",
+        blocks: [
+          {
+            list: [
+              "Move your rules from `.cursor/rules` into `AGENTS.md` at the project root: Codex and many other agents read it.",
+              "For Claude Code, create `CLAUDE.md`: the easiest way is to run `/init` in the project and then add your rules.",
+              "MCP servers are set up separately in each agent, so list your connected services in advance.",
+            ],
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Was Cursor shut down?",
+        a: "No. On November 30, 2026, it was renamed Grok Build. You can still download the editor from cursor.com.",
+      },
+      {
+        q: "How much does Grok Build cost?",
+        a: "There is a free plan. Paid plans: Plus at $8, Premium at $30, Super at $100 and Ultra at $200 a month. Cloud agents start with Premium.",
+      },
+      {
+        q: "Can I use Claude models in Grok Build?",
+        a: "Yes, but other companies' models, including Claude, are billed separately and are not covered by the subscription.",
+      },
+      {
+        q: "What should I use instead of Cursor?",
+        a: "Most often Claude Code or Codex; both have VS Code extensions.",
+      },
+    ],
+    ctaTitle: "I can help you switch",
+    ctaText: "Message me: we'll go over your project and set up Claude Code or Codex so the move takes one evening.",
   },
 }

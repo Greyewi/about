@@ -110,7 +110,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: 'AI coding mentoring',
     summary: 'How to build AI agents, prompting, Cursor and local models, with no coding background needed.',
     h1: 'AI Coding Mentor: AI Agents, Prompting & Cursor',
-    lead: 'One-on-one coaching on coding with AI: building your own AI agents, prompting, working in Cursor and running local models. No coding background needed. Claude Code and vibe coding have their own program, linked below.',
+    lead: 'One-on-one coaching on coding with AI: building your own AI agents, prompting, working in Cursor (now called Grok Build) and running local models. No coding background needed. Claude Code and vibe coding have their own program, linked below.',
     sections: [
       {
         title: 'What you will learn',
