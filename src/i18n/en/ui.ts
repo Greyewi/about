@@ -79,5 +79,9 @@ export const ui: UiText = {
     mockInterviewDescription: 'Mock technical interview with a senior engineer: JavaScript, React, Node.js, SQL, live coding and system design. Detailed feedback and a prep plan. Students work at Yandex, Ozon, Uber and Disney.',
     frontendMentoringTitle: 'React & JavaScript Mentor for Developers, 1:1 — Sergey Suntsev',
     frontendMentoringDescription: 'One-on-one frontend mentoring: JavaScript, TypeScript, React and Next.js, code review, portfolio projects and growing from junior to middle. Students work at Yandex, Ozon, Uber and Disney.',
+    web3Title: 'Web3 & Solidity Mentor: Building dApps on Ethereum — Sergey Suntsev',
+    web3Description: 'One-on-one Web3 mentoring on Ethereum and EVM chains: Solidity smart contracts, MetaMask and WalletConnect, React dApps with wagmi and viem, ERC-20 tokens and NFTs, Web3 interview prep.',
+    solanaTitle: 'Solana Developer Mentor: dApps, Wallets & Bots with @solana/web3.js — Sergey Suntsev',
+    solanaDescription: 'One-on-one Solana development mentoring: accounts and transactions, Phantom and Wallet Adapter, React dApps, SPL tokens, Node.js trading bots and reading on-chain data.',
   },
 }

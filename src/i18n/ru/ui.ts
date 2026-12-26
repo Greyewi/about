@@ -79,5 +79,9 @@ export const ui: UiText = {
     mockInterviewDescription: 'Мок-собеседование с senior-разработчиком: JavaScript, React, Node.js, SQL, live coding и system design. Подробный разбор и план подготовки. Ученики работают в Яндексе, Ozon, Т-Банке и Сбере.',
     frontendMentoringTitle: 'Ментор по frontend онлайн: JavaScript, TypeScript, React — Сергей Сунцев',
     frontendMentoringDescription: 'Индивидуальный ментор по фронтенду: JavaScript, TypeScript, React и Next.js, ревью кода, проекты для портфолио и рост от junior до middle. Ученики работают в Яндексе, Ozon, Т-Банке и Сбере.',
+    web3Title: 'Ментор по Web3 и Solidity онлайн: dApp на Ethereum — Сергей Сунцев',
+    web3Description: 'Индивидуальное обучение Web3-разработке на Ethereum и EVM-сетях: смарт-контракты на Solidity, MetaMask и WalletConnect, dApp на React с wagmi и viem, токены ERC-20 и NFT, подготовка к собеседованию в Web3.',
+    solanaTitle: 'Ментор по Solana онлайн: dApp, кошельки и боты на @solana/web3.js — Сергей Сунцев',
+    solanaDescription: 'Индивидуальное обучение разработке на Solana: аккаунты и транзакции, кошельки Phantom и Wallet Adapter, dApp на React, SPL-токены, торговые боты на Node.js и чтение данных из сети.',
   },
 }

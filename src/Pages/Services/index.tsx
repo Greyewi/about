@@ -8,7 +8,7 @@ import ServiceCard from '../../Components/ServiceCard'
 
 // Services grouped by audience: people learning or growing in tech, and businesses.
 const GROUPS: { title: 'groupPeople' | 'groupBusiness'; ids: ServiceId[] }[] = [
-    { title: 'groupPeople', ids: ['mentoring', 'qa', 'ai'] },
+    { title: 'groupPeople', ids: ['mentoring', 'qa', 'ai', 'web3'] },
     { title: 'groupBusiness', ids: ['business'] },
 ]
 

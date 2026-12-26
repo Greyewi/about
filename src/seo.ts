@@ -6,7 +6,7 @@ import { cvStructure } from './i18n/structure'
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '')
 
 // Routes listed in sitemap.xml, in both locales.
-export const PUBLIC_ROUTES = ['/', '/services', '/services/mentoring', '/services/mentoring/frontend', '/services/mentoring/mock-interview', '/services/qa', '/services/ai', '/services/ai/claude-code', '/services/business', '/history', '/cv']
+export const PUBLIC_ROUTES = ['/', '/services', '/services/mentoring', '/services/mentoring/frontend', '/services/mentoring/mock-interview', '/services/qa', '/services/ai', '/services/ai/claude-code', '/services/business', '/services/web3', '/services/web3/solana', '/history', '/cv']
 
 // Per-page SEO passed through pageProps by pages whose title is not keyed by route (articles).
 export interface PageSeo {

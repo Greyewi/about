@@ -9,6 +9,8 @@ export const SERVICE_PATHS: Record<ServiceId, string> = {
   claudeCode: '/services/ai/claude-code',
   mockInterview: '/services/mentoring/mock-interview',
   frontendMentoring: '/services/mentoring/frontend',
+  web3: '/services/web3',
+  solana: '/services/web3/solana',
 }
 
 // Child page -> its hub. Hubs are listed on /services; children are linked from their hub.
@@ -16,6 +18,7 @@ export const SERVICE_PARENT: Partial<Record<ServiceId, ServiceId>> = {
   claudeCode: 'ai',
   mockInterview: 'mentoring',
   frontendMentoring: 'mentoring',
+  solana: 'web3',
 }
 
 export const childrenOf = (id: ServiceId): ServiceId[] =>
@@ -27,6 +30,7 @@ const ACCENTS: Partial<Record<ServiceId, string>> = {
   qa: '#7FD8FF',
   ai: '#FFD36E',
   business: '#FF9F7F',
+  web3: '#C3A6FF',
 }
 
 export const serviceAccent = (id: ServiceId): string =>

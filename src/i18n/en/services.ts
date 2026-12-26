@@ -387,4 +387,113 @@ export const services: Record<ServiceId, ServicePageText> = {
     ctaTitle: 'Tell me where you want to start',
     ctaText: 'We will review your level and make a plan.',
   },
+  web3: {
+    name: 'Web3 & Solidity mentoring',
+    summary: 'dApps on Ethereum and EVM chains: Solidity smart contracts, wallets, transactions and Web3 interview prep. Solana has its own page.',
+    h1: 'Web3 Mentor: Solidity Smart Contracts and dApps on Ethereum',
+    lead: 'One-on-one Web3 development lessons on Ethereum and EVM chains: smart contracts, wallets, transactions and dApp frontends. I led development at a Web3 startup, where I built an NFT marketplace, WalletConnect sign-in and an Ethereum block parser. Solana has a separate program, linked below.',
+    sections: [
+      {
+        title: 'What I help with',
+        items: [
+          'How Ethereum works: accounts, transactions, gas, nodes and RPC.',
+          'Solidity smart contracts: write, test, deploy to a testnet and call them from the UI.',
+          'Connecting wallets: MetaMask and WalletConnect v2.',
+          'dApp frontends in React and TypeScript: wagmi, viem and ethers.js.',
+          'Tokens and NFTs: ERC-20 and ERC-721 standards.',
+          'Reading chain data: contract events, block parsing, WebSocket subscriptions.',
+          'Security: common mistakes in contracts and in handling keys.',
+          'Prep for interviews at Web3 companies.',
+        ],
+      },
+      {
+        title: 'Who it is for',
+        items: [
+          'Frontend and full-stack developers who want to move into Web3.',
+          'Developers who need to build a dApp or a blockchain integration at work.',
+          'People preparing for an interview at a Web3 project.',
+        ],
+      },
+      {
+        title: 'How it works',
+        items: [
+          'On the first call we get to know each other, review your level and goal, and make a plan.',
+          'We build your own small dApp, from contract to UI, and launch it on a testnet.',
+          'We work through your project and work tasks.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do I need programming experience?',
+        a: 'You need basic JavaScript or TypeScript. If you do not have it yet, we will start with the basics in programming lessons.',
+      },
+      {
+        q: 'Which should I choose: Ethereum or Solana?',
+        a: 'It depends on your goal. Ethereum and EVM chains have more jobs and Solidity contracts; Solana has faster, cheaper transactions and is popular for trading and bots. We will decide on the first call.',
+      },
+      {
+        q: 'Do I need to buy crypto for the lessons?',
+        a: 'No. We do everything on testnets, where coins are free.',
+      },
+      {
+        q: 'Do you work with other chains?',
+        a: 'Yes, for example TON. But my main focus is Ethereum, EVM-compatible chains and Solana.',
+      },
+    ],
+    ctaTitle: 'Tell me what you want to build',
+    ctaText: 'Message me: we will go over your experience and goal and make a plan.',
+  },
+  solana: {
+    name: 'Solana development mentoring',
+    summary: 'dApps and bots on Solana: accounts and transactions, Phantom and Wallet Adapter, SPL tokens, @solana/web3.js.',
+    h1: 'Solana Mentor: dApps, Wallets and Trading Bots',
+    lead: 'One-on-one Solana development lessons: how accounts and transactions work, connecting wallets, and building dApps and bots in TypeScript. At a Web3 startup I built a Solana trading bot system and took part in a Solana hackathon.',
+    sections: [
+      {
+        title: 'What I help with',
+        items: [
+          'How Solana works: accounts, programs, transactions, fees and priority fees, RPC.',
+          'Connecting wallets: Phantom and Solana Wallet Adapter.',
+          'dApp frontends in React and TypeScript with @solana/web3.js.',
+          'SPL tokens: minting, transfers, associated token accounts.',
+          'Calling Solana programs from the client and reading their transactions.',
+          'Trading bots and Node.js backends: sending transactions, account and log subscriptions over WebSockets.',
+          'Why transactions fail: blockhash expiry, compute limits, retries.',
+        ],
+      },
+      {
+        title: 'Who it is for',
+        items: [
+          'JavaScript and TypeScript developers who want to build on Solana.',
+          'People building trading bots or token tools.',
+          'Web3 developers with Ethereum experience moving to Solana.',
+        ],
+      },
+      {
+        title: 'How it works',
+        items: [
+          'On the first call we get to know each other, review your level and goal, and make a plan.',
+          'We build your own project on devnet: a wallet, a token, a dApp or a bot.',
+          'We work through your code and work tasks.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do I need to know Rust?',
+        a: 'No. TypeScript is enough for dApps, bots and token work: we use existing Solana programs from the client.',
+      },
+      {
+        q: 'How is Solana different from Ethereum for a developer?',
+        a: 'The data model differs: state lives in separate accounts, not inside the contract. Transactions are faster and cheaper but have their own limits. We cover this in the first lessons.',
+      },
+      {
+        q: 'Do I need to buy SOL for the lessons?',
+        a: 'No. We work on devnet, where test coins are free.',
+      },
+    ],
+    ctaTitle: 'Tell me what you want to build on Solana',
+    ctaText: 'Message me: we will go over your task and make a plan.',
+  },
 }

@@ -62,6 +62,8 @@ const ROUTE_SEO_KEYS: Record<string, { title: keyof SeoText; description: keyof 
   '/services/ai/claude-code': { title: 'claudeCodeTitle', description: 'claudeCodeDescription' },
   '/services/mentoring/mock-interview': { title: 'mockInterviewTitle', description: 'mockInterviewDescription' },
   '/services/mentoring/frontend': { title: 'frontendMentoringTitle', description: 'frontendMentoringDescription' },
+  '/services/web3': { title: 'web3Title', description: 'web3Description' },
+  '/services/web3/solana': { title: 'solanaTitle', description: 'solanaDescription' },
 }
 
 const OG_LOCALES: Record<string, string> = { en: 'en_US', ru: 'ru_RU' }

@@ -26,6 +26,10 @@ export interface SeoText {
   mockInterviewDescription: string
   frontendMentoringTitle: string
   frontendMentoringDescription: string
+  web3Title: string
+  web3Description: string
+  solanaTitle: string
+  solanaDescription: string
 }
 
 export interface UiText {
@@ -129,7 +133,7 @@ export interface CvText {
   }>
 }
 
-export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring'
+export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana'
 
 export interface ServiceSection {
   title: string
