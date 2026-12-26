@@ -32,6 +32,9 @@ export const Steps = styled.ol`
 `
 
 export const InlineCode = styled.code`
+  /* A lone generic 'monospace' makes browsers shrink the base size to 13px;
+     naming it twice keeps the size relative to the surrounding text. */
+  font-family: monospace, monospace;
   padding: 1px 5px;
   border-radius: 3px;
   background: ${variables.blue20Color};

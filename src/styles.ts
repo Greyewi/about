@@ -27,6 +27,12 @@ export const GlobalStyles = createGlobalStyle`
     justify-content: center;
   }
 
+  /* body is a flex row, so without this the app root grows to the widest
+     unbreakable child (code blocks, tables) and the page scrolls sideways on phones. */
+  #__next {
+    min-width: 0;
+  }
+
   a {
     text-decoration: none;
     color: ${variables.text20Color}
