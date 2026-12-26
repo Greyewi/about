@@ -93,7 +93,7 @@ function Service({ id }: Props) {
                 <Title>{page.h1}</Title>
                 <Lead>{page.lead}</Lead>
                 <Price>{isBusiness ? ui.service.businessPrice : ui.service.price}</Price>
-                <Reviews>{ui.service.rating(PROFI_RATING.value, PROFI_RATING.count)} <a href={PROFI_URL} target="_blank" rel="noopener noreferrer">Profi.ru</a>.</Reviews>
+                <Reviews>{(isBusiness ? ui.service.businessRating : ui.service.rating)(PROFI_RATING.value, PROFI_RATING.count)} <a href={PROFI_URL} target="_blank" rel="noopener noreferrer">Profi.ru</a>.</Reviews>
                 {page.sections.map(section => (
                     <section key={section.title}>
                         <SectionTitle>{section.title}</SectionTitle>

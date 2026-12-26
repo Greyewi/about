@@ -496,4 +496,61 @@ export const services: Record<ServiceId, ServicePageText> = {
     ctaTitle: 'Tell me what you want to build on Solana',
     ctaText: 'Message me: we will go over your task and make a plan.',
   },
+  seo: {
+    name: 'AI-powered SEO & GEO',
+    summary: 'Site audit, consulting and implementation, so people find you in Google and in ChatGPT and Perplexity answers.',
+    h1: 'AI-Powered SEO & GEO: Get Found in Search and AI Answers',
+    lead: 'I audit your site, give you a plan and implement the fixes: technical SEO, structured data and GEO, which means preparing a site so that ChatGPT, Perplexity and Google AI answers name it. I did everything below on my own site, and my analytics already show visitors coming from ChatGPT.',
+    sections: [
+      {
+        title: 'What I do',
+        items: [
+          'Technical audit: indexing, speed, mobile, sitemap, robots.txt, duplicates and canonical tags.',
+          'Content audit: which customer queries you have pages for and which you do not.',
+          'Structured data: organization, services, prices, FAQ, reviews, breadcrumbs.',
+          'GEO: llms.txt, pages and wording that AI models can quote, and checking what ChatGPT, Perplexity and Google AI say about you.',
+          'Search engine setup: Google Search Console, Bing Webmaster Tools, IndexNow.',
+          'Analytics: GA4 and lead events, so you can see where customers come from.',
+          'A page plan for real queries and AI-assisted copy, reviewed by a human.',
+          'Implementing fixes in React and Next.js code, or writing tasks for your developer.',
+        ],
+      },
+      {
+        title: 'How we work',
+        items: [
+          'Audit and report: what keeps your site from being found and what to fix first.',
+          'Implementation: by me or together with your team.',
+          'A follow-up check after 4–6 weeks: impressions, clicks, leads and AI answers.',
+        ],
+      },
+      {
+        title: 'Who it is for',
+        items: [
+          'Small and mid-sized businesses with a site but few leads from search.',
+          'Experts and service companies whose clients search through ChatGPT.',
+          'Teams who want an outside view before a redesign or a launch.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is GEO different from SEO?',
+        a: 'SEO is about rankings in search results. GEO is about AI models such as ChatGPT and Perplexity knowing about you and naming you in answers. They overlap a lot: clear structure, markup and useful pages help both.',
+      },
+      {
+        q: 'When will I see results?',
+        a: 'The first changes in impressions usually show a few weeks after the fixes go live. Nobody can honestly guarantee rankings or a specific traffic increase, so I show before and after measurements.',
+      },
+      {
+        q: 'What platform does my site need to be on?',
+        a: 'Any. The audit and the plan do not depend on the platform. I implement code fixes myself in React and Next.js; for other platforms I write tasks for your developer.',
+      },
+      {
+        q: 'Can I order just the audit?',
+        a: 'Yes. You get a report with problems and a prioritized plan, and you can implement it yourself.',
+      },
+    ],
+    ctaTitle: 'Tell me about your site',
+    ctaText: 'Send me a link: I will look at what keeps people from finding you and suggest a plan.',
+  },
 }

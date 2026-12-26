@@ -30,6 +30,8 @@ export interface SeoText {
   web3Description: string
   solanaTitle: string
   solanaDescription: string
+  seoTitle: string
+  seoDescription: string
 }
 
 export interface UiText {
@@ -71,6 +73,8 @@ export interface UiText {
     businessPaymentFaq: { q: string; a: string }
     // Rating line; followed by a link to Profi.ru.
     rating: (value: number, count: number) => string
+    // Same rating on business pages, worded for clients rather than students.
+    businessRating: (value: number, count: number) => string
     // Heading of the student quotes block (RU pages only).
     reviewsTitle: string
     // Heading of the plain list of related articles on a service page.
@@ -133,7 +137,7 @@ export interface CvText {
   }>
 }
 
-export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana'
+export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana' | 'seo'
 
 export interface ServiceSection {
   title: string
