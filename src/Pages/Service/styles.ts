@@ -21,7 +21,7 @@ export const Title = styled.h1`
   margin: 0 0 20px 0;
 
   .locale-ru & {
-    font-size: 22px;
+    font-size: 24px;
   }
 
   @media (max-width: 768px) {

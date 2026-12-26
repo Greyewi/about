@@ -34,7 +34,7 @@ export const Legend = styled.h1`
   text-shadow: 0 -0.3em 0 transparent, 0 0.3em 0 transparent, -0.2em 0 0 transparent, 0.2em 0 0 transparent;
 
   .locale-ru & {
-    font-size: 24px;
+    font-size: 26px;
     line-height: 165%;
   }
 
@@ -43,7 +43,7 @@ export const Legend = styled.h1`
     margin: 50px ${variables.mobileGutter} 10px;
 
     .locale-ru & {
-      font-size: 16px;
+      font-size: 20px;
     }
   }
 `
