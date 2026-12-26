@@ -3,10 +3,11 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Card, Reviews, Price, Quote } from './styles'
+import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Reviews, Price, Quote } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { Locale, ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
+import ServiceCard from '../../Components/ServiceCard'
 import { SITE_URL, PROFI_URL, PRICE, jsonLd, localePath } from '../../seo'
 import { PROFI_RATING, REVIEWS_BY_SERVICE, reviewMonth } from '../../reviews'
 import { SERVICE_PATHS, SERVICE_PARENT, childrenOf } from '../../serviceTree'
@@ -116,13 +117,7 @@ function Service({ id }: Props) {
                     <section>
                         <SectionTitle>{ui.service.subpagesTitle}</SectionTitle>
                         <Cards>
-                            {subpages.map(child => (
-                                <Card as={Link} key={child} href={SERVICE_PATHS[child]}>
-                                    <SectionTitle>{services[child].name}</SectionTitle>
-                                    <p>{services[child].summary}</p>
-                                    <span>{ui.service.more} →</span>
-                                </Card>
-                            ))}
+                            {subpages.map(child => <ServiceCard key={child} id={child} />)}
                         </Cards>
                     </section>
                 )}

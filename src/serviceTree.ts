@@ -20,3 +20,14 @@ export const SERVICE_PARENT: Partial<Record<ServiceId, ServiceId>> = {
 
 export const childrenOf = (id: ServiceId): ServiceId[] =>
   (Object.keys(SERVICE_PARENT) as ServiceId[]).filter(child => SERVICE_PARENT[child] === id)
+
+// Accent color of each top-level service; subpages use their parent's color.
+const ACCENTS: Partial<Record<ServiceId, string>> = {
+  mentoring: '#82F9A1',
+  qa: '#7FD8FF',
+  ai: '#FFD36E',
+  business: '#FF9F7F',
+}
+
+export const serviceAccent = (id: ServiceId): string =>
+  ACCENTS[SERVICE_PARENT[id] ?? id] ?? '#82F9A1'

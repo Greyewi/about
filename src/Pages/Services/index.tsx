@@ -1,11 +1,10 @@
 import React from 'react'
-import Link from 'next/link'
 import { Wrapper } from '../../styles'
-import { Article, Title, Lead, SectionTitle, Cards, Card } from '../Service/styles'
+import { Article, Title, Lead, SectionTitle, Cards } from '../Service/styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { ServiceId } from '../../i18n/types'
-import { SERVICE_PATHS } from '../../serviceTree'
 import Contact from '../../Components/Contact'
+import ServiceCard from '../../Components/ServiceCard'
 
 // Services grouped by audience: people learning or growing in tech, and businesses.
 const GROUPS: { title: 'groupPeople' | 'groupBusiness'; ids: ServiceId[] }[] = [
@@ -14,7 +13,7 @@ const GROUPS: { title: 'groupPeople' | 'groupBusiness'; ids: ServiceId[] }[] = [
 ]
 
 function Services() {
-    const { services, ui } = useTranslation()
+    const { ui } = useTranslation()
     return (
         <Wrapper>
             <Article>
@@ -24,13 +23,7 @@ function Services() {
                     <React.Fragment key={group.title}>
                         <SectionTitle>{ui.service[group.title]}</SectionTitle>
                         <Cards>
-                            {group.ids.map(id => (
-                                <Card as={Link} key={id} href={SERVICE_PATHS[id]}>
-                                    <SectionTitle as="h3">{services[id].name}</SectionTitle>
-                                    <p>{services[id].summary}</p>
-                                    <span>{ui.service.more} →</span>
-                                </Card>
-                            ))}
+                            {group.ids.map(id => <ServiceCard key={id} id={id} />)}
                         </Cards>
                     </React.Fragment>
                 ))}

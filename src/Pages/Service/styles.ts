@@ -108,19 +108,73 @@ export const Cards = styled.div`
 export const Card = styled.a`
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  overflow: hidden;
   border: 1px solid ${variables.blue40Color};
   border-radius: 5px;
-  background: ${variables.blue30Color};
+  background: ${variables.blue10Color};
   color: ${variables.text20Color};
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
 
-  &:hover {
-    border-color: ${variables.glow20Color};
+  &:hover, &:focus-visible {
+    border-color: var(--accent);
+    box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 25%, transparent);
+    outline: none;
+  }
+`
+
+export const CardBar = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background: ${variables.blue30Color};
+  border-bottom: 1px solid ${variables.blue40Color};
+
+  > i {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    background: ${variables.blue40Color};
   }
 
-  > h2, > h3 {
-    margin-top: 0;
+  > i:first-child {
+    background: var(--accent);
+  }
+
+  > code {
+    flex: 1;
+    min-width: 0;
+    margin-left: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: inherit;
+    font-size: 12px;
+    opacity: 0.8;
+  }
+
+  > svg {
+    flex: none;
+  }
+`
+
+export const CardBody = styled.div`
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 16px 18px;
+
+  > h3 {
+    margin: 0 0 10px 0;
+    color: ${variables.text10Color};
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 26px;
+  }
+
+  > h3 > b {
+    color: var(--accent);
+    font-weight: normal;
   }
 
   > p {
@@ -129,7 +183,27 @@ export const Card = styled.a`
   }
 
   > span {
-    color: ${variables.glow20Color};
+    color: var(--accent);
+  }
+
+  > span > em {
+    font-style: normal;
+    opacity: 0;
+  }
+
+  ${Card}:hover & > span > em, ${Card}:focus-visible & > span > em {
+    opacity: 1;
+    animation: card-cursor-blink 1s steps(1) infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    ${Card}:hover & > span > em, ${Card}:focus-visible & > span > em {
+      animation: none;
+    }
+  }
+
+  @keyframes card-cursor-blink {
+    50% { opacity: 0; }
   }
 `
 

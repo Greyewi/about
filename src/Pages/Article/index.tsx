@@ -3,11 +3,12 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article as ArticleBox, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Card } from '../Service/styles'
+import { Article as ArticleBox, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards } from '../Service/styles'
 import { Byline, Paragraph, Steps, InlineCode, TextLink, CodeBlock, TableScroll, Table } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { ArticleBlock, ArticleId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
+import ServiceCard from '../../Components/ServiceCard'
 import { SITE_URL, SAME_AS, jsonLd, localePath } from '../../seo'
 import { SERVICE_PATHS, SERVICE_PARENT } from '../../serviceTree'
 import { ARTICLES, articlePath } from '../../articles'
@@ -145,11 +146,7 @@ function Article({ id }: Props) {
                 <section>
                     <SectionTitle>{ui.article.relatedService}</SectionTitle>
                     <Cards>
-                        <Card as={Link} href={SERVICE_PATHS[service]}>
-                            <SectionTitle as="h3">{services[service].name}</SectionTitle>
-                            <p>{services[service].summary}</p>
-                            <span>{ui.service.more} →</span>
-                        </Card>
+                        <ServiceCard id={service} />
                     </Cards>
                 </section>
                 <Cta>
