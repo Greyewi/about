@@ -3,7 +3,7 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards, Reviews, Price, Quote } from './styles'
+import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, CardList, Reviews, Price, Quote } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { Locale, ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
@@ -116,9 +116,9 @@ function Service({ id }: Props) {
                 {subpages.length > 0 && (
                     <section>
                         <SectionTitle>{ui.service.subpagesTitle}</SectionTitle>
-                        <Cards>
+                        <CardList>
                             {subpages.map(child => <ServiceCard key={child} id={child} />)}
-                        </Cards>
+                        </CardList>
                     </section>
                 )}
                 <section>

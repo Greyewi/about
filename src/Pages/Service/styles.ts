@@ -83,6 +83,8 @@ export const Answer = styled.p`
 `
 
 export const Cta = styled.section`
+  box-sizing: border-box;
+  max-width: 70ch;
   margin-top: 48px;
   padding: 24px;
   border: 1px solid ${variables.blue40Color};
@@ -108,7 +110,16 @@ export const Cards = styled.div`
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 24px;
-  margin: 0 0 24px 0;
+  /* A bordered card needs more air under a heading than a line of text (12px). */
+  margin: 24px 0 24px 0;
+`
+
+// Cards inside running text ("see also" links): full text width, one per row.
+export const CardList = styled.div`
+  display: grid;
+  gap: 12px;
+  max-width: 70ch;
+  margin: 24px 0 24px 0;
 `
 
 export const Card = styled.a`
@@ -221,6 +232,8 @@ export const Price = styled.p`
 
 export const Quote = styled.blockquote`
   margin: 0 0 24px 0;
+  box-sizing: border-box;
+  max-width: 70ch;
   padding: 0 0 0 16px;
   border-left: 2px solid ${variables.glow20Color};
 

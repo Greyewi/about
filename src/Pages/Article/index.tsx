@@ -3,7 +3,7 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article as ArticleBox, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, Cards } from '../Service/styles'
+import { Article as ArticleBox, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, CardList } from '../Service/styles'
 import { Byline, Paragraph, Steps, InlineCode, TextLink, CodeBlock, TableScroll, Table } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { ArticleBlock, ArticleId } from '../../i18n/types'
@@ -145,9 +145,9 @@ function Article({ id }: Props) {
                 </section>
                 <section>
                     <SectionTitle>{ui.article.relatedService}</SectionTitle>
-                    <Cards>
+                    <CardList>
                         <ServiceCard id={service} />
-                    </Cards>
+                    </CardList>
                 </section>
                 <Cta>
                     <SectionTitle>{page.ctaTitle}</SectionTitle>
