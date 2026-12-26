@@ -17,7 +17,9 @@ export const Title = styled.h1`
   font-family: var(--font-display), Roboto, serif;
   font-weight: 500;
   font-size: 28px;
-  line-height: 150%;
+  /* px, not %: RU uses a smaller font, and an equal line box keeps the page
+     from shifting when switching languages. */
+  line-height: 42px;
   margin: 0 0 20px 0;
 
   .locale-ru & {
@@ -26,6 +28,7 @@ export const Title = styled.h1`
 
   @media (max-width: 768px) {
     font-size: 20px;
+    line-height: 30px;
 
     .locale-ru & {
       font-size: 16px;

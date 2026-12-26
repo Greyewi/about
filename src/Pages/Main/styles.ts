@@ -24,7 +24,10 @@ const MyPhoto = typeof MyPhotoImport === 'string' ? MyPhotoImport : (MyPhotoImpo
 export const Legend = styled.h1`
   color: ${variables.glow10Color};
   font-family: var(--font-display), Roboto, serif;
-  line-height: 179%;
+  /* Fixed in px, not %, so the RU heading (smaller font, no Cyrillic in
+     Legend) takes the same height and the text below stays in place when
+     switching languages. */
+  line-height: 57px;
   font-weight: 500;
   font-size: 32px;
   margin: 100px 0 10px 13%;
@@ -35,11 +38,11 @@ export const Legend = styled.h1`
 
   .locale-ru & {
     font-size: 26px;
-    line-height: 165%;
   }
 
   @media (max-width: 768px) {
     font-size: 25px;
+    line-height: 45px;
     margin: 50px ${variables.mobileGutter} 10px;
 
     .locale-ru & {
