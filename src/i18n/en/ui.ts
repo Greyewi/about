@@ -82,6 +82,8 @@ export const ui: UiText = {
     frontendMentoringDescription: 'One-on-one frontend mentoring: JavaScript, TypeScript, React and Next.js, code review, portfolio projects and growing from junior to middle. Students work at Yandex, Ozon, Uber and Disney.',
     seoTitle: 'AI-Powered SEO & GEO: Site Audit and Visibility in Search and AI Answers — Sergey Suntsev',
     seoDescription: 'Site audit, consulting and implementation: technical SEO, structured data, llms.txt and GEO for ChatGPT, Perplexity and Google AI answers, Search Console, Bing, IndexNow and lead analytics.',
+    localLlmTitle: 'Local LLM Setup with Ollama: Run AI on Your Own Computer — Sergey Suntsev',
+    localLlmDescription: 'I help you install and configure a local LLM with Ollama: a model that fits your hardware, offline chat, and connecting it to Claude Code, Codex, your editor and your own programs. One-on-one, online.',
     web3Title: 'Web3 & Solidity Mentor: Building dApps on Ethereum — Sergey Suntsev',
     web3Description: 'One-on-one Web3 mentoring on Ethereum and EVM chains: Solidity smart contracts, MetaMask and WalletConnect, React dApps with wagmi and viem, ERC-20 tokens and NFTs, Web3 interview prep.',
     solanaTitle: 'Solana Developer Mentor: dApps, Wallets & Bots with @solana/web3.js — Sergey Suntsev',

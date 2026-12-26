@@ -32,7 +32,7 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
   claudeCodeVsCodex: {
     slug: 'claude-code-vs-codex',
     service: 'claudeCode',
-    alsoOn: ['ai'],
+    alsoOn: ['ai', 'localLlm'],
     published: '2026-11-21',
     updated: '2026-12-27',
   },

@@ -553,4 +553,61 @@ export const services: Record<ServiceId, ServicePageText> = {
     ctaTitle: 'Tell me about your site',
     ctaText: 'Send me a link: I will look at what keeps people from finding you and suggest a plan.',
   },
+  localLlm: {
+    name: "Local LLM setup",
+    summary: "We set up an AI model on your computer with Ollama: a model that fits your hardware, offline chat, and connecting it to Claude Code, Codex and your own programs.",
+    h1: "A Local LLM on Your Computer: Ollama Setup and Configuration",
+    lead: "I help you run an AI model right on your own computer: your data stays with you, no subscription is needed, and nothing depends on an account that can be blocked. We pick a model that fits your hardware, configure Ollama and connect it to coding agents, your code editor and your own programs. One-on-one online sessions with screen sharing.",
+    sections: [
+      {
+        title: "What we set up",
+        items: [
+          "Assess your computer: how much RAM and VRAM you have, which models will run and how fast.",
+          "Install Ollama on Mac, Windows or Linux and download suitable models.",
+          "Tune context length and performance so the model is responsive and does not forget the start of a conversation.",
+          "Connect the local model to Claude Code and Codex: a coding agent without a subscription.",
+          "Connect the model to your code editor and a chat app, so you can use it instead of ChatGPT.",
+          "Show you how to call the model from your own scripts and programs through the Ollama API.",
+          "If your hardware is not enough, go over Ollama cloud models and other options.",
+        ],
+      },
+      {
+        title: "Who it is for",
+        items: [
+          "Developers who do not want to send their code to the cloud.",
+          "People who work with confidential data: documents, correspondence, customer data.",
+          "People who cannot access or pay for ChatGPT and Claude.",
+          "Anyone who wants to understand how AI models work and experiment with open models.",
+        ],
+      },
+      {
+        title: "How it works",
+        items: [
+          "Before the call you send me your computer specs, and I estimate in advance which models will fit.",
+          "In the session we set everything up together on your computer with screen sharing.",
+          "Afterwards you have a working setup and a short cheat sheet of commands.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What kind of computer do I need?",
+        a: "Small models run even on an ordinary laptop. Coding agents need a long context, which means a lot of memory: a GPU with plenty of VRAM or a Mac with 32 GB or more. I can tell you more once I see your specs.",
+      },
+      {
+        q: "Is a local model as good as ChatGPT or Claude?",
+        a: "No, cloud models are stronger. But for many tasks — drafts, working through documents, simple code edits — a local one is enough, and your data stays with you.",
+      },
+      {
+        q: "Do I need the internet?",
+        a: "Only to download Ollama and the models. After that everything works offline.",
+      },
+      {
+        q: "How much does the model itself cost?",
+        a: "Ollama and open models are free. You only pay for Ollama cloud models if you decide to use them.",
+      },
+    ],
+    ctaTitle: "Send me your computer specs",
+    ctaText: "Message me: I will estimate which models will run for you, and we will schedule a session.",
+  },
 }

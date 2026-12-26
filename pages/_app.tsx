@@ -60,6 +60,7 @@ const ROUTE_SEO_KEYS: Record<string, { title: keyof SeoText; description: keyof 
   '/services/ai': { title: 'aiTitle', description: 'aiDescription' },
   '/services/business': { title: 'businessTitle', description: 'businessDescription' },
   '/services/ai/claude-code': { title: 'claudeCodeTitle', description: 'claudeCodeDescription' },
+  '/services/ai/local-llm': { title: 'localLlmTitle', description: 'localLlmDescription' },
   '/services/mentoring/mock-interview': { title: 'mockInterviewTitle', description: 'mockInterviewDescription' },
   '/services/mentoring/frontend': { title: 'frontendMentoringTitle', description: 'frontendMentoringDescription' },
   '/services/business/seo': { title: 'seoTitle', description: 'seoDescription' },

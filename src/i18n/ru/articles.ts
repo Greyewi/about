@@ -467,7 +467,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             ],
           },
           {
-            p: "Документация: [Claude Code с Ollama](https://docs.ollama.com/integrations/claude-code) и [Codex с Ollama](https://docs.ollama.com/integrations/codex).",
+            p: "Документация: [Claude Code с Ollama](https://docs.ollama.com/integrations/claude-code) и [Codex с Ollama](https://docs.ollama.com/integrations/codex). Если хотите, чтобы я помог подобрать модель под ваш компьютер и всё настроить, посмотрите [настройку локальной LLM](/services/ai/local-llm).",
           },
         ],
       },

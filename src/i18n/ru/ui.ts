@@ -82,6 +82,8 @@ export const ui: UiText = {
     frontendMentoringDescription: 'Индивидуальный ментор по фронтенду: JavaScript, TypeScript, React и Next.js, ревью кода, проекты для портфолио и рост от junior до middle. Ученики работают в Яндексе, Ozon, Т-Банке и Сбере.',
     seoTitle: 'SEO и GEO с помощью ИИ: аудит сайта и продвижение в поиске и нейросетях — Сергей Сунцев',
     seoDescription: 'Аудит сайта, консультация и внедрение: техническое SEO, структурированные данные, llms.txt и GEO для ChatGPT, Алисы и Perplexity, Search Console, Яндекс Вебмастер, IndexNow и аналитика заявок.',
+    localLlmTitle: 'Настройка локальной LLM и Ollama: нейросеть на своём компьютере — Сергей Сунцев',
+    localLlmDescription: 'Помогу установить и настроить локальную нейросеть через Ollama: подбор модели под ваш компьютер, чат без интернета, подключение к Claude Code, Codex, редактору и своим программам. Онлайн, один на один.',
     web3Title: 'Ментор по Web3 и Solidity онлайн: dApp на Ethereum — Сергей Сунцев',
     web3Description: 'Индивидуальное обучение Web3-разработке на Ethereum и EVM-сетях: смарт-контракты на Solidity, MetaMask и WalletConnect, dApp на React с wagmi и viem, токены ERC-20 и NFT, подготовка к собеседованию в Web3.',
     solanaTitle: 'Ментор по Solana онлайн: dApp, кошельки и боты на @solana/web3.js — Сергей Сунцев',

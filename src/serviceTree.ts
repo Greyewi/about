@@ -12,6 +12,7 @@ export const SERVICE_PATHS: Record<ServiceId, string> = {
   web3: '/services/web3',
   solana: '/services/web3/solana',
   seo: '/services/business/seo',
+  localLlm: '/services/ai/local-llm',
 }
 
 // Child page -> its hub. Hubs are listed on /services; children are linked from their hub.
@@ -21,6 +22,7 @@ export const SERVICE_PARENT: Partial<Record<ServiceId, ServiceId>> = {
   frontendMentoring: 'mentoring',
   solana: 'web3',
   seo: 'business',
+  localLlm: 'ai',
 }
 
 export const childrenOf = (id: ServiceId): ServiceId[] =>
