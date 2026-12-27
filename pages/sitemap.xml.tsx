@@ -8,13 +8,20 @@ import { ARTICLES, ARTICLE_IDS, articleLocales, articlePath } from '../src/artic
 const locales = ['en', 'ru']
 const defaultLocale = 'en'
 
-// Per-route, per-locale dates written by scripts/lastmod.mjs at build time.
-const routeDates = (): Record<string, Record<string, string>> => {
+type RouteDates = Record<string, Record<string, string>>
+
+// Per-route, per-locale dates written by scripts/lastmod.mjs at build time, read once per
+// server process. The file sits in the project root, which is the cwd `next start` runs in.
+// No file (e.g. `next dev` before any build) means no <lastmod> for those pages.
+let cachedDates: RouteDates | undefined
+const routeDates = (): RouteDates => {
+    if (cachedDates) return cachedDates
     try {
-        return JSON.parse(readFileSync(nodePath.join(process.cwd(), '.lastmod.json'), 'utf8'))
+        cachedDates = JSON.parse(readFileSync(nodePath.join(process.cwd(), '.lastmod.json'), 'utf8')) as RouteDates
     } catch {
-        return {}
+        cachedDates = {}
     }
+    return cachedDates
 }
 
 export default function Sitemap() {

@@ -1,4 +1,5 @@
 import type { UiText } from '../types'
+import { PRICE_LABEL } from '../../seo'
 
 export const ui: UiText = {
   nav: { main: 'Main', story: 'Story', cv: 'CV', services: 'Services' },
@@ -23,18 +24,18 @@ export const ui: UiText = {
     faqTitle: 'FAQ',
     hubTitle: 'How I can help',
     hubLead: "I'm a full-stack developer with broad experience, so I can help with most tasks related to web development, QA, Web3 and AI. The most common requests are described below. If yours isn't on the list, just message me and we'll figure it out together.",
-    hubNote: 'The learning tracks are one-on-one online sessions: programming and interview prep, QA and test automation, AI tools and agents, Web3 and Solidity. A session is 60 minutes and costs $50, paid after the session. For businesses I set up AI in their processes, audit code, build software and handle SEO and GEO at $50 per hour of work.',
+    hubNote: `The learning tracks are one-on-one online sessions: programming and interview prep, QA and test automation, AI tools and agents, Web3 and Solidity. A session is 60 minutes and costs ${PRICE_LABEL.en}, paid after the session. For businesses I set up AI in their processes, audit code, build software and handle SEO and GEO at ${PRICE_LABEL.en} per hour of work.`,
     groupPeople: 'For people learning and growing in tech',
     groupBusiness: 'For business',
     more: 'Learn more',
     back: 'All services',
     subpagesTitle: 'Go deeper',
-    price: 'Price: $50 per 60-minute session. You pay after the session, no prepayment.',
+    price: `Price: ${PRICE_LABEL.en} per 60-minute session. You pay after the session, no prepayment.`,
     paymentFaq: {
       q: 'Do I need to pay in advance?',
       a: 'No. You pay after the session, once you have seen what you got. I never take prepayment, so there is no risk of paying for a lesson that does not happen.',
     },
-    businessPrice: 'Price: $50 per hour of work. You pay on your own schedule, whenever suits you.',
+    businessPrice: `Price: ${PRICE_LABEL.en} per hour of work. You pay on your own schedule, whenever suits you.`,
     businessPaymentFaq: {
       q: 'How does payment work?',
       a: 'However suits you. I follow your plan: after each milestone, monthly, or when the whole job is done. No mandatory prepayment.',

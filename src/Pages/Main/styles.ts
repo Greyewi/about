@@ -7,12 +7,27 @@ const blink = keyframes`
   50%       { opacity: 0; }
 `
 
-export const Cursor = styled.span<{ $phase: Phase }>`
+// Vertical step between the blocks of the page.
+const BLOCK_GAP = '28px'
+
+// A terminal block cursor, in the current text colour.
+const cursorBlock = css`
   display: inline-block;
   width: 0.55em;
   height: 1em;
-  background: ${variables.glow10Color};
+  background: currentColor;
   vertical-align: text-bottom;
+`
+
+// Dim green of shell prompt lines.
+const promptColor = css`
+  color: ${variables.glow10Color};
+  opacity: 0.65;
+`
+
+export const Cursor = styled.span<{ $phase: Phase }>`
+  ${cursorBlock}
+  color: ${variables.glow10Color};
   margin-left: 2px;
   ${({ $phase }) => $phase === 'idle' && css`
     animation: ${blink} 1s step-end 2;
@@ -62,7 +77,7 @@ export const OuterLink = styled.a.attrs((props) => ({ ...props }))`
 
 export const Description = styled.div`
     color: ${variables.text10Color};
-    margin: 28px 0 0 13%;
+    margin: ${BLOCK_GAP} 0 0 13%;
     line-height: 22px;
 
     @media (max-width: 768px) {
@@ -70,7 +85,7 @@ export const Description = styled.div`
     }
 `
 
-// The page's h1, rendered as the first line of the description.
+// The page's h1: the output of "$ whoami", styled as body text.
 export const Headline = styled.h1`
     font: inherit;
     margin: 0;
@@ -88,21 +103,25 @@ export const About = styled.p`
 // A dim shell prompt line above a block ("$ whoami"), so the page reads as terminal output.
 // Decorative: always rendered with aria-hidden.
 export const Prompt = styled.div`
-    color: ${variables.glow10Color};
-    opacity: 0.65;
-    margin: 28px 0 6px 0;
+    ${promptColor}
+    margin: ${BLOCK_GAP} 0 6px 0;
 
     &:first-child {
       margin-top: 0;
     }
 `
 
+// The same prompt inside a line of text ("$ ls " before a list heading).
+export const InlinePrompt = styled.span`
+    ${promptColor}
+`
+
 // Plain links to the main service pages and latest articles, so they are one click from the home page.
 export const Links = styled.nav`
     display: flex;
     flex-wrap: wrap;
-    gap: 28px 72px;
-    margin: 28px 0 0 13%;
+    gap: ${BLOCK_GAP} 72px;
+    margin: ${BLOCK_GAP} 0 0 13%;
     line-height: 22px;
 
     h2 {
@@ -142,7 +161,7 @@ export const Links = styled.nav`
     }
 
     @media (max-width: 768px) {
-      margin: 28px ${variables.mobileGutter} 0;
+      margin: ${BLOCK_GAP} ${variables.mobileGutter} 0;
     }
 `
 
@@ -151,18 +170,13 @@ export const Links = styled.nav`
 export const Waiting = styled.div<{ $visible: boolean }>`
     /* Keeps its place while hidden, so the page does not jump when it appears. */
     visibility: ${({ $visible }) => $visible ? 'visible' : 'hidden'};
-    color: ${variables.glow10Color};
-    opacity: 0.65;
-    margin: 28px 0 128px 13%;
+    ${promptColor}
+    margin: ${BLOCK_GAP} 0 128px 13%;
     line-height: 22px;
 
     i {
-      display: inline-block;
-      width: 0.55em;
-      height: 1em;
+      ${cursorBlock}
       margin-left: 0.5ch;
-      background: currentColor;
-      vertical-align: text-bottom;
       animation: ${blink} 1.2s step-end infinite;
     }
 
@@ -173,7 +187,7 @@ export const Waiting = styled.div<{ $visible: boolean }>`
     }
 
     @media (max-width: 768px) {
-      margin: 28px ${variables.mobileGutter} 128px;
+      margin: ${BLOCK_GAP} ${variables.mobileGutter} 128px;
     }
 `
 

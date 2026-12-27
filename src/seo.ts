@@ -23,7 +23,14 @@ export const PRICE = {
   en: { amount: 50, currency: 'USD' },
 }
 
-export const PROFI_URL = 'https://profi.ru/profile/SuntsevSM'
+// The same price as text, for copy: "3 500 ₽" / "$50". Formatted by hand, not toLocaleString,
+// so server and browser always render the same characters.
+export const PRICE_LABEL = {
+  ru: `${String(PRICE.ru.amount).replace(/\B(?=(\d{3})+$)/g, ' ')} ₽`,
+  en: `$${PRICE.en.amount}`,
+}
+
+export const PROFI_URL ='https://profi.ru/profile/SuntsevSM'
 
 export const SAME_AS = [
   PROFI_URL,

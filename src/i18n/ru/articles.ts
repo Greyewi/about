@@ -1,4 +1,5 @@
 import type { ArticleId, ArticleText } from '../types'
+import { PRICE_LABEL } from '../../seo'
 
 export const articles: Partial<Record<ArticleId, ArticleText>> = {
   claudeCodeBeginners: {
@@ -285,7 +286,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
       },
       {
         q: 'Сколько стоит мок-собеседование?',
-        a: '3 500 ₽ за занятие (60 минут), оплата после занятия. Это медиана по рынку для специалистов с моим опытом.',
+        a: `${PRICE_LABEL.ru} за занятие (60 минут), оплата после занятия. Это медиана по рынку для специалистов с моим опытом.`,
       },
     ],
     ctaTitle: 'Запишитесь на мок-собеседование',

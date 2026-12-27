@@ -2,7 +2,7 @@ import React from 'react'
 import { Wrapper } from '../../styles'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { Legend, Headline, About, Prompt, Waiting, Description, Cursor, Links } from './styles'
+import { Legend, Headline, About, Prompt, InlinePrompt, Waiting, Description, Cursor, Links } from './styles'
 import usePrintText from '../../Hooks/usePrintText'
 import { useTranslation } from '../../i18n/useTranslation'
 import Contact from '../../Components/Contact'
@@ -37,7 +37,7 @@ function Main({ introIndex }: Props) {
             </Description>
             <Links>
                 <div>
-                    <h2><Prompt as="span" aria-hidden="true">$ ls </Prompt><Link href="/services">{ui.nav.services.toLowerCase()}/</Link></h2>
+                    <h2><InlinePrompt aria-hidden="true">$ ls </InlinePrompt><Link href="/services">{ui.nav.services.toLowerCase()}/</Link></h2>
                     <ul>
                         {SERVICES.map(id => (
                             <li key={id}><Link href={SERVICE_PATHS[id]}>{services[id].name}</Link></li>
@@ -45,7 +45,7 @@ function Main({ introIndex }: Props) {
                     </ul>
                 </div>
                 <div>
-                    <h2><Prompt as="span" aria-hidden="true">$ ls </Prompt>{ui.articlesLabel.toLowerCase()}/</h2>
+                    <h2><InlinePrompt aria-hidden="true">$ ls </InlinePrompt>{ui.articlesLabel.toLowerCase()}/</h2>
                     <ul>
                         {latest.map(id => (
                             <li key={id}><Link href={articlePath(id)}>{articles[id]?.h1}</Link></li>
