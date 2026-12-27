@@ -21,7 +21,8 @@ export const Cursor = styled.span<{ $phase: Phase }>`
 import MyPhotoImport from '../../shared/images/photo.jpeg'
 const MyPhoto = typeof MyPhotoImport === 'string' ? MyPhotoImport : (MyPhotoImport as {src: string}).src
 
-export const Legend = styled.h1`
+// The typing animation. Decorative, so not a heading: the page's h1 is Headline below.
+export const Legend = styled.div`
   color: ${variables.glow10Color};
   font-family: var(--font-display), Roboto, serif;
   /* Fixed in px, not %, so the RU heading (smaller font, no Cyrillic in
@@ -63,6 +64,12 @@ export const Description = styled.div`
     @media (max-width: 768px) {
       margin: 10px ${variables.mobileGutter} 48px;
     }
+`
+
+// The page's h1, rendered as the first line of the description.
+export const Headline = styled.h1`
+    font: inherit;
+    margin: 0;
 `
 
 // Plain links to the main service pages and latest articles, so they are one click from the home page.

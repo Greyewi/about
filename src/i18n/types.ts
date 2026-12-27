@@ -110,6 +110,8 @@ export interface UiText {
 export interface MainText {
   intro: string[]
   greeting: string
+  // The page's h1: one plain sentence above the description, styled as body text.
+  headline: string
   description: ReactNode
 }
 

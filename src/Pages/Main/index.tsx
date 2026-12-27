@@ -2,7 +2,7 @@ import React from 'react'
 import { Wrapper } from '../../styles'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { Legend, Description, Cursor, Links } from './styles'
+import { Legend, Headline, Description, Cursor, Links } from './styles'
 import usePrintText from '../../Hooks/usePrintText'
 import { useTranslation } from '../../i18n/useTranslation'
 import Contact from '../../Components/Contact'
@@ -29,6 +29,7 @@ function Main({ introIndex }: Props) {
               {legend}<Cursor $phase={phase} />
             </Legend>
             <Description>
+                <Headline>{main.headline}</Headline>
                 {main.description}
             </Description>
             <Links>

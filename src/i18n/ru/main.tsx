@@ -10,9 +10,9 @@ export const main: MainText = {
   ],
   greeting: `Приветствую! Я Сергей Сунцев.
                 Всегда рад гостям. Чувствуйте себя как дома!`,
+  headline: 'Я фулстек-разработчик и помогаю с задачами по веб-разработке, тестированию, Web3 и ИИ.',
   description: (
     <>
-      Создаю веб-приложения.<br/>
       О себе рассказываю в <OuterLink href="https://www.instagram.com/greyewi">Instagram</OuterLink> и <OuterLink href="https://www.linkedin.com/in/sergey-suntsev-219817113">LinkedIn</OuterLink>, а код выкладываю на <OuterLink href="https://github.com/Greyewi">GitHub</OuterLink>.
     </>
   ),
