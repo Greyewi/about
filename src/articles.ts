@@ -27,7 +27,7 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
     service: 'mockInterview',
     alsoOn: ['mentoring', 'frontendMentoring'],
     published: '2026-11-21',
-    updated: '2026-11-22',
+    updated: '2026-12-27',
   },
   claudeCodeVsCodex: {
     slug: 'claude-code-vs-codex',

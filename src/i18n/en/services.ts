@@ -1,4 +1,5 @@
 import type { ServiceId, ServicePageText } from '../types'
+import { PRICE_LABEL } from '../../seo'
 import { numberOfYears } from '../structure'
 
 const devYears = numberOfYears('2015')
@@ -9,7 +10,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: 'Software developer mentoring',
     summary: 'Learning to code as an adult, JavaScript, TypeScript and Node.js, interview prep and code review.',
     h1: 'Software Developer Mentor: From First Code to Job Offer',
-    lead: `One-on-one online lessons in web development: we start from scratch, prepare for interviews and work toward your first offer. I have been writing code for over ${devYears} years and mentoring since 2020. My students work at Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.`,
+    lead: `One-on-one online lessons in web development: we start from scratch, prepare for interviews and work toward your first offer. I have been writing code for over ${devYears} years and mentoring since 2020. In that time I have taken about 20 students through long-term training. They work at Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.`,
     sections: [
       {
         title: 'What I help with',
@@ -32,8 +33,16 @@ export const services: Record<ServiceId, ServicePageText> = {
         title: 'How it works',
         items: [
           'On the first call we get to know each other, review your level and goal, and make a plan.',
-          'One-on-one online sessions in English, from anywhere.',
+          'One-on-one online sessions in English or Russian, from anywhere.',
           'Practice on real tasks and your own projects, homework with review.',
+        ],
+      },
+      {
+        title: 'Examples from my practice',
+        items: [
+          'A musician: we worked together for a month, and he got a job at Wildberries.',
+          'A project manager: she retrained as a programmer and now works at Sber.',
+          'A recent graduate aiming for big tech: we prepared for a Google interview, and he ended up joining Uber.',
         ],
       },
     ],
@@ -44,7 +53,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How long until my first job?',
-        a: 'It depends on your starting level and how much time you can put in. We will estimate realistic timelines on the first call.',
+        a: 'My students used to reach an offer in 3 to 12 months. Today, because of the job market, it takes 6 to 18 months. The exact time depends on your starting level and how much time you can put in.',
       },
       {
         q: 'Do you work with experienced developers?',
@@ -151,7 +160,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: 'AI adoption, code audits and development',
     summary: 'AI implementation in business processes, AI training for employees, code audits and custom development.',
     h1: 'AI Consulting, Code Audits & Custom Development',
-    lead: `I help companies bring AI into real processes, review code quality and build web applications end to end. I have been writing code for over ${devYears} years and led development at a Web3 startup.`,
+    lead: `I help companies bring AI into real processes, review code quality and build web applications end to end. I have been writing code for over ${devYears} years and led development at a Web3 startup. Most often clients come to me for CRM automation, support automation for online stores and SEO.`,
     sections: [
       {
         title: 'AI implementation',
@@ -200,7 +209,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: 'Claude Code & vibe coding coaching',
     summary: 'Claude Code from scratch: setup, your own project and portfolio work.',
     h1: 'Learn Claude Code & Vibe Coding from Scratch, 1:1',
-    lead: 'One-on-one Claude Code coaching: we install it, get comfortable in the terminal and take your project to production. I write code with Claude Code every day and teach you to understand what it did, so you can check it and fix it. We set goals, tasks and how often we meet around you.',
+    lead: 'One-on-one Claude Code coaching: we install it, get comfortable in the terminal and take your project to production. I write code with Claude Code every day and teach you to understand what it did, so you can check it and fix it. My students have built games, apps and services in our sessions. We set goals, tasks and how often we meet around you.',
     sections: [
       {
         title: 'Who it is for',
@@ -237,7 +246,11 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How is Claude Code different from ChatGPT and Cursor?',
-        a: 'Claude Code works right inside your project: it reads the code, runs commands and makes changes. On the first call we will figure out which tool fits your task.',
+        a: 'ChatGPT answers in a chat, and you move the code into your project yourself. Cursor, now called Grok Build, is a code editor with AI built in. Claude Code runs in the terminal right inside your project: it reads the code, runs commands and makes changes.',
+      },
+      {
+        q: 'Which Claude plan do I need?',
+        a: 'The $20 a month plan is enough for learning. For comfortable day-to-day development you need a plan from $100 a month.',
       },
       {
         q: 'Will this help me get a job?',
@@ -245,7 +258,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How much does it cost?',
-        a: 'I charge the market median: I check what specialists with my level of experience charge and set my rate in the middle. I will give you the exact price once we discuss your task.',
+        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
       },
       {
         q: 'How long does it take?',
@@ -259,7 +272,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: 'Frontend & backend mock interview',
     summary: 'An interview just like the real one: theory, live coding and system design, followed by detailed feedback and a prep plan.',
     h1: 'Frontend & Backend Mock Interview with a Senior Engineer',
-    lead: 'I run practice technical interviews that feel like the real thing, then go through the results in detail. I have been mentoring since 2020, and my students have passed interviews at and now work for Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.',
+    lead: 'I run practice technical interviews that feel like the real thing, then go through the results in detail. I have been mentoring since 2020 and have run more than 50 mock interviews. My students have passed interviews at and now work for Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.',
     sections: [
       {
         title: 'Who it is for',
@@ -294,8 +307,9 @@ export const services: Record<ServiceId, ServicePageText> = {
         title: 'How it works',
         items: [
           'Before the session we discuss your goal, the company, the level and the job posting.',
-          'The interview itself runs like the real one: theory, live coding, and system design or experience questions when needed.',
-          'Right after, we go through what went well, where the gaps are and what to work on first.',
+          'A full interview does not fit into 60 minutes, so one session covers one topic: for example JavaScript, React or system design.',
+          'Questions and tasks are the same as in a real interview: theory, live coding and questions about your experience.',
+          'You choose how feedback works: I explain each question and answer as we go, or give detailed feedback at the end, with your strengths and weak spots.',
           'If you want, we then run another mock interview or work on your weak spots.',
         ],
       },
@@ -315,11 +329,11 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How many mock interviews do I need?',
-        a: 'Sometimes one is enough to see the gaps. More often we make a plan after the feedback, work on weak spots and run the interview again.',
+        a: 'One session covers one topic, so the number of sessions depends on how many topics you want to check. Sometimes one is enough to see the gaps. More often we work on weak spots after the feedback and run the interview again.',
       },
       {
         q: 'How much does it cost?',
-        a: 'I charge the market median: I check what specialists with my level of experience charge and set my rate in the middle. I will give you the exact price once we discuss your task.',
+        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
       },
     ],
     ctaTitle: 'Book a mock interview',
@@ -381,7 +395,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How much does it cost?',
-        a: 'I charge the market median: I check what specialists with my level of experience charge and set my rate in the middle. I will give you the exact price once we discuss your task.',
+        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
       },
     ],
     ctaTitle: 'Tell me where you want to start',

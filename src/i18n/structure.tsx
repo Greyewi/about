@@ -110,8 +110,9 @@ export interface JobEntry {
   companyUrl?: string
 }
 
+// Full years since `start`. Rounded down, so "more than N years" is always true.
 export const numberOfYears = (start: string): number =>
-  Math.round((new Date().getTime() - new Date(start).getTime()) / (1000 * 60 * 60 * 24 * 365))
+  Math.floor((new Date().getTime() - new Date(start).getTime()) / (1000 * 60 * 60 * 24 * 365))
 
 export interface SkillEntry {
   id: SkillId

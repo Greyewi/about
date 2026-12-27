@@ -2,7 +2,7 @@ import type { ArticleId, ArticleText } from '../types'
 
 export const articles: Partial<Record<ArticleId, ArticleText>> = {
   claudeCodeBeginners: {
-    title: 'How to Install Claude Code on Windows and Mac: Beginner Guide',
+    title: 'How to Install Claude Code on Windows and Mac: Step by Step',
     description: 'How to install Claude Code on Windows and Mac with one command, sign in and build a first project in an hour. Plan mode, CLAUDE.md, common install errors.',
     h1: 'How to Install Claude Code on Windows and Mac and Build a First Project',
     lead: 'Claude Code installs with one terminal command and does not need Node.js. You need a paid Claude plan, starting with Pro, or a Claude Console account with prepaid credits. Below are the steps: installing on Mac and Windows, the first sign-in, and a small project that shows how to work with the tool.',
@@ -136,7 +136,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
       },
       {
         q: 'How is Claude Code different from Cursor?',
-        a: 'Claude Code is an agent you hand a whole task to, and its main interface is the terminal. Cursor is a code editor with a built-in agent, where every edit is visible in the file. Claude Code runs only on Claude models, while Cursor lets you pick models.',
+        a: 'Claude Code is an agent you hand a whole task to, and its main interface is the terminal. Cursor (now Grok Build) is a code editor with a built-in agent, where every edit is visible in the file. By default Claude Code runs on Claude models, while Cursor lets you pick models.',
       },
       {
         q: 'What is CLAUDE.md?',
@@ -152,7 +152,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
   },
   claudeCodeVsCodex: {
     title: "Claude Code vs Codex: Which to Choose in 2027",
-    description: "Claude Code and Codex compared at the end of 2026: differences, models, prices, which one a beginner or a developer should pick, and how to run them on local models with Ollama.",
+    description: 'Claude Code vs Codex at the end of 2026: differences, models and prices, who should pick which, and how to run both on local models with Ollama.',
     h1: "Claude Code vs Codex: Which to Choose in 2027",
     lead: "Claude Code and Codex are the most popular AI coding agents: they read your project, write code and run commands. Claude Code is Anthropic's agent on Claude models, and it started in the terminal. Codex is OpenAI's agent inside ChatGPT, with a terminal version and cloud tasks. Below: how they differ and how to run them on your own models with Ollama. The facts were checked on December 27, 2026.",
     sections: [
@@ -368,8 +368,8 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
     ctaText: "Tell me what you want to build. I'll suggest which tool to start with and help you get comfortable in it.",
   },
   cursorGrokBuild: {
-    title: "What Happened to Cursor: Grok Build, Pricing and Where to Switch in 2027",
-    description: "Cursor is now called Grok Build: what changed after the SpaceX acquisition, the new plans, what happened to Claude and GPT models, and what to use instead of Cursor — Claude Code or Codex.",
+    title: 'Cursor Is Now Grok Build: Pricing and What to Use Instead',
+    description: 'Cursor is now called Grok Build: what changed after the SpaceX acquisition, the new plans, what happened to Claude and GPT models, and what to use instead.',
     h1: "What Happened to Cursor: It Is Now Grok Build",
     lead: "On November 30, 2026, SpaceX renamed Cursor to Grok Build. The editor works as before, but the plans were replaced with a Grok subscription, and other companies' models are now billed separately. Below: what changed, what it costs, and when it makes sense to switch to Claude Code or Codex. The facts were checked on December 27, 2026.",
     sections: [

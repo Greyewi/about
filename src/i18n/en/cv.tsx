@@ -2,10 +2,10 @@ import type { CvText } from '../types'
 import { numberOfYears } from '../structure'
 
 export const cv: CvText = {
-  about: `Result-oriented web developer for over ${numberOfYears('2015')} years with ${numberOfYears('2016')} years of experience as frontend and ${numberOfYears('2019')} years as full-stack.
-            During this time I have finished a lot of big projects. It was CRM, user profiles, administration services, integration systems, chats, decentralized apps, AI adoption, and so on.
-            I am big on working with flexible methodologies, like agile with scrum and kanban approaches.
-            I prefer to automate everything and I am enthusiastic about tackling challenging work.`,
+  about: `Web developer with over ${numberOfYears('2015')} years of experience: ${numberOfYears('2016')} in frontend and ${numberOfYears('2019')} in full-stack.
+            I have built CRMs, user accounts, admin panels, integrations, chats, decentralized apps and AI projects.
+            I work comfortably in Agile teams using Scrum or Kanban.
+            I like to automate anything repetitive and enjoy challenging work.`,
   education: {
     name: 'Perm State Pedagogical University',
     description: "2010 - 2016 Master's degree, Information Science Education",
@@ -53,7 +53,7 @@ export const cv: CvText = {
       companyName: 'Self-employed',
       description: <ul>
         <li>Teach web development from scratch and prepare developers of any level for technical interviews.</li>
-        <li>My students work at Yandex, Sber, Tinkoff, Ozon, Wildberries, Uber, and Disney.</li>
+        <li>My students work at Yandex, Sber, T-Bank, Ozon, Wildberries, Uber, and Disney.</li>
         <li>Consult teams: project audits, code reviews, and architecture improvements.</li>
         <li>Run QA sessions on web UI testing and test automation.</li>
         <li>Teach Web3: wallets, transactions, and smart contracts on ETH and Solana.</li>
@@ -75,41 +75,41 @@ export const cv: CvText = {
       companyName: 'Codabra',
       description: <ul>
         <li>
-          I have created inner admin platform for provision of educational process.
-          There are CRUD with big data, google calendar like schedule and salary calculator in this service
+          Built an internal admin platform that ran the teaching process:
+          CRUD over large data sets, a Google Calendar-style schedule and a salary calculator.
         </li>
         <li>
-          I have created also outer user profile for pupils with information about course, workflow, kanban dashboard and group chat.
+          Built a student account with course information, a workflow, a kanban board and a group chat.
         </li>
-        <li>The interactive showcase https://codabra.org/schedule/msk</li>
-        <li>System for forms integration with AMO CRM</li>
-        <li>Module for integration of slack with the user and lead activity</li>
+        <li>Built an interactive course showcase: https://codabra.org/schedule/msk</li>
+        <li>Built a system that integrates site forms with amoCRM.</li>
+        <li>Built a module that sends user and lead activity to Slack.</li>
       </ul>,
     },
     'initgroup': {
       jobName: 'JS, React developer',
-      companyName: 'InitGroup cash-box decisions',
+      companyName: 'InitGroup (point-of-sale solutions)',
       description: <ul>
-        <li>Developed inner CRM system</li>
-        <li>Developed cash-box software with 2 iterations.</li>
+        <li>Developed an internal CRM system.</li>
+        <li>Developed point-of-sale software across two iterations.</li>
       </ul>,
     },
     'ckdigital': {
       jobName: 'JS, Yii, PHP, React developer',
       companyName: 'CkDigital',
       description: <ul>
-        <li>I was creating different sites and services</li>
-        <li>There were a lot of middle outsource projects, like safe-sharing service and a couple of markets</li>
-        <li>Also I have made a big addon for asana app. There is calculate KPI for employees in this addon.</li>
+        <li>Built websites and web services for clients.</li>
+        <li>Delivered many mid-sized outsourcing projects, such as a secure file-sharing service and a couple of online stores.</li>
+        <li>Built a large Asana add-on that calculates employee KPIs.</li>
       </ul>,
     },
     'pspu': {
       jobName: 'Engineering Technician',
       companyName: 'Perm State Pedagogical University',
       description: <ul>
-        <li>Administration of different services. Support of computer&apos;s classes.</li>
-        <li>There was a plenty of time in this job where I had a side-work as IT freelancer</li>
-        <li>Made some web layout and created small application by PHP, Yii2</li>
+        <li>Administered internal services and supported the computer classrooms.</li>
+        <li>Used the spare time in this job to freelance in IT.</li>
+        <li>Did web layout and built small applications in PHP and Yii2.</li>
       </ul>,
     },
   },
