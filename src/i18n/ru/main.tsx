@@ -12,7 +12,7 @@ export const main: MainText = {
                 Всегда рад гостям. Чувствуйте себя как дома!`,
   description: (
     <>
-      Занимаюсь созданием приложений.<br/>
+      Создаю веб-приложения.<br/>
       О себе рассказываю в <OuterLink href="https://www.instagram.com/greyewi">Instagram</OuterLink> и <OuterLink href="https://www.linkedin.com/in/sergey-suntsev-219817113">LinkedIn</OuterLink>, а код выкладываю на <OuterLink href="https://github.com/Greyewi">GitHub</OuterLink>.
     </>
   ),

@@ -3,7 +3,7 @@ import type { RoadmapId } from '../structure'
 
 export const roadmap: Record<RoadmapId, RoadmapText> = {
   'first-code': {
-    plot: "Свой первый код я написал будучи студентом — маленький шаг для меня, но большой для будущего разработчика. Учебные программы писал на Delphi, Java, C# и C++.",
+    plot: "Свой первый код я написал, будучи студентом: маленький шаг для человечества, но большой — для будущего разработчика. Учебные программы писал на Delphi, Java, C# и C++.",
     goalsLabel: 'Навыки',
     goals: [{ name: 'Алгоритмы' }, { name: 'Unix shell' }, { name: 'Структуры данных' }],
   },
@@ -48,7 +48,7 @@ export const roadmap: Record<RoadmapId, RoadmapText> = {
     goals: [{ name: 'React-hooks' }, { name: 'Selenium' }, { name: 'RabbitMQ' }],
   },
   'israel-freelance': {
-    plot: "Тогда я получил образовательную визу в Израиле. К сожалению, виза не давала права работать, поэтому я перешёл на фриланс. С тех пор я сделал множество проектов и попробовал себя в роли ментора.",
+    plot: "Затем я получил учебную визу в Израиль. К сожалению, виза не давала права работать, поэтому я перешёл на фриланс. С тех пор я сделал множество проектов и попробовал себя в роли ментора.",
     goalsLabel: 'Навыки',
     goals: [{ name: 'TypeScript' }, { name: 'Nest.js' }, { name: 'Docker' }, { name: 'Styled-components' }, { name: 'Английский B1' }],
   },
@@ -59,7 +59,7 @@ export const roadmap: Record<RoadmapId, RoadmapText> = {
     goals: [{ name: 'Функциональное программирование' }, { name: 'Emotion.js' }, { name: 'Руководство командой' }, { name: 'Webdriver.IO' }],
   },
   'back-to-russia': {
-    plot: "Сосредоточился на изучении английского. Продолжал работать ментором. Искал первую зарубежную работу, было несколько собеседований с DataArt и Meta.",
+    plot: "Сосредоточился на изучении английского. Продолжал работать ментором. Искал первую зарубежную работу, прошёл несколько собеседований в DataArt и Meta.",
     goalsLabel: 'Навыки',
     goals: [{ name: 'System Design' }, { name: 'MongoDB/mongoose' }, { name: 'Vite' }],
   },
@@ -91,14 +91,14 @@ export const roadmap: Record<RoadmapId, RoadmapText> = {
     goals: [{ name: 'Монорепозиторий' }, { name: 'NX и Lerna.js' }, { name: 'Playwright' }, { name: 'Сеть TON' }, { name: 'Blueprint' }, { name: 'Tact' }],
   },
   'ton-company': {
-    plot: "Присоединился к компании из экосистемы TON. Начал изучать новую для себя блокчейн-экосистему. Полностью переключился на эту работу: приостановил активную педагогическую деятельность, оставив лишь отдельные консультации.",
+    plot: "Присоединился к компании из экосистемы TON. Начал изучать новую для себя блокчейн-экосистему. Полностью переключился на эту работу: почти перестал преподавать, оставил только разовые консультации.",
     // The RU text runs ~11 lines in the 230px card, so lift it clear of the timeline.
     plotPosition: '-300px',
     goalsLabel: 'Навыки',
     goals: [{ name: 'Jotai' }, { name: 'Python' }, { name: 'Strapi' }, { name: 'FunC' }, { name: 'Sentry' }],
   },
   'my-odyssey': {
-    plot: "Вспомнил о своих ранних педагогических интересах. Принял участие в хакатоне Methis с проектом My Odyssey, где пользователь ставит цель, ИИ разбивает её на задачи, а сообщество может поддержать её донатами.",
+    plot: "Вернулся к теме обучения. Принял участие в хакатоне Methis с проектом My Odyssey, где пользователь ставит цель, ИИ разбивает её на задачи, а сообщество может поддержать её донатами.",
     plotPosition: '-260px',
     goalsLabel: 'Навыки',
     goals: [{ name: 'Cursor' }, { name: 'Краудфандинг' }, { name: 'Продуктовые гипотезы' }],
@@ -106,6 +106,6 @@ export const roadmap: Record<RoadmapId, RoadmapText> = {
   'ai-mentoring': {
     plot: <span>Начал серьёзно изучать ИИ. Снова активно работаю ментором и помогаю бизнесу внедрять ИИ. Отзывы учеников можно почитать на <a className="App-link" href='https://profi.ru/profile/SuntsevSM'>Profi.ru</a>.</span>,
     goalsLabel: 'Навыки',
-    goals: [{ name: 'LLM' }, { name: 'AI-агенты' }, { name: 'Промпт-инжиниринг' }, { name: 'Внедрение ИИ в бизнес' }],
+    goals: [{ name: 'LLM' }, { name: 'ИИ-агенты' }, { name: 'Промпт-инжиниринг' }, { name: 'Внедрение ИИ в бизнес' }],
   },
 }
