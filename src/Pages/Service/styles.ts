@@ -115,6 +115,18 @@ export const BackLink = styled.a`
   }
 `
 
+// Link under a section list, e.g. to the session format block on /services.
+export const MoreLink = styled.a`
+  display: inline-block;
+  margin: 0 0 24px 24px;
+  color: ${variables.glow20Color};
+`
+
+// Anchor target: clears the fixed header when reached by #link.
+export const Anchor = styled.section`
+  scroll-margin-top: 96px;
+`
+
 export const Cards = styled.div`
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -233,10 +245,11 @@ export const CardBody = styled.div`
   }
 `
 
-export const Price = styled.p`
-  margin: 0 0 8px 0;
+export const PriceValue = styled.p`
+  margin: 0 0 12px 0;
   color: ${variables.text10Color};
-  font-weight: bold;
+  font-size: 24px;
+  line-height: 32px;
 `
 
 export const Quote = styled.blockquote`

@@ -61,6 +61,7 @@ export const REVIEWS_BY_SERVICE: Partial<Record<ServiceId, Review[]>> = {
       text: 'Очень приятный и легкий в общении, компетентный и грамотный. Помог разобрать интересующие меня вопросы и дал рекомендации по тому, что я должен сделать самостоятельно.',
     },
   ],
+  backendMentoring: [boris],
   frontendMentoring: [
     {
       author: 'Максим',

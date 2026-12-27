@@ -25,7 +25,7 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
   mockInterviewGuide: {
     slug: 'mock-interview',
     service: 'mockInterview',
-    alsoOn: ['mentoring', 'frontendMentoring'],
+    alsoOn: ['mentoring', 'frontendMentoring', 'backendMentoring'],
     published: '2026-11-21',
     updated: '2026-12-27',
   },

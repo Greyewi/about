@@ -1,23 +1,24 @@
 import type { ServiceId, ServicePageText } from '../types'
-import { PRICE_LABEL } from '../../seo'
 import { numberOfYears } from '../structure'
 
 const devYears = numberOfYears('2015')
 const frontendYears = numberOfYears('2016')
+const backendYears = numberOfYears('2019')
 
 export const services: Record<ServiceId, ServicePageText> = {
   mentoring: {
     name: 'Software developer mentoring',
-    summary: 'Learning to code as an adult, JavaScript, TypeScript and Node.js, interview prep and code review.',
+    summary: 'Learning to code from scratch: JavaScript, TypeScript and Node.js, interview prep and code review.',
     h1: 'Software Developer Mentor: From First Code to Job Offer',
-    lead: `One-on-one online lessons in web development: we start from scratch, prepare for interviews and work toward your first offer. I have been writing code for over ${devYears} years and mentoring since 2020. In that time I have taken about 20 students through long-term training. They work at Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.`,
+    lead: `One-on-one online lessons in web development: we start from scratch, prepare for interviews and work toward your first offer. I have been writing code for over ${devYears} years and mentoring since 2020. In that time I have taken more than 20 students through long-term training. They work at Yandex, Sber, T-Bank, Ozon, Wildberries, Uber and Disney.`,
     sections: [
       {
         title: 'What I help with',
         items: [
           'Web development from scratch: HTML and CSS, then JavaScript and TypeScript, React and Node.js.',
           'Choosing a direction (frontend, backend or full-stack) and a study plan built around your goal.',
-          'Your first portfolio projects, with review of your code.',
+          'Your first portfolio projects, from an idea to a working app.',
+          'Code review: I show what is done well and what is worth rewriting.',
           'CV, applications and prep for your first interview: coding tasks, common questions, mock interviews.',
           'Support through the probation period once you have your first job.',
         ],
@@ -25,10 +26,10 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'Who it is for',
         items: [
-          'Adults learning to code one-on-one, at their own pace.',
+          'People learning to code from scratch, one-on-one and at their own pace.',
           'Career changers who study alongside a job.',
           'Course and university graduates who have studied but have no offer yet.',
-          'If you already work as a developer and want to grow, the frontend program linked below fits better.',
+          'Working developers who want to grow or pick up a new stack: we build the plan around your task.',
         ],
       },
       {
@@ -38,6 +39,7 @@ export const services: Record<ServiceId, ServicePageText> = {
           'Sessions are online, in English or Russian, from anywhere.',
           'In a session we write code together; between sessions you do homework and I review it.',
         ],
+        formatLink: true,
       },
       {
         title: 'Examples from my practice',
@@ -51,15 +53,19 @@ export const services: Record<ServiceId, ServicePageText> = {
     faq: [
       {
         q: 'Can I start from zero?',
-        a: 'Yes. We start with the basics and move at your pace, with a plan built around your goal.',
+        a: 'Yes. We start with the basics and move at your pace. I write a separate plan for each student, built around their goal.',
       },
       {
         q: 'How long until my first job?',
-        a: 'My students used to reach an offer in 3 to 12 months. Today, because of the job market, it takes 6 to 18 months. The exact time depends on your starting level and how much time you can put in.',
+        a: 'My students used to reach an offer in 1 to 9 months. Today, because of the job market, it takes 6 to 18 months. The exact time depends on your starting level and how much time you can put in.',
       },
       {
         q: 'I already work as a developer. Is this for me?',
-        a: 'This program covers the path from zero to a first job. For growing from junior to mid-level there is a separate frontend program, and for interview prep there are mock interviews. Both are linked below.',
+        a: 'Yes. I work with developers at any level, from juniors to seniors: there is always room to grow. We take your tasks: moving up a level, a new stack, interview prep.',
+      },
+      {
+        q: 'Can I see your curriculum?',
+        a: 'I have no ready-made curriculum. Every person is different, so I write each student a separate plan that fits their needs and goals. We will put yours together after the intro call, once I understand your level and goal.',
       },
     ],
     ctaTitle: "Let's talk about your goal",
@@ -97,6 +103,7 @@ export const services: Record<ServiceId, ServicePageText> = {
           'We start with what you test today and which jobs you are aiming for, and pick the tools to match.',
           'We practice on real applications and your own work tasks.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
@@ -106,7 +113,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'Which tool should I pick: Playwright, Puppeteer or WebdriverIO?',
-        a: 'It depends on your project and the jobs you are aiming for. For new projects I most often recommend Playwright.',
+        a: 'It depends on your project and the jobs you are aiming for. We will choose in the first session.',
       },
       {
         q: 'Do you help with interviews?',
@@ -118,14 +125,14 @@ export const services: Record<ServiceId, ServicePageText> = {
   },
   ai: {
     name: 'AI coding mentoring',
-    summary: 'How to build AI agents, prompting, Cursor and local models, with no coding background needed.',
-    h1: 'AI Coding Mentor: AI Agents, Prompting & Cursor',
-    lead: 'One-on-one coaching on coding with AI: building your own AI agents, prompting, working in Cursor (now called Grok Build) and running local models. No coding background needed. Claude Code and vibe coding have their own program, linked below.',
+    summary: 'How to build AI agents, prompting, Claude Code, Codex and local models, with no coding background needed.',
+    h1: 'AI Coding Mentor: AI Agents, Prompting, Claude Code & Codex',
+    lead: 'One-on-one coaching on coding with AI: building your own AI agents, prompting, working in Claude Code and Codex, and running local models. No coding background needed.',
     sections: [
       {
         title: 'What you will learn',
         items: [
-          'Build websites, bots and prototypes in Cursor, even with no coding background.',
+          'Build websites, bots and prototypes in Claude Code and Codex, even with no coding background.',
           'Write prompts that get predictable results from ChatGPT, Claude and Gemini.',
           'Build AI agents that get tasks done on their own.',
           'Run AI models on your own machine without sending data outside.',
@@ -147,7 +154,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How is this different from a course?',
-        a: 'There is no common program: we work on your tasks and your project.',
+        a: 'There is no ready-made program: I write a separate plan for each student, around their tasks and project.',
       },
       {
         q: 'Can I start with a single consultation?',
@@ -238,6 +245,7 @@ export const services: Record<ServiceId, ServicePageText> = {
           'You can book a single consultation or meet regularly; we match the pace to your task.',
           'For example, one student met for 3 hours a week and now comes for a consultation every couple of weeks.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
@@ -304,11 +312,12 @@ export const services: Record<ServiceId, ServicePageText> = {
         title: 'How it works',
         items: [
           'Before the session we discuss your goal, the company, the level and the job posting.',
-          'A full interview does not fit into 60 minutes, so one session covers one topic: for example JavaScript, React or system design.',
+          'A full interview does not fit into one session, so each session covers one topic: for example JavaScript, React or system design.',
           'Questions and tasks are the same as in a real interview: theory, live coding and questions about your experience.',
           'You choose how feedback works: I explain each question and answer as we go, or give detailed feedback at the end, with your strengths and weak spots.',
           'If you want, we then run another mock interview or work on your weak spots.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
@@ -334,15 +343,15 @@ export const services: Record<ServiceId, ServicePageText> = {
   },
   frontendMentoring: {
     name: 'Frontend mentoring',
-    summary: 'For people who already code: deep JavaScript, TypeScript and React, review of your work code and growth from junior to mid-level.',
+    summary: 'Deep JavaScript, TypeScript and React for any level: review of your work code and growth to the next level, from junior to senior.',
     h1: 'React & JavaScript Mentor for Developers, 1:1',
-    lead: `Mentoring for people who already write JavaScript: we close gaps in the fundamentals, review your work code and grow from junior to mid-level. I have been doing frontend for more than ${frontendYears} years, building CRMs, user dashboards, a marketplace and dApps with React and TypeScript.`,
+    lead: `Frontend mentoring for any level, from junior to senior: we close gaps in the fundamentals, review your work code and grow to the next level. I have been doing frontend for more than ${frontendYears} years, building CRMs, user dashboards, a marketplace and dApps with React and TypeScript.`,
     sections: [
       {
         title: 'Who it is for',
         items: [
           'Course and university graduates who already write JavaScript and want solid React and TypeScript.',
-          'Juniors who want to grow to middle and understand how their code works.',
+          'Developers at any level, from junior to senior, who want to grow and understand their code more deeply.',
           'Developers moving to frontend from backend, HTML/CSS or another stack.',
           'Anyone who wants a second look at a pet project or a take-home assignment.',
         ],
@@ -367,16 +376,17 @@ export const services: Record<ServiceId, ServicePageText> = {
           'We work on your own tasks and projects, with code review between sessions.',
           'If you are looking for a job, we build portfolio projects, review take-home assignments and run a mock interview.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
       {
         q: 'I have not written code yet. Is this for me?',
-        a: 'Start with the programming mentoring program instead: it covers the path from zero to a first job. Come here once you already write JavaScript.',
+        a: 'Yes, we can start from zero with the basics of JavaScript.',
       },
       {
-        q: 'I already work as a junior. How can you help?',
-        a: 'We will close gaps in the fundamentals, look at your work code and make a plan to reach middle: what to learn and how to show it at work and in interviews.',
+        q: 'I already work as a developer. How can you help?',
+        a: 'We will close gaps, look at your work code and make a plan to reach the next level: what to learn and how to show it at work and in interviews. I work with juniors and seniors alike.',
       },
       {
         q: 'Do you help with the job search?',
@@ -384,17 +394,70 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How long does mentoring last?',
-        a: 'It depends on your goal. A single topic or a project review takes a few sessions. Growing from junior to mid-level takes months of regular sessions.',
+        a: 'It depends on your goal. A single topic or a project review takes a few sessions. To move up a level we meet regularly; how long it takes depends on your level and pace.',
       },
     ],
     ctaTitle: 'Tell me where you want to start',
     ctaText: 'We will review your level and make a plan.',
   },
+  backendMentoring: {
+    name: 'Backend mentoring',
+    summary: 'Node.js and its ecosystem, SQL and PostgreSQL, Docker, CI/CD basics and working in the terminal.',
+    h1: 'Backend Mentor: Node.js, PostgreSQL, Docker',
+    lead: `Mentoring in server-side development with Node.js: from your first API to databases, containers and automated deployment. I have been doing full-stack development for ${backendYears} years: CRMs, client dashboards, integrations and chats.`,
+    sections: [
+      {
+        title: 'Who it is for',
+        items: [
+          'People who know the basics of JavaScript and want to write server-side code.',
+          'Frontend developers who want to go full-stack.',
+          'Backend developers who want to go deeper into databases, Docker and deployment.',
+          'Anyone preparing for a Node.js developer interview.',
+        ],
+      },
+      {
+        title: 'What we learn',
+        items: [
+          'Node.js: the event loop, async code, streams, error handling.',
+          'The Node.js ecosystem: npm, Express and Nest.js, REST APIs, TypeScript on the server.',
+          'SQL and PostgreSQL: table design, queries, indexes, transactions.',
+          'Docker: packaging the app and its database into containers.',
+          'CI/CD basics: automated checks and deployment.',
+          'Working in the terminal: the command line, Git, running and debugging services.',
+        ],
+      },
+      {
+        title: 'How it works',
+        items: [
+          'We start from your level: what you have already written and what you want to build.',
+          'We build a service step by step: an API, a database, a container and automated checks.',
+          'In a session we write code together; between sessions you do tasks and I review them.',
+        ],
+        formatLink: true,
+      },
+    ],
+    faq: [
+      {
+        q: 'I have never written code. Is this for me?',
+        a: 'Yes, we can start from zero: first the basics of JavaScript, then the server side.',
+      },
+      {
+        q: 'I am a frontend developer. Where do we start?',
+        a: 'You already know JavaScript, so we go straight to Node.js, the database and the API. How long it takes depends on how much time you can give it.',
+      },
+      {
+        q: 'Do you help with backend interview prep?',
+        a: 'Yes. For that there are mock interviews, where we cover Node.js, SQL and system design.',
+      },
+    ],
+    ctaTitle: 'Tell me what you want to learn to build',
+    ctaText: 'Message me: we will look at your level and make a plan.',
+  },
   web3: {
     name: 'Web3 & Solidity mentoring',
-    summary: 'dApps on Ethereum and EVM chains: Solidity smart contracts, wallets, transactions and Web3 interview prep. Solana has its own page.',
+    summary: 'dApps on Ethereum and EVM chains: Solidity smart contracts, wallets, transactions and Web3 interview prep.',
     h1: 'Web3 Mentor: Solidity Smart Contracts and dApps on Ethereum',
-    lead: 'One-on-one Web3 development lessons on Ethereum and EVM chains: smart contracts, wallets, transactions and dApp frontends. I led development at a Web3 startup, where I built an NFT marketplace, WalletConnect sign-in and an Ethereum block parser. Solana has a separate program, linked below.',
+    lead: 'One-on-one Web3 development lessons on Ethereum and EVM chains: smart contracts, wallets, transactions and dApp frontends. I led development at a Web3 startup, where I built an NFT marketplace, WalletConnect sign-in and an Ethereum block parser.',
     sections: [
       {
         title: 'What I help with',
@@ -424,6 +487,7 @@ export const services: Record<ServiceId, ServicePageText> = {
           'We build your own small dApp, from contract to UI, and launch it on a testnet.',
           'We work through your project and work tasks.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
@@ -433,7 +497,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'Which should I choose: Ethereum or Solana?',
-        a: 'It depends on your goal. Ethereum and EVM chains have more jobs and Solidity contracts; Solana has faster, cheaper transactions and is popular for trading and bots. We will decide on the first call.',
+        a: 'It depends on your goal. On Ethereum and EVM chains contracts are written in Solidity; Solana has faster, cheaper transactions and is popular for trading and bots. We will decide on the first call.',
       },
       {
         q: 'Do I need to buy crypto for the lessons?',
@@ -480,6 +544,7 @@ export const services: Record<ServiceId, ServicePageText> = {
           'We build your own project on devnet: a wallet, a token, a dApp or a bot.',
           'We work through your code and work tasks.',
         ],
+        formatLink: true,
       },
     ],
     faq: [
@@ -503,7 +568,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: "SEO audit and fixes",
     summary: "Site audit, a plan and implemented fixes, so customers find you in Google.",
     h1: "AI-Powered SEO Audit and Fixes: Get Found in Google",
-    lead: "I audit your site, make a plan and implement the fixes: technical SEO, structured data, pages for real customer queries and lead analytics. AI speeds up the audit and the copy drafts, and I check every change myself. I did all of this on my own site. Getting named in AI answers (GEO) is a separate service, linked below.",
+    lead: "I audit your site, make a plan and implement the fixes: technical SEO, structured data, pages for real customer queries and lead analytics. AI speeds up the audit and the copy drafts, and I check every change myself. I did all of this on my own site.",
     sections: [
       {
         title: "Audit and technical SEO",

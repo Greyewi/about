@@ -4,10 +4,11 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { Wrapper } from '../../styles'
-import { Article, BackLink, Title, Lead, SectionTitle, List, Question, Answer, Cta, CardList, Reviews, Price, Quote } from './styles'
+import { Article, BackLink, Title, Lead, SectionTitle, List, MoreLink, Question, Answer, Cta, CardList, Reviews, Quote } from './styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { Locale, ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
+import PriceBlock from './PriceBlock'
 import ServiceCard from '../../Components/ServiceCard'
 import { SITE_URL, PROFI_URL, PRICE, jsonLd, localePath } from '../../seo'
 import { PROFI_RATING, REVIEWS_BY_SERVICE, reviewMonth } from '../../reviews'
@@ -94,7 +95,6 @@ function Service({ id }: Props) {
                     : <BackLink as={Link} href="/services">← {ui.service.back}</BackLink>}
                 <Title>{tightColons(page.h1)}</Title>
                 <Lead>{page.lead}</Lead>
-                <Price>{isBusiness ? ui.service.businessPrice : ui.service.price}</Price>
                 <Reviews>{(isBusiness ? ui.service.businessRating : ui.service.rating)(PROFI_RATING.value, PROFI_RATING.count)} Profi.ru.</Reviews>
                 {page.sections.map(section => (
                     <section key={section.title}>
@@ -102,6 +102,7 @@ function Service({ id }: Props) {
                         <List>
                             {section.items.map(item => <li key={item}>{item}</li>)}
                         </List>
+                        {section.formatLink && <MoreLink as={Link} href="/services#format">{ui.service.formatLink}</MoreLink>}
                     </section>
                 ))}
                 {quotes.length > 0 && (
@@ -142,6 +143,7 @@ function Service({ id }: Props) {
                         </TextLinks>
                     </section>
                 )}
+                <PriceBlock business={isBusiness} />
                 <Cta>
                     <SectionTitle>{page.ctaTitle}</SectionTitle>
                     <div>{page.ctaText}</div>

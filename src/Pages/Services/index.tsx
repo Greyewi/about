@@ -1,10 +1,11 @@
 import React from 'react'
 import { tightColons } from '../Service/tightColons'
 import { Wrapper } from '../../styles'
-import { Article, Title, SectionTitle, List, Cards } from '../Service/styles'
+import { Article, Title, Lead, SectionTitle, List, Cards, Anchor } from '../Service/styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
+import PriceBlock from '../Service/PriceBlock'
 import ServiceCard from '../../Components/ServiceCard'
 
 // Services grouped by audience: people learning or growing in tech, and businesses.
@@ -19,10 +20,7 @@ function Services() {
         <Wrapper>
             <Article>
                 <Title>{tightColons(ui.service.hubTitle)}</Title>
-                <SectionTitle>{ui.service.hubHowTitle}</SectionTitle>
-                <List>
-                    {ui.service.hubHow.map(item => <li key={item}>{item}</li>)}
-                </List>
+                <Lead>{ui.service.hubLead}</Lead>
                 {GROUPS.map(group => (
                     <React.Fragment key={group.title}>
                         <SectionTitle>{ui.service[group.title]}</SectionTitle>
@@ -31,6 +29,13 @@ function Services() {
                         </Cards>
                     </React.Fragment>
                 ))}
+                <Anchor id="format">
+                    <SectionTitle>{ui.service.hubHowTitle}</SectionTitle>
+                    <List>
+                        {ui.service.hubHow.map(item => <li key={item}>{item}</li>)}
+                    </List>
+                </Anchor>
+                <PriceBlock />
                 <Contact />
             </Article>
         </Wrapper>

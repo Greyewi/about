@@ -26,6 +26,8 @@ export interface SeoText {
   mockInterviewDescription: string
   frontendMentoringTitle: string
   frontendMentoringDescription: string
+  backendMentoringTitle: string
+  backendMentoringDescription: string
   web3Title: string
   web3Description: string
   solanaTitle: string
@@ -63,7 +65,10 @@ export interface UiText {
   service: {
     faqTitle: string
     hubTitle: string
-    // /services intro: how the sessions run, as a list.
+    hubLead: string
+    // Label of the link from a service page to the block below.
+    formatLink: string
+    // /services, below the cards: how the sessions run, as a list.
     hubHowTitle: string
     hubHow: string[]
     // Section headings on /services, one per audience.
@@ -72,12 +77,15 @@ export interface UiText {
     more: string
     back: string
     subpagesTitle: string
-    // Price line under the lead of a service page.
+    // Price block above the contact box: heading, the rate in large type, then points.
+    priceTitle: string
     price: string
+    priceItems: string[]
     // Shared FAQ entry about payment, appended to every service page's FAQ.
     paymentFaq: { q: string; a: string }
     // Business pages: hourly work, paid on the client's own schedule.
-    businessPrice: string
+    // Replaces the payment point of priceItems (index 1) on business pages.
+    businessPricePay: string
     businessPaymentFaq: { q: string; a: string }
     // Rating line; followed by a link to Profi.ru.
     rating: (value: number, count: number) => string
@@ -149,11 +157,13 @@ export interface CvText {
   }>
 }
 
-export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'web3' | 'solana' | 'seo' | 'localLlm' | 'geo'
+export type ServiceId = 'mentoring' | 'qa' | 'ai' | 'business' | 'claudeCode' | 'mockInterview' | 'frontendMentoring' | 'backendMentoring' | 'web3' | 'solana' | 'seo' | 'localLlm' | 'geo'
 
 export interface ServiceSection {
   title: string
   items: string[]
+  // Ends the section with a link to the shared "how the sessions work" block on /services.
+  formatLink?: true
 }
 
 export interface ServicePageText {

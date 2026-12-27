@@ -64,6 +64,7 @@ const ROUTE_SEO_KEYS: Record<string, { title: keyof SeoText; description: keyof 
   '/services/ai/local-llm': { title: 'localLlmTitle', description: 'localLlmDescription' },
   '/services/mentoring/mock-interview': { title: 'mockInterviewTitle', description: 'mockInterviewDescription' },
   '/services/mentoring/frontend': { title: 'frontendMentoringTitle', description: 'frontendMentoringDescription' },
+  '/services/mentoring/backend': { title: 'backendMentoringTitle', description: 'backendMentoringDescription' },
   '/services/seo': { title: 'seoTitle', description: 'seoDescription' },
   '/services/seo/geo': { title: 'geoTitle', description: 'geoDescription' },
   '/services/web3': { title: 'web3Title', description: 'web3Description' },
