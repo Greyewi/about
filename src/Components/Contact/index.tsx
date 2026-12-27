@@ -37,7 +37,7 @@ function Contact({ floating }: Props) {
                             <CloseIcon />
                         </CloseButton>
                         <Title id="contact-title">{ui.contact.title}</Title>
-                        <Messenger href={'https://wa.me/' + person.phone.replace(/\D/g, '')} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('contact_click', { method: 'whatsapp' })}>
+                        <Messenger href={'https://wa.me/' + person.whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('contact_click', { method: 'whatsapp' })}>
                             <WhatsAppIcon /> WhatsApp
                         </Messenger>
                         <Messenger href={`https://t.me/${person.tg}`} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('contact_click', { method: 'telegram' })}>

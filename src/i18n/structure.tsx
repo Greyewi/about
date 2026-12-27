@@ -162,6 +162,8 @@ export const cvExperience: JobEntry[] = JOB_IDS.map(id => ({ id, ...jobEntries[i
 export const cvStructure = {
   person: {
     phone: '+972(536)29-40-60 (IL)',
+    // WhatsApp number for the contact dialog (digits only); the CV page shows `phone`.
+    whatsapp: '79194597824',
     email: 'greyewi@gmail.com',
     tg: 'greyewi',
     linkedin: 'greyewi',
