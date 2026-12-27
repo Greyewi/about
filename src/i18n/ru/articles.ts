@@ -1,7 +1,9 @@
 import type { ArticleId, ArticleText } from '../types'
+import { claudeCodeArticles } from './articlesClaudeCode'
 import { PRICE_LABEL } from '../../seo'
 
 export const articles: Partial<Record<ArticleId, ArticleText>> = {
+  ...claudeCodeArticles,
   claudeCodeBeginners: {
     title: 'Как установить Claude Code на Windows и Mac: пошагово',
     description: 'Как установить Claude Code на Windows и Mac одной командой, войти в аккаунт и за час собрать первый проект. Режим плана, CLAUDE.md, частые ошибки.',
@@ -19,7 +21,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             'Платный аккаунт Claude: Pro, Max, Ultra или командный тариф. На бесплатном тарифе claude.ai Claude Code недоступен.',
             'Git ставить необязательно, но я советую: с ним проще откатывать изменения. На Windows вместе с Git for Windows появляется Git Bash, которым Claude Code умеет пользоваться.',
           ] },
-          { p: 'Тариф Pro на 27 декабря 2026 года стоит 20 долларов в месяц при помесячной оплате. Цены меняются, поэтому сверьтесь со [страницей тарифов Claude](https://claude.com/pricing). Сервисы Anthropic официально работают не во всех странах, про Россию есть отдельный раздел ниже.' },
+          { p: 'Тариф Pro на 27 декабря 2026 года стоит 20 долларов в месяц при помесячной оплате. Как устроены лимиты и какой тариф выбрать, я разобрал в статье [сколько стоит Claude Code](/articles/claude-code-pricing-limits). Сервисы Anthropic официально работают не во всех странах, про Россию есть отдельный раздел ниже.' },
         ],
       },
       {
@@ -31,7 +33,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             'Использование из неподдерживаемой страны нарушает условия Anthropic, поэтому аккаунт могут заблокировать вместе с оплаченной подпиской.',
             'Оплату через посредников предлагают многие сервисы, но гарантий они не дают. Это ваш риск, и рекомендовать конкретного посредника я не буду.',
           ] },
-          { p: 'Если такой риск вам не подходит, посмотрите на агентов, которые открываются из России напрямую: Kimi Code и Qwen Code. Подробно о них, с установкой и тарифами, — в [сравнении Claude Code и Codex](/articles/claude-code-vs-codex). Принцип работы у них тот же, но команды и клавиши отличаются, поэтому шаги ниже относятся только к Claude Code.' },
+          { p: 'Если такой риск вам не подходит, посмотрите на [аналоги Claude Code в России](/articles/claude-code-alternatives-russia): там есть сервисы с оплатой в рублях. Про китайских агентов Kimi Code и Qwen Code, с установкой, — в [сравнении Claude Code и Codex](/articles/claude-code-vs-codex). Принцип работы у них тот же, но команды и клавиши отличаются, поэтому шаги ниже относятся только к Claude Code.' },
         ],
       },
       {
@@ -113,6 +115,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             'Ошибка про `&&` в PowerShell означает, что вы вставили команду для CMD. Возьмите команду для PowerShell из раздела про установку на Windows.',
             'Если причина непонятна, запустите `claude doctor`: эта команда проверяет установку Claude Code и показывает, что именно не так.',
           ] },
+          { p: 'Остальные ошибки Windows, от запрета сценариев до сети и входа в аккаунт, я собрал в отдельной статье: [ошибки установки Claude Code на Windows](/articles/claude-code-windows-install-errors).' },
         ],
       },
       {
@@ -434,7 +437,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             },
           },
           {
-            p: "Способы оплаты из России у обоих сервисов меняются, проверьте их на официальных страницах до покупки. Навыки работы те же, что и в Claude Code: поставить задачу, прочитать план, проверить правки.",
+            p: "Способы оплаты из России у обоих сервисов меняются, проверьте их на официальных страницах до покупки. Сервисы с оплатой в рублях я разобрал в статье про [аналоги Claude Code в России](/articles/claude-code-alternatives-russia). Навыки работы те же, что и в Claude Code: поставить задачу, прочитать план, проверить правки.",
           },
         ],
       },

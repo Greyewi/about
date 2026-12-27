@@ -1,6 +1,8 @@
 import type { ArticleId, ArticleText } from '../types'
+import { claudeCodeArticles } from './articlesClaudeCode'
 
 export const articles: Partial<Record<ArticleId, ArticleText>> = {
+  ...claudeCodeArticles,
   claudeCodeBeginners: {
     title: 'How to Install Claude Code on Windows and Mac: Step by Step',
     description: 'How to install Claude Code on Windows and Mac with one command, sign in and build a first project in an hour. Plan mode, CLAUDE.md, common install errors.',
@@ -18,7 +20,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             'A paid Claude account: Pro, Max, Ultra or a team plan. The free claude.ai plan does not include Claude Code.',
             'Git is optional, but I recommend it because it makes undoing changes easier. On Windows, Git for Windows also gives you Git Bash, which Claude Code can use.',
           ] },
-          { p: 'As of December 27, 2026, Pro costs $20 a month when billed monthly. Prices change, so check the [Claude pricing page](https://claude.com/pricing). Anthropic does not serve every country: check the [list of supported countries](https://www.anthropic.com/supported-countries) before you pay.' },
+          { p: 'As of December 27, 2026, Pro costs $20 a month when billed monthly. For how the limits work and which plan to pick, see [Claude Code pricing and limits](/articles/claude-code-pricing-limits). Anthropic does not serve every country: check the [list of supported countries](https://www.anthropic.com/supported-countries) before you pay.' },
         ],
       },
       {
@@ -100,6 +102,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             'An error about `&&` in PowerShell means you pasted the CMD command. Use the PowerShell command from the Windows install section.',
             'If the cause is unclear, run `claude doctor`: it checks the Claude Code install and tells you what is wrong.',
           ] },
+          { p: 'The rest of the Windows errors, from blocked scripts to network and sign-in problems, are in a separate article: [Claude Code install errors on Windows](/articles/claude-code-windows-install-errors).' },
         ],
       },
       {

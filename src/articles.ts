@@ -43,6 +43,26 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
     published: '2026-12-27',
     updated: '2026-12-27',
   },
+  claudeCodeWindowsErrors: {
+    slug: 'claude-code-windows-install-errors',
+    service: 'claudeCode',
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
+  claudeCodePricing: {
+    slug: 'claude-code-pricing-limits',
+    service: 'claudeCode',
+    alsoOn: ['ai'],
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
+  claudeCodeRussia: {
+    slug: 'claude-code-alternatives-russia',
+    service: 'claudeCode',
+    alsoOn: ['ai', 'localLlm'],
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
 }
 
 export const ARTICLE_IDS = Object.keys(ARTICLES) as ArticleId[]

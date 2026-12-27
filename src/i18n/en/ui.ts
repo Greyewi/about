@@ -32,8 +32,8 @@ export const ui: UiText = {
     subpagesTitle: 'Go deeper',
     price: `Price: ${PRICE_LABEL.en} per 60-minute session. You pay after the session, no prepayment.`,
     paymentFaq: {
-      q: 'Do I need to pay in advance?',
-      a: 'No. You pay after the session, once you have seen what you got. I never take prepayment, so there is no risk of paying for a lesson that does not happen.',
+      q: 'How much does a session cost, and do I pay in advance?',
+      a: `${PRICE_LABEL.en} per 60-minute session. There is no prepayment: you pay after the session, once you have seen what you got.`,
     },
     businessPrice: `Price: ${PRICE_LABEL.en} per hour of work. You pay on your own schedule, whenever suits you.`,
     businessPaymentFaq: {

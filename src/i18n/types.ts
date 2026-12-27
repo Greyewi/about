@@ -169,7 +169,14 @@ export interface ServicePageText {
   ctaText: string
 }
 
-export type ArticleId = 'claudeCodeBeginners' | 'mockInterviewGuide' | 'claudeCodeVsCodex' | 'cursorGrokBuild'
+export type ArticleId =
+  | 'claudeCodeBeginners'
+  | 'mockInterviewGuide'
+  | 'claudeCodeVsCodex'
+  | 'cursorGrokBuild'
+  | 'claudeCodeWindowsErrors'
+  | 'claudeCodePricing'
+  | 'claudeCodeRussia'
 
 // One block of article body. Strings may wrap inline code in backticks and contain [text](url) links.
 export type ArticleBlock =

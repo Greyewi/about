@@ -15,26 +15,28 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'What I help with',
         items: [
-          'Web development from scratch with HTML, CSS, JavaScript, TypeScript, React and Node.js.',
-          'Frontend and full-stack interview prep: mock technical interviews, coding tasks and common questions.',
-          'Code review of pet projects and work code, architecture advice.',
-          'Web UI testing and test automation.',
-          'Web3 frontend on ETH and Solana, working with wallets, transactions and smart contracts.',
+          'Web development from scratch: HTML and CSS, then JavaScript and TypeScript, React and Node.js.',
+          'Choosing a direction (frontend, backend or full-stack) and a study plan built around your goal.',
+          'Your first portfolio projects, with review of your code.',
+          'CV, applications and prep for your first interview: coding tasks, common questions, mock interviews.',
+          'Support through the probation period once you have your first job.',
         ],
       },
       {
         title: 'Who it is for',
         items: [
           'Adults learning to code one-on-one, at their own pace.',
-          'Junior and middle developers preparing for interviews or aiming for the next level.',
+          'Career changers who study alongside a job.',
+          'Course and university graduates who have studied but have no offer yet.',
+          'If you already work as a developer and want to grow, the frontend program linked below fits better.',
         ],
       },
       {
         title: 'How it works',
         items: [
-          'On the first call we get to know each other, review your level and goal, and make a plan.',
-          'One-on-one online sessions in English or Russian, from anywhere.',
-          'Practice on real tasks and your own projects, homework with review.',
+          'We start by getting to know each other: what you did before, how many hours a week you can study and what job you want. The plan depends on that.',
+          'Sessions are online, in English or Russian, from anywhere.',
+          'In a session we write code together; between sessions you do homework and I review it.',
         ],
       },
       {
@@ -56,8 +58,8 @@ export const services: Record<ServiceId, ServicePageText> = {
         a: 'My students used to reach an offer in 3 to 12 months. Today, because of the job market, it takes 6 to 18 months. The exact time depends on your starting level and how much time you can put in.',
       },
       {
-        q: 'Do you work with experienced developers?',
-        a: 'Yes: I prepare people for middle and senior interviews, do code reviews and help with architecture.',
+        q: 'I already work as a developer. Is this for me?',
+        a: 'This program covers the path from zero to a first job. For growing from junior to mid-level there is a separate frontend program, and for interview prep there are mock interviews. Both are linked below.',
       },
     ],
     ctaTitle: "Let's talk about your goal",
@@ -92,8 +94,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'How it works',
         items: [
-          'On the first call we get to know each other, review your level and goal, and make a plan.',
-          'We meet one-on-one online.',
+          'We start with what you test today and which jobs you are aiming for, and pick the tools to match.',
           'We practice on real applications and your own work tasks.',
         ],
       },
@@ -105,7 +106,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'Which tool should I pick: Playwright, Puppeteer or WebdriverIO?',
-        a: 'It depends on your project and the jobs you are aiming for. We will figure it out on the first call.',
+        a: 'It depends on your project and the jobs you are aiming for. For new projects I most often recommend Playwright.',
       },
       {
         q: 'Do you help with interviews?',
@@ -257,12 +258,8 @@ export const services: Record<ServiceId, ServicePageText> = {
         a: 'We will build portfolio projects and practice how to present them in interviews. If you need dedicated prep, I also run mock interviews.',
       },
       {
-        q: 'How much does it cost?',
-        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
-      },
-      {
         q: 'How long does it take?',
-        a: 'There is no fixed length. The program and how often we meet depend on your goal and pace; we will estimate it on the first call.',
+        a: 'There is no fixed length. For some people one consultation is enough to set up Claude Code for their project. Others meet regularly until the project is launched.',
       },
     ],
     ctaTitle: 'Where do we start?',
@@ -331,24 +328,20 @@ export const services: Record<ServiceId, ServicePageText> = {
         q: 'How many mock interviews do I need?',
         a: 'One session covers one topic, so the number of sessions depends on how many topics you want to check. Sometimes one is enough to see the gaps. More often we work on weak spots after the feedback and run the interview again.',
       },
-      {
-        q: 'How much does it cost?',
-        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
-      },
     ],
     ctaTitle: 'Book a mock interview',
     ctaText: 'Message me: we will discuss your goal, level and the company you are preparing for.',
   },
   frontendMentoring: {
     name: 'Frontend mentoring',
-    summary: 'One-on-one JavaScript, TypeScript and React: fundamentals, code review, portfolio projects and growing to middle.',
+    summary: 'For people who already code: deep JavaScript, TypeScript and React, review of your work code and growth from junior to mid-level.',
     h1: 'React & JavaScript Mentor for Developers, 1:1',
-    lead: `One-on-one frontend mentoring: we close gaps in the fundamentals, write code on your own tasks and grow your level. I have been doing frontend for more than ${frontendYears} years, building CRMs, user dashboards, a marketplace and dApps with React and TypeScript.`,
+    lead: `Mentoring for people who already write JavaScript: we close gaps in the fundamentals, review your work code and grow from junior to mid-level. I have been doing frontend for more than ${frontendYears} years, building CRMs, user dashboards, a marketplace and dApps with React and TypeScript.`,
     sections: [
       {
         title: 'Who it is for',
         items: [
-          'Beginners and graduates who want to become frontend developers.',
+          'Course and university graduates who already write JavaScript and want solid React and TypeScript.',
           'Juniors who want to grow to middle and understand how their code works.',
           'Developers moving to frontend from backend, HTML/CSS or another stack.',
           'Anyone who wants a second look at a pet project or a take-home assignment.',
@@ -369,8 +362,8 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'How it works',
         items: [
-          'On the first call we look at your level and goal and make a plan.',
-          'One-on-one online sessions in English or Russian, at a pace that suits you.',
+          'We start with your code: a work project, a pet project or a take-home assignment. It shows which topics need work.',
+          'We meet online, as often as suits your pace and your work schedule.',
           'We work on your own tasks and projects, with code review between sessions.',
           'If you are looking for a job, we build portfolio projects, review take-home assignments and run a mock interview.',
         ],
@@ -378,8 +371,8 @@ export const services: Record<ServiceId, ServicePageText> = {
     ],
     faq: [
       {
-        q: 'Can I start from zero?',
-        a: 'Yes. We start with HTML, CSS and JavaScript basics and move at your pace.',
+        q: 'I have not written code yet. Is this for me?',
+        a: 'Start with the programming mentoring program instead: it covers the path from zero to a first job. Come here once you already write JavaScript.',
       },
       {
         q: 'I already work as a junior. How can you help?',
@@ -391,11 +384,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
       {
         q: 'How long does mentoring last?',
-        a: 'There is no fixed length. It depends on your goal and pace; we will estimate it on the first call.',
-      },
-      {
-        q: 'How much does it cost?',
-        a: `${PRICE_LABEL.en} per 60-minute session, paid after the session. That is the market median for specialists with my experience.`,
+        a: 'It depends on your goal. A single topic or a project review takes a few sessions. Growing from junior to mid-level takes months of regular sessions.',
       },
     ],
     ctaTitle: 'Tell me where you want to start',
@@ -431,7 +420,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'How it works',
         items: [
-          'On the first call we get to know each other, review your level and goal, and make a plan.',
+          'We start with what you already know about blockchain and JavaScript and what you want to build: a contract, a dApp or interview prep.',
           'We build your own small dApp, from contract to UI, and launch it on a testnet.',
           'We work through your project and work tasks.',
         ],
@@ -487,7 +476,7 @@ export const services: Record<ServiceId, ServicePageText> = {
       {
         title: 'How it works',
         items: [
-          'On the first call we get to know each other, review your level and goal, and make a plan.',
+          'We start with your JavaScript experience and what you want to build on Solana: a dApp, a token or a bot.',
           'We build your own project on devnet: a wallet, a token, a dApp or a bot.',
           'We work through your code and work tasks.',
         ],
@@ -511,13 +500,13 @@ export const services: Record<ServiceId, ServicePageText> = {
     ctaText: 'Message me: we will go over your task and make a plan.',
   },
   seo: {
-    name: "AI-powered SEO & GEO",
-    summary: "Site audit, a plan and implementation, so people find you in Google and AI answers name you.",
-    h1: "AI-Powered SEO & GEO: Get Found in Search and in AI Answers",
-    lead: "I audit your site, make a plan and implement the fixes: technical SEO, structured data, pages for real customer queries and lead analytics. Separately, I work on GEO — preparing a site so that ChatGPT, Perplexity and Google AI answers name it. I did all of this on my own site, and my analytics already show visitors coming from ChatGPT.",
+    name: "SEO audit and fixes",
+    summary: "Site audit, a plan and implemented fixes, so customers find you in Google.",
+    h1: "AI-Powered SEO Audit and Fixes: Get Found in Google",
+    lead: "I audit your site, make a plan and implement the fixes: technical SEO, structured data, pages for real customer queries and lead analytics. AI speeds up the audit and the copy drafts, and I check every change myself. I did all of this on my own site. Getting named in AI answers (GEO) is a separate service, linked below.",
     sections: [
       {
-        title: "SEO: get found in Google",
+        title: "Audit and technical SEO",
         items: [
           "Technical audit: indexing, speed, mobile, sitemap, robots.txt, duplicates and canonical tags.",
           "Content audit: which customer queries you have pages for and which you do not.",
@@ -526,17 +515,9 @@ export const services: Record<ServiceId, ServicePageText> = {
         ],
       },
       {
-        title: "GEO: get named by AI",
-        items: [
-          "Checking what ChatGPT, Perplexity and Google AI answers say about you today.",
-          "Pages that AI models can easily quote, and llms.txt, a short description of your site for them.",
-          "More on the separate GEO page linked below.",
-        ],
-      },
-      {
         title: "Analytics and content",
         items: [
-          "GA4 with lead events, so you can see where customers come from, including AI referrals.",
+          "GA4 with lead events, so you can see which queries and pages bring customers.",
           "A page plan for real queries and AI-assisted copy, reviewed by a human.",
           "Implementing fixes in React and Next.js code, or writing tasks for your developer.",
         ],
@@ -548,22 +529,22 @@ export const services: Record<ServiceId, ServicePageText> = {
           "Implemented fixes, or ready tasks for your team.",
           "Search Console and lead analytics set up.",
           "A plan for pages and copy for the coming months.",
-          "A follow-up check after 4–6 weeks: impressions, clicks, leads and AI answers.",
+          "A follow-up check after 4–6 weeks: impressions, positions, clicks and leads.",
         ],
       },
       {
         title: "Who it is for",
         items: [
           "Small and mid-sized businesses with a site but few leads from search.",
-          "Experts and service companies whose clients search through Google and AI assistants.",
+          "Experts and service companies whose clients look for them on Google.",
           "Teams who want an outside view before a redesign or a launch.",
         ],
       },
     ],
     faq: [
       {
-        q: "How is GEO different from SEO?",
-        a: "SEO is about rankings in search results. GEO is about AI models such as ChatGPT and Perplexity knowing about you and naming you in answers. They overlap a lot: clear structure, markup and useful pages help both.",
+        q: "How do you use AI in SEO?",
+        a: "AI helps me check pages faster, collect customer queries and draft copy. I verify the audit findings and every change myself: without that check, AI gets facts wrong.",
       },
       {
         q: "When will I see results?",
@@ -585,7 +566,7 @@ export const services: Record<ServiceId, ServicePageText> = {
     name: "GEO: AI answers",
     summary: "So that ChatGPT, Perplexity and Google AI know your business, describe it correctly and link to your site.",
     h1: "GEO: Get Your Business into ChatGPT, Perplexity and Google AI Answers",
-    lead: "AI increasingly answers instead of search: Google shows AI answers right above the search results, and ChatGPT and Perplexity answer without a search at all. I help make sure AI models know your business, describe it correctly and link to your site. GEO is built on top of SEO, so we start by checking how your site does in regular search.",
+    lead: "AI increasingly answers instead of search: Google shows AI answers right above the search results, and ChatGPT and Perplexity answer without a search at all. I help make sure AI models know your business, describe it correctly and link to your site. GEO is built on top of SEO, so we start by checking how your site does in regular search. That is what I did on my own site: my analytics already show visitors coming from ChatGPT.",
     sections: [
       {
         title: "What I do",
@@ -616,6 +597,10 @@ export const services: Record<ServiceId, ServicePageText> = {
       },
     ],
     faq: [
+      {
+        q: "How is GEO different from SEO?",
+        a: "SEO is about rankings in search results. GEO is about AI models such as ChatGPT and Perplexity knowing about you and naming you in answers. They overlap a lot: clear structure, markup and useful pages help both.",
+      },
       {
         q: "Can you guarantee an AI model will name me?",
         a: "No. AI answers change, and nobody controls them directly. What we can do is make sure there is something to find and quote about you, and measure the result before and after.",
