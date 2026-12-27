@@ -1,6 +1,7 @@
 import React from 'react'
+import { tightColons } from '../Service/tightColons'
 import { Wrapper } from '../../styles'
-import { Article, Title, Lead, SectionTitle, Cards } from '../Service/styles'
+import { Article, Title, SectionTitle, List, Cards } from '../Service/styles'
 import { useTranslation } from '../../i18n/useTranslation'
 import type { ServiceId } from '../../i18n/types'
 import Contact from '../../Components/Contact'
@@ -17,9 +18,11 @@ function Services() {
     return (
         <Wrapper>
             <Article>
-                <Title>{ui.service.hubTitle}</Title>
-                <Lead>{ui.service.hubLead}</Lead>
-                <Lead>{ui.service.hubNote}</Lead>
+                <Title>{tightColons(ui.service.hubTitle)}</Title>
+                <SectionTitle>{ui.service.hubHowTitle}</SectionTitle>
+                <List>
+                    {ui.service.hubHow.map(item => <li key={item}>{item}</li>)}
+                </List>
                 {GROUPS.map(group => (
                     <React.Fragment key={group.title}>
                         <SectionTitle>{ui.service[group.title]}</SectionTitle>

@@ -63,9 +63,9 @@ export interface UiText {
   service: {
     faqTitle: string
     hubTitle: string
-    hubLead: string
-    // Second intro paragraph on /services: format and price in plain words.
-    hubNote: string
+    // /services intro: how the sessions run, as a list.
+    hubHowTitle: string
+    hubHow: string[]
     // Section headings on /services, one per audience.
     groupPeople: string
     groupBusiness: string

@@ -1,4 +1,5 @@
 import React from 'react'
+import { tightColons } from './tightColons'
 import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -91,7 +92,7 @@ function Service({ id }: Props) {
                 {parent
                     ? <BackLink as={Link} href={SERVICE_PATHS[parent]}>← {services[parent].name}</BackLink>
                     : <BackLink as={Link} href="/services">← {ui.service.back}</BackLink>}
-                <Title>{page.h1}</Title>
+                <Title>{tightColons(page.h1)}</Title>
                 <Lead>{page.lead}</Lead>
                 <Price>{isBusiness ? ui.service.businessPrice : ui.service.price}</Price>
                 <Reviews>{(isBusiness ? ui.service.businessRating : ui.service.rating)(PROFI_RATING.value, PROFI_RATING.count)} Profi.ru.</Reviews>

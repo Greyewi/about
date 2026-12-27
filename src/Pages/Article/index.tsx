@@ -1,4 +1,5 @@
 import React from 'react'
+import { tightColons } from '../Service/tightColons'
 import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -123,7 +124,7 @@ function Article({ id }: Props) {
             </Head>
             <ArticleBox>
                 <BackLink as={Link} href={SERVICE_PATHS[service]}>← {services[service].name}</BackLink>
-                <Title>{page.h1}</Title>
+                <Title>{tightColons(page.h1)}</Title>
                 <Byline>
                     <Link href="/cv">{ui.personName}</Link>, {ui.article.authorRole} · {ui.article.updated} <time dateTime={meta.updated}>{updated}</time>
                 </Byline>

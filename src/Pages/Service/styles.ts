@@ -24,6 +24,15 @@ export const Title = styled.h1`
 
   .locale-ru & {
     font-size: 24px;
+    /* Press Start 2P is monospace: a space is as wide as a letter, which reads
+       as a hole between words at heading size. */
+    word-spacing: -0.45em;
+  }
+
+  /* Same reason: the colon sits alone in a letter-wide cell. English keeps
+     its proportional font, where the colon is already narrow. */
+  .locale-ru & span {
+    margin: 0 -0.22em;
   }
 
   @media (max-width: 768px) {
