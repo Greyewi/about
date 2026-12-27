@@ -2,6 +2,7 @@ import type { UiText } from '../types'
 
 export const ui: UiText = {
   nav: { main: 'Main', story: 'Story', cv: 'CV', services: 'Services' },
+  articlesLabel: 'Articles',
   menu: { open: 'Open menu', close: 'Close menu' },
   historyHeading: "The developer's way",
   personName: 'Sergey Suntsev',
@@ -65,7 +66,7 @@ export const ui: UiText = {
     historyTitle: 'Story — Sergey Suntsev',
     historyDescription: "Sergey Suntsev's career timeline, from first lines of code to full-stack engineering roles.",
     servicesTitle: 'Online Tech Mentor & Business Services: Programming, QA, AI — Sergey Suntsev',
-    servicesDescription: 'One-on-one online lessons with a tech mentor: coding for adults, mock interviews, test automation mentoring, Claude Code coaching. For business: AI consulting, code audits and custom development.',
+    servicesDescription: 'One-on-one online lessons with a tech mentor: coding for adults, mock interviews, test automation mentoring, Claude Code coaching. For business: AI consulting, SEO and GEO, code audits and custom development.',
     mentoringTitle: 'Software Developer Mentor: From First Code to Job Offer — Sergey Suntsev',
     mentoringDescription: 'One-on-one mentoring for software developers: learning to code as an adult, JavaScript, TypeScript and Node.js, interview prep and code review.',
     qaTitle: 'Test Automation Mentor: Playwright & TypeScript, QA Interview Prep — Sergey Suntsev',

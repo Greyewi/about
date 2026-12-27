@@ -13,7 +13,7 @@ interface ArticleMeta {
 }
 
 // Articles have no index page and no menu entry: they are reached from links
-// on service pages and listed in sitemap.xml.
+// on service pages and the home page, and listed in sitemap.xml.
 export const ARTICLES: Record<ArticleId, ArticleMeta> = {
   claudeCodeBeginners: {
     slug: 'claude-code-for-beginners',
@@ -55,6 +55,11 @@ export const articleBySlug = (slug: string): ArticleId | undefined =>
 // Locales the article is written in.
 export const articleLocales = (id: ArticleId): Locale[] =>
   (Object.keys(dictionaries) as Locale[]).filter(locale => dictionaries[locale].articles[id])
+
+// Articles written in the locale, most recently updated first.
+export const articlesIn = (locale: Locale): ArticleId[] =>
+  ARTICLE_IDS.filter(id => dictionaries[locale].articles[id])
+    .sort((a, b) => ARTICLES[b].updated.localeCompare(ARTICLES[a].updated) || ARTICLES[b].published.localeCompare(ARTICLES[a].published))
 
 // Articles to link from a service page, in the given locale.
 export const articlesFor = (service: ServiceId, locale: Locale): ArticleId[] =>

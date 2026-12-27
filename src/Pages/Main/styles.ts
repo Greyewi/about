@@ -57,11 +57,47 @@ export const OuterLink = styled.a.attrs((props) => ({ ...props }))`
 
 export const Description = styled.div`
     color: ${variables.text10Color};
-    margin: 10px 0 190px 13%;
+    margin: 10px 0 48px 13%;
     line-height: 20px;
 
     @media (max-width: 768px) {
-      margin: 10px ${variables.mobileGutter} 190px;
+      margin: 10px ${variables.mobileGutter} 48px;
+    }
+`
+
+// Plain links to the main service pages and latest articles, so they are one click from the home page.
+export const Links = styled.nav`
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 64px;
+    margin: 0 0 128px 13%;
+    line-height: 24px;
+
+    h2 {
+      color: ${variables.glow10Color};
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0 0 8px 0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-width: 44ch;
+    }
+
+    a {
+      color: ${variables.text20Color};
+    }
+
+    a:hover {
+      color: ${variables.glow20Color};
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      margin: 0 ${variables.mobileGutter} 128px;
     }
 `
 
