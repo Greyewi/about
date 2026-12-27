@@ -9,7 +9,7 @@ export const ui: UiText = {
   jobTitle: 'Веб-инженер',
   cookies: {
     label: 'Согласие на cookies',
-    text: 'Сайт использует cookies Google Analytics, чтобы понимать, какие страницы полезны. Разрешить?',
+    text: 'Сайт использует cookies Google Analytics и Яндекс Метрики, чтобы понимать, какие страницы полезны. Разрешить?',
     accept: 'Принять',
     decline: 'Отказаться',
   },

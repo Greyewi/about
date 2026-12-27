@@ -1,3 +1,5 @@
+import { useEffect } from 'react'
+import { useRouter } from 'next/router'
 import Script from 'next/script'
 import { useConsent } from '../../consent'
 
@@ -5,36 +7,71 @@ import { useConsent } from '../../consent'
 // The counter loads only in production builds, only with a valid-looking ID,
 // and only after the visitor accepts cookies (see CookieConsent).
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim()
-export const analyticsEnabled = process.env.NODE_ENV === 'production' && !!GA_ID && /^G-[A-Z0-9]+$/.test(GA_ID)
+const gaEnabled = process.env.NODE_ENV === 'production' && !!GA_ID && /^G-[A-Z0-9]+$/.test(GA_ID)
+
+// Yandex Metrica counter number from NEXT_PUBLIC_YM_ID, same rules as GA.
+const YM_RAW = process.env.NEXT_PUBLIC_YM_ID?.trim()
+const ymEnabled = process.env.NODE_ENV === 'production' && !!YM_RAW && /^\d+$/.test(YM_RAW)
+const YM_ID = Number(YM_RAW)
+
+export const analyticsEnabled = gaEnabled || ymEnabled
 
 declare global {
     interface Window {
         gtag?: (...args: unknown[]) => void
+        ym?: (...args: unknown[]) => void
     }
 }
 
-// Sends a GA4 event. Does nothing when the counter is not loaded
-// (development build, no ID, or cookies not accepted).
+// Sends an event to GA4 and the same-named goal to Metrica. Does nothing for a counter
+// that is not loaded (development build, no ID, or cookies not accepted).
 export function trackEvent(name: 'contact_open' | 'contact_click', params?: { method: 'whatsapp' | 'telegram' | 'email' }): void {
-    if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
-    window.gtag('event', name, params)
+    if (typeof window === 'undefined') return
+    if (typeof window.gtag === 'function') window.gtag('event', name, params)
+    if (ymEnabled && typeof window.ym === 'function') window.ym(YM_ID, 'reachGoal', name, params)
 }
 
-// Page views on client-side navigation are sent by GA4 itself
-// ("Page changes based on browser history events" in Enhanced measurement, on by default).
+// GA4 sends page views on client-side navigation itself ("Page changes based on browser
+// history events" in Enhanced measurement, on by default). Metrica does not, so each
+// completed route change is sent as a hit.
 export default function Analytics() {
     const consent = useConsent()
+    const router = useRouter()
+    const granted = consent === 'granted'
 
-    if (!analyticsEnabled || consent !== 'granted') return null
+    useEffect(() => {
+        if (!ymEnabled || !granted) return
+        const onRoute = (url: string) => {
+            if (typeof window.ym === 'function') window.ym(YM_ID, 'hit', url)
+        }
+        router.events.on('routeChangeComplete', onRoute)
+        return () => router.events.off('routeChangeComplete', onRoute)
+    }, [granted, router.events])
+
+    if (!analyticsEnabled || !granted) return null
     return (
         <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
-            <Script id="ga4-init" strategy="afterInteractive">
-                {`window.dataLayer = window.dataLayer || [];
+            {gaEnabled && (
+                <>
+                    <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+                    <Script id="ga4-init" strategy="afterInteractive">
+                        {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', '${GA_ID}');`}
-            </Script>
+                    </Script>
+                </>
+            )}
+            {ymEnabled && (
+                <>
+                    <Script id="ym-init" strategy="afterInteractive">
+                        {`window.ym = window.ym || function(){(window.ym.a = window.ym.a || []).push(arguments)};
+window.ym.l = 1 * new Date();
+ym(${YM_ID}, 'init', {clickmap: true, trackLinks: true, accurateTrackBounce: true});`}
+                    </Script>
+                    <Script src="https://mc.yandex.ru/metrika/tag.js" strategy="afterInteractive" />
+                </>
+            )}
         </>
     )
 }
