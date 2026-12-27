@@ -23,6 +23,7 @@ export const ui: UiText = {
     faqTitle: 'FAQ',
     hubTitle: 'How I can help',
     hubLead: "I'm a full-stack developer with broad experience, so I can help with most tasks related to web development, QA, Web3 and AI. The most common requests are described below. If yours isn't on the list, just message me and we'll figure it out together.",
+    hubNote: 'The learning tracks are one-on-one online sessions: programming and interview prep, QA and test automation, AI tools and agents, Web3 and Solidity. A session is 60 minutes and costs $50, paid after the session. For businesses I set up AI in their processes, audit code, build software and handle SEO and GEO at $50 per hour of work.',
     groupPeople: 'For people learning and growing in tech',
     groupBusiness: 'For business',
     more: 'Learn more',

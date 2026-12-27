@@ -22,6 +22,7 @@
   },
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/lastmod.mjs",
     "build": "next build",
     "start": "next start",
     "botGame": "ts-node-dev --respawn --transpile-only botRougue/server.ts",

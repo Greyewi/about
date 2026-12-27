@@ -19,6 +19,7 @@ function Services() {
             <Article>
                 <Title>{ui.service.hubTitle}</Title>
                 <Lead>{ui.service.hubLead}</Lead>
+                <Lead>{ui.service.hubNote}</Lead>
                 {GROUPS.map(group => (
                     <React.Fragment key={group.title}>
                         <SectionTitle>{ui.service[group.title]}</SectionTitle>

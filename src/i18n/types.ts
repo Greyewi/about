@@ -64,6 +64,8 @@ export interface UiText {
     faqTitle: string
     hubTitle: string
     hubLead: string
+    // Second intro paragraph on /services: format and price in plain words.
+    hubNote: string
     // Section headings on /services, one per audience.
     groupPeople: string
     groupBusiness: string
@@ -112,6 +114,8 @@ export interface MainText {
   greeting: string
   // The page's h1: one plain sentence above the description, styled as body text.
   headline: string
+  // A short paragraph about who I am, between the headline and the social links.
+  about: string
   description: ReactNode
 }
 

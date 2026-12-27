@@ -2,7 +2,7 @@ import React from 'react'
 import { Wrapper } from '../../styles'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { Legend, Headline, Description, Cursor, Links } from './styles'
+import { Legend, Headline, About, Prompt, Waiting, Description, Cursor, Links } from './styles'
 import usePrintText from '../../Hooks/usePrintText'
 import { useTranslation } from '../../i18n/useTranslation'
 import Contact from '../../Components/Contact'
@@ -29,12 +29,15 @@ function Main({ introIndex }: Props) {
               {legend}<Cursor $phase={phase} />
             </Legend>
             <Description>
+                <Prompt aria-hidden="true">$ whoami</Prompt>
                 <Headline>{main.headline}</Headline>
-                {main.description}
+                <Prompt aria-hidden="true">$ cat about.txt</Prompt>
+                <About>{main.about}</About>
+                <About>{main.description}</About>
             </Description>
             <Links>
                 <div>
-                    <h2><Link href="/services">{ui.nav.services}</Link></h2>
+                    <h2><Prompt as="span" aria-hidden="true">$ ls </Prompt><Link href="/services">{ui.nav.services.toLowerCase()}/</Link></h2>
                     <ul>
                         {SERVICES.map(id => (
                             <li key={id}><Link href={SERVICE_PATHS[id]}>{services[id].name}</Link></li>
@@ -42,7 +45,7 @@ function Main({ introIndex }: Props) {
                     </ul>
                 </div>
                 <div>
-                    <h2>{ui.articlesLabel}</h2>
+                    <h2><Prompt as="span" aria-hidden="true">$ ls </Prompt>{ui.articlesLabel.toLowerCase()}/</h2>
                     <ul>
                         {latest.map(id => (
                             <li key={id}><Link href={articlePath(id)}>{articles[id]?.h1}</Link></li>
@@ -50,6 +53,7 @@ function Main({ introIndex }: Props) {
                     </ul>
                 </div>
             </Links>
+            <Waiting aria-hidden="true" $visible={phase === 'done'}>$<i /></Waiting>
             <Contact floating />
         </Wrapper>
     )

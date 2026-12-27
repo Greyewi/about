@@ -17,6 +17,10 @@ export const Cursor = styled.span<{ $phase: Phase }>`
   ${({ $phase }) => $phase === 'idle' && css`
     animation: ${blink} 1s step-end 2;
   `}
+  /* Once the greeting is typed, the cursor moves to the prompt at the bottom of the page (Waiting). */
+  ${({ $phase }) => $phase === 'done' && css`
+    visibility: hidden;
+  `}
 `
 import MyPhotoImport from '../../shared/images/photo.jpeg'
 const MyPhoto = typeof MyPhotoImport === 'string' ? MyPhotoImport : (MyPhotoImport as {src: string}).src
@@ -58,11 +62,11 @@ export const OuterLink = styled.a.attrs((props) => ({ ...props }))`
 
 export const Description = styled.div`
     color: ${variables.text10Color};
-    margin: 10px 0 48px 13%;
-    line-height: 20px;
+    margin: 28px 0 0 13%;
+    line-height: 22px;
 
     @media (max-width: 768px) {
-      margin: 10px ${variables.mobileGutter} 48px;
+      margin: 20px ${variables.mobileGutter} 0;
     }
 `
 
@@ -72,19 +76,44 @@ export const Headline = styled.h1`
     margin: 0;
 `
 
+export const About = styled.p`
+    margin: 0;
+    max-width: 84ch;
+
+    & + & {
+      margin-top: 10px;
+    }
+`
+
+// A dim shell prompt line above a block ("$ whoami"), so the page reads as terminal output.
+// Decorative: always rendered with aria-hidden.
+export const Prompt = styled.div`
+    color: ${variables.glow10Color};
+    opacity: 0.65;
+    margin: 28px 0 6px 0;
+
+    &:first-child {
+      margin-top: 0;
+    }
+`
+
 // Plain links to the main service pages and latest articles, so they are one click from the home page.
 export const Links = styled.nav`
     display: flex;
     flex-wrap: wrap;
-    gap: 32px 64px;
-    margin: 0 0 128px 13%;
-    line-height: 24px;
+    gap: 28px 72px;
+    margin: 28px 0 0 13%;
+    line-height: 22px;
 
     h2 {
-      color: ${variables.glow10Color};
-      font-size: 16px;
-      font-weight: 500;
-      margin: 0 0 8px 0;
+      color: ${variables.text10Color};
+      font-size: inherit;
+      font-weight: normal;
+      margin: 0 0 6px 0;
+    }
+
+    h2 a {
+      color: inherit;
     }
 
     ul {
@@ -92,6 +121,15 @@ export const Links = styled.nav`
       padding: 0;
       margin: 0;
       max-width: 44ch;
+    }
+
+    /* Wrapped titles stay one item: tight lines inside, a gap between items. */
+    li {
+      line-height: 20px;
+    }
+
+    li + li {
+      margin-top: 6px;
     }
 
     a {
@@ -104,7 +142,38 @@ export const Links = styled.nav`
     }
 
     @media (max-width: 768px) {
-      margin: 0 ${variables.mobileGutter} 128px;
+      margin: 28px ${variables.mobileGutter} 0;
+    }
+`
+
+// Last line of the page: an empty prompt with a blinking cursor, as if the terminal waits for input.
+// Shown only after the greeting animation ends, so there is one cursor on screen at a time.
+export const Waiting = styled.div<{ $visible: boolean }>`
+    /* Keeps its place while hidden, so the page does not jump when it appears. */
+    visibility: ${({ $visible }) => $visible ? 'visible' : 'hidden'};
+    color: ${variables.glow10Color};
+    opacity: 0.65;
+    margin: 28px 0 128px 13%;
+    line-height: 22px;
+
+    i {
+      display: inline-block;
+      width: 0.55em;
+      height: 1em;
+      margin-left: 0.5ch;
+      background: currentColor;
+      vertical-align: text-bottom;
+      animation: ${blink} 1.2s step-end infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      i {
+        animation: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      margin: 28px ${variables.mobileGutter} 128px;
     }
 `
 
