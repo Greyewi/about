@@ -177,6 +177,9 @@ export type ArticleId =
   | 'claudeCodeWindowsErrors'
   | 'claudeCodePricing'
   | 'claudeCodeRussia'
+  | 'frontendInterviewQuestions'
+  | 'manualToAutomationQa'
+  | 'firstSmartContract'
 
 // One block of article body. Strings may wrap inline code in backticks and contain [text](url) links.
 export type ArticleBlock =

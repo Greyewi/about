@@ -63,6 +63,25 @@ export const ARTICLES: Record<ArticleId, ArticleMeta> = {
     published: '2026-12-27',
     updated: '2026-12-27',
   },
+  frontendInterviewQuestions: {
+    slug: 'frontend-interview-questions',
+    service: 'frontendMentoring',
+    alsoOn: ['mockInterview', 'mentoring'],
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
+  manualToAutomationQa: {
+    slug: 'manual-to-automation-qa',
+    service: 'qa',
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
+  firstSmartContract: {
+    slug: 'first-smart-contract',
+    service: 'web3',
+    published: '2026-12-27',
+    updated: '2026-12-27',
+  },
 }
 
 export const ARTICLE_IDS = Object.keys(ARTICLES) as ArticleId[]

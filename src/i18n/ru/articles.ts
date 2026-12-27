@@ -1,9 +1,11 @@
 import type { ArticleId, ArticleText } from '../types'
 import { claudeCodeArticles } from './articlesClaudeCode'
+import { guideArticles } from './articlesGuides'
 import { PRICE_LABEL } from '../../seo'
 
 export const articles: Partial<Record<ArticleId, ArticleText>> = {
   ...claudeCodeArticles,
+  ...guideArticles,
   claudeCodeBeginners: {
     title: 'Как установить Claude Code на Windows и Mac: пошагово',
     description: 'Как установить Claude Code на Windows и Mac одной командой, войти в аккаунт и за час собрать первый проект. Режим плана, CLAUDE.md, частые ошибки.',
@@ -227,7 +229,7 @@ export const articles: Partial<Record<ArticleId, ArticleText>> = {
             ],
           } },
           { p: 'Кроме знаний интервьюер оценивает то, чему не учат на курсах: рассуждаете ли вы вслух, задаёте ли уточняющие вопросы, как ведёте себя, когда не знаете ответа. На разборе я отдельно говорю об этом, потому что сильные кандидаты часто теряют баллы именно здесь.' },
-          { p: 'Если пробелы в основном по JavaScript и React, их удобнее закрывать на [занятиях с ментором по frontend](/services/mentoring/frontend). Для тестировщиков подготовка к собеседованию входит в [менторство по QA](/services/qa).' },
+          { p: 'Сами вопросы с короткими ответами я собрал в статье [вопросы на собеседовании frontend](/articles/frontend-interview-questions). Если пробелы в основном по JavaScript и React, их удобнее закрывать на [занятиях с ментором по frontend](/services/mentoring/frontend). Для тестировщиков подготовка к собеседованию входит в [менторство по QA](/services/qa).' },
         ],
       },
       {

@@ -20,7 +20,7 @@ interface Props {
 function Main({ introIndex }: Props) {
     const { main, ui, services, articles } = useTranslation()
     const { locale } = useRouter()
-    const latest = articlesIn((locale ?? 'en') as Locale).slice(0, 3)
+    const latest = articlesIn((locale ?? 'en') as Locale).slice(0, 4)
     const intro = introIndex === undefined ? undefined : main.intro[introIndex]
     const { text: legend, phase } = usePrintText(70, main.greeting, intro)
     return (
