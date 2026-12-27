@@ -1,7 +1,7 @@
 import styled, { css } from 'styled-components'
 import { variables } from '../../styles'
 
-export const OpenButton = styled.button<{ $floating?: boolean }>`
+export const OpenButton = styled.button<{ $floating?: boolean; $desktopOnly?: boolean }>`
   padding: 10px 20px;
   border: none;
   border-radius: 25px;
@@ -24,6 +24,12 @@ export const OpenButton = styled.button<{ $floating?: boolean }>`
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   ` : css`
     margin: 15px 0 10px 0;
+  `}
+
+  ${({ $desktopOnly }) => $desktopOnly && css`
+    @media (max-width: 768px) {
+      display: none;
+    }
   `}
 
   @media print {

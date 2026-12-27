@@ -5,6 +5,7 @@ import { GlobalStyles, Layout } from '../src/styles'
 import Header from '../src/Components/Header'
 import Analytics from '../src/Components/Analytics'
 import CookieConsent from '../src/Components/CookieConsent'
+import Contact from '../src/Components/Contact'
 import '../styles/globals.css'
 import { useRouter } from 'next/router'
 import { useTranslation } from '../src/i18n/useTranslation'
@@ -136,6 +137,8 @@ export default function App({ Component, pageProps }: AppProps) {
       <GlobalStyles />
       <Header />
       <Component {...pageProps} />
+      {/* The homepage pins its own button on every screen size. */}
+      {pathname !== '/' && <Contact floating desktopOnly />}
       <Analytics />
       <CookieConsent />
     </Layout>

@@ -11,9 +11,11 @@ import { trackEvent } from '../Analytics'
 interface Props {
     // Pinned to the bottom-right corner instead of sitting in the page flow.
     floating?: boolean
+    // Hidden on phones, where the pinned button would cover the text.
+    desktopOnly?: boolean
 }
 
-function Contact({ floating }: Props) {
+function Contact({ floating, desktopOnly }: Props) {
     const { ui } = useTranslation()
     const [open, setOpen] = useState(false)
     const { person } = cvStructure
@@ -27,7 +29,7 @@ function Contact({ floating }: Props) {
 
     return (
         <>
-            <OpenButton type="button" $floating={floating} onClick={() => { setOpen(true); trackEvent('contact_open') }}>
+            <OpenButton type="button" $floating={floating} $desktopOnly={desktopOnly} onClick={() => { setOpen(true); trackEvent('contact_open') }}>
                 {ui.contact.cta}
             </OpenButton>
             {open && (
